@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:04:23.755Z",
+ "generatedAt": "2026-12-17T22:53:16.245Z",
  "store": "snapshot",
  "categories": {
   "technology": {
@@ -1661,53 +1661,93 @@
  "runs": [
   {
    "category": "culture",
+   "provider": "gdelt",
+   "at": "2026-12-17T22:53:05.533Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 10705,
+   "error": "HTTP 429"
+  },
+  {
+   "category": "culture",
    "provider": "google-news-rss",
-   "at": "2026-12-17T19:04:23.280Z",
-   "status": "ok",
-   "count": 20,
-   "durationMs": 467,
-   "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-   "query": "konu:ENTERTAINMENT"
+   "at": "2026-12-17T22:52:57.336Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 8196,
+   "error": "HTTP 503"
+  },
+  {
+   "category": "weather",
+   "provider": "gdelt",
+   "at": "2026-12-17T22:52:44.843Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 10491,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "category": "weather",
    "provider": "google-news-rss",
-   "at": "2026-12-17T19:04:20.965Z",
-   "status": "ok",
-   "count": 20,
-   "durationMs": 312,
-   "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-   "query": "pogoda prognoza IMGW"
+   "at": "2026-12-17T22:52:36.991Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 7851,
+   "error": "HTTP 503"
+  },
+  {
+   "category": "politics",
+   "provider": "gdelt",
+   "at": "2026-12-17T22:52:23.861Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 11127,
+   "error": "HTTP 429"
   },
   {
    "category": "politics",
    "provider": "google-news-rss",
-   "at": "2026-12-17T19:04:18.728Z",
-   "status": "ok",
-   "count": 4,
-   "durationMs": 235,
-   "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-   "query": "polityka Sejm rząd prezydent"
+   "at": "2026-12-17T22:52:16.888Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 6972,
+   "error": "HTTP 503"
+  },
+  {
+   "category": "economy",
+   "provider": "gdelt",
+   "at": "2026-12-17T22:52:02.884Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 12002,
+   "error": "Zaman aşımı (12000 ms)"
   },
   {
    "category": "economy",
    "provider": "google-news-rss",
-   "at": "2026-12-17T19:04:16.233Z",
-   "status": "ok",
-   "count": 20,
-   "durationMs": 493,
-   "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-   "query": "konu:BUSINESS"
+   "at": "2026-12-17T22:51:53.244Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 9639,
+   "error": "HTTP 503"
+  },
+  {
+   "category": "technology",
+   "provider": "gdelt",
+   "at": "2026-12-17T22:51:40.751Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 10491,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "category": "technology",
    "provider": "google-news-rss",
-   "at": "2026-12-17T19:04:13.782Z",
-   "status": "ok",
-   "count": 20,
-   "durationMs": 448,
-   "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-   "query": "konu:TECHNOLOGY"
+   "at": "2026-12-17T22:51:30.793Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 9956,
+   "error": "HTTP 503"
   }
  ]
 }
