@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:14:57.029Z",
+ "generatedAt": "2026-12-20T01:07:00.715Z",
  "store": "snapshot",
  "categories": {
   "technology": {
@@ -35,7 +35,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -83,7 +83,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T18:29:50.594Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -99,7 +99,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -115,7 +115,23 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
+     }
+    },
+    {
+     "id": "technology-98cbd203a1ad480966a1",
+     "title": "Samsung Odyssey OLED G8 kiedyś i dziś. Ile zmieniło się w matrycach QD-OLED przez 4 lata?",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSi1qWmRmaHB4dW9rODR2SUhZTmJ2em1ROURRN0Q5WlR4ZFJ0VmszWXB4ZXRfSEh2NngxX3ZyRWRaSGh0cFpjVkRMVWstQUdYbDcwNVlKRkthU3gzejNWNm9qYmc4ekRuNTRnLVFaNzVaVjhCUHNkYmc4eFltQWJ4NGtJV29NdEU?oc=5",
+     "source": "Tabletowo.pl",
+     "sourceUrl": "https://www.tabletowo.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-19T09:02:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -147,7 +163,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -163,7 +179,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -179,7 +195,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -195,7 +211,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -211,7 +227,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     },
     {
@@ -307,36 +323,68 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T18:29:50.594Z"
-     }
-    },
-    {
-     "id": "technology-533a7980abfb2b1022eb",
-     "title": "Im lepiej AI programuje, tym lepiej się włamuje. Jak możemy się bronić? [OPINIA]",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1pPeTY1NkdHVVd0NTMtalZRS3MwdDAxUk9aNVp5X3dSX1liWFhVdjZGaF90dE95RF9fRE5hVGxLdzRiMzFJcG93QmF2Slg4Zkx1aVF6dmpCa1dzS2JNTnFYZUF0Ymg2S1NBeUN6OWs1cHZ2N21YOUFBVE4tcWpjZ19aWlVWTXBKaTBfSUFLMHNVaFgzcGpodFk0dUtWLTRlQTRUVmx6UWdrY091akh4WGpncUxpZEJqcTdaQ1huempnTVJF?oc=5",
-     "source": "Money.pl",
-     "sourceUrl": "https://www.money.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-18T18:06:19.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:46.868Z"
+      "fetchedAt": "2026-12-20T01:06:51.797Z"
      }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'Teknoloji' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-19T22:14:46.868Z"
+    "lastFetchedAt": "2026-12-20T01:06:51.797Z"
    }
   },
   "economy": {
    "category": "economy",
    "label": "Ekonomi",
    "articles": [
+    {
+     "id": "economy-f1c7159000038f04edee",
+     "title": "Co oznacza 15. emerytura w grudniu 2026 roku? Tabela wyliczeń „na rękę” i terminy wypłat [20.12.2026]",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQmtQN2hNb1dJYXVtWmNBRDl4NlhzNDdQeXA2Z2NDeGdZQXEzQmdrTWRDR0NMWkpNMUNONDBlN2hwVGVXWDNvX2NEUmZjMUpwVC1HMGhhUFc3TjVjVTdzeFpVNWV0cWZieWQ2bEJ1bHkxalNXemI3dzJyb3RhYmZNUFB2OGJqVDlKRUYtNncteFFxcmR0TU9tQXJRVFgtNVZHRVQzaG9QSE54dVZOZzJ2cHdpTXBpbWo3a0ZYUWVZNFdaTlFvNkJaS1lQbV8?oc=5",
+     "source": "Gazeta Pomorska",
+     "sourceUrl": "https://pomorska.pl",
+     "summary": "Co oznacza 15. emerytura w grudniu 2026 roku? Tabela wyliczeń „na rękę” i terminy wypłat [20.12.2026] Gazeta Pomorska Świąteczny prezent dla emerytów. ZUS wypłaci \"15. emeryturę\" PulsHR.pl Tabela emerytur netto - grudzień 2026 Gazeta Pomorska Dwie emerytury w grudniu. Szykują prezent na święta wnp.pl 15. emerytura, czyli świąteczny prezent od ZUS dla seniorów. Takie są kwoty GS24",
+     "image": "",
+     "publishedAt": "2026-12-19T22:19:59.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
+     }
+    },
+    {
+     "id": "economy-44ba51e20d3457fa2c9b",
+     "title": "Groźna bakteria w śledziach z popularnego marketu. \"Kolejne partie\"",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUhDWHZYUjlLQ1Mtck1kSmRqQlVxRnNmbmhxYTJvMzF0WTVRTk9Pek1WRXY0d2FwcXdRM1F6bFlhQ3N5cTEzQjRna3VJcHZiSFdtZ194TnpjRVZyYW5JMkh4NzFoSGlkdVBLVGxPMF84QWdIVm1qWnFOSk9aZ3p1UnJjX1ZOTTltVzdqNFNSZW82cU5DOFgwdUdEZ0k5a3N2NU9CVi1qVEthZw?oc=5",
+     "source": "Fakt",
+     "sourceUrl": "https://www.fakt.pl",
+     "summary": "Groźna bakteria w śledziach z popularnego marketu. \"Kolejne partie\" Fakt Groźna bakteria w śledziach. Sieć wycofuje kolejną partię TVN24 Groźna bakteria w filetach śledziowych. GIS wydał pilne ostrzeżenie PolsatNews.pl Filet śledziowy w oleju wycofany. Wykryto w nim groźną bakterię Dzień Dobry TVN Groźne bakterie w popularnym produkcie. Kupiłeś na święta? ePoznan",
+     "image": "",
+     "publishedAt": "2026-12-19T20:11:59.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
+     }
+    },
+    {
+     "id": "economy-53a9c6a99ed3fcc85539",
+     "title": "Górniczy boom odbija się czkawką. Ceny cennego metalu runęły",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnhPS2tSSG5JYkdhV0xSc19RZVlUQmxSZnJNTGRLeGpMYVQweDJrUEtPalJRMEJXWVMwS1AwR1hLRUdDb21uWXBGOHlXWXJmRWItMzFvVXItMzdRdC1wcEZWNVI1S3dPSjJTcERxRzZQV2xMeWh3YW1iakhtVDJhMWdwS2RzVXczZUpHcTZXQzNQaE5hZGRZVnNRaThNN2t4bWRwTGdZOWtvWWplY0NtVm5tMXg?oc=5",
+     "source": "Money.pl",
+     "sourceUrl": "https://www.money.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-19T19:42:08.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
+     }
+    },
     {
      "id": "economy-0fe462eb6de4b94608d4",
      "title": "Co oznacza 15. emerytura w grudniu 2026 roku? Tabela wyliczeń „na rękę” i terminy wypłat",
@@ -359,14 +407,14 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFJvS2MzMTlCbVRDQy1ydDBtQlFySTRxWUptRzhSMGRFbDdtXzdkejFrdXNkQTVQam1ucXdILWxUdW1oREh3aFpYRThpX3EtRFZRQXlySWsxVXhuRmNtX2UyZC1JdTMzeHBKTkMwYzBHSXBnMFRyWmNfZnNlZ2RvWjEwRWFYbzFhWmI5Mno1QURsVERKTkxfNVRyb2ZIc2hlV0FnR1ZhZzBQZkhsOWt1TUhyRl8wUEdqR1Nkd0ZxWnhoc3M4Mi1fX0RLNA?oc=5",
      "source": "ePoznan",
      "sourceUrl": "https://epoznan.pl",
-     "summary": "Biedronki również w Poznaniu przed świętami czynne będą do godziny 1:00. \"Chyba trochę przesadzają\" ePoznan Czy 20 grudnia 2026 to niedziela handlowa? Tak otwarte będą sklepy przed świętami Polskie Radio 24 Niedziele handlowe powodują coś niepokojącego Strefa Biznesu Ostatnia taka niedziela przed świętami. Biedronka, Lidl i Dino czynne dłużej Portal spożywczy Sklepy zamkną się na cztery długie dni. Trwa świąteczny szał w sklepach TVP Olsztyn",
+     "summary": "Biedronki również w Poznaniu przed świętami czynne będą do godziny 1:00. \"Chyba trochę przesadzają\" ePoznan Czy 20 grudnia 2026 to niedziela handlowa? Tak otwarte będą sklepy przed świętami Polskie Radio 24 Niedziela handlowa 20.12.2026: sklepy otwarte 20 grudnia czy obowiązuje zakaz handlu. Czy dzisiaj jest niedziela handlowa? Forsal.pl Niedziele handlowe powodują coś niepokojącego Strefa Biznesu Niedziela handlowa 20 grudnia 2026 r. Do której są czynne Biedronka, Lidl, Kaufland i Carrefour? Gazeta Prawna",
      "image": "",
      "publishedAt": "2026-12-19T18:00:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:49.453Z"
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
      }
     },
     {
@@ -382,7 +430,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:49.453Z"
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
      }
     },
     {
@@ -430,7 +478,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:49.453Z"
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
      }
     },
     {
@@ -494,7 +542,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:49.453Z"
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
      }
     },
     {
@@ -526,7 +574,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T18:29:52.939Z"
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
      }
     },
     {
@@ -562,19 +610,35 @@
      }
     },
     {
+     "id": "economy-2fbfe78a0ac7f416eb46",
+     "title": "„Pradziadek\" wszystkich boomów inwestycyjnych. Jim Chanos ostrzega przed spółkami AI",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkFMVkxzTU5jMVJncEM1TFUxTnhZMWxIZjhZWHNFcFAtSVNaLUJ1QnJaS1k3bDZtXzdWcUt3LWtGRkMzRzZ5NVdVTDA1NWthck82U0E0LUhzQ0Jad09rcVY0Q2dXcS1DRVhuWUo2WkJLWTk4di1mQlBfdk91ZXZidlpaR1ZidzJX?oc=5",
+     "source": "Parkiet.com",
+     "sourceUrl": "https://www.parkiet.com",
+     "summary": "„Pradziadek\" wszystkich boomów inwestycyjnych. Jim Chanos ostrzega przed spółkami AI Parkiet.com Bańka na rynku? Ekspert przypomina historię sprzed 25 lat Money.pl Boom na AI jak bańka dot-com? Dolar może spaść szybciej niż w 2001 roku, ostrzega Deutsche Bank Comparic.pl Czy problemy z finansowaniem AI zwiastują kolejną falę bessy? – komentarz rynkowy DNA Rynków Komentarz Giełdowy: Paradoks Javonsa i rentowność AI XTB.com",
+     "image": "",
+     "publishedAt": "2026-12-19T12:19:24.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
+     }
+    },
+    {
      "id": "economy-dc9fad1b201c5080f2d9",
      "title": "Waloryzacja emerytur 2027. Tyle mogą zyskać seniorzy od marca",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQnhQTkJtQThkcHVPME5DNjJGWG9lZTBaN2hxb1B1WTBZYWNtTWlwa3JveFZIRmhTQ3RheDh3bXlXV0U2ellkZFBEY1JlR2VCYVkzb0ZXMlFJRjlfT09TYTNaNkhWb2VDUmhYanU2Q29pa2JLektFdUhkeE9aU1NSdVZjWUVRZ3NOU0xtMW9qRlhDTFBXdHJkME5jTThpRWl6NTJIN3ItWXk3ZGJKLW1Cd09R?oc=5",
      "source": "Interia Kobieta",
      "sourceUrl": "https://kobieta.interia.pl",
-     "summary": "Waloryzacja emerytur 2027. Tyle mogą zyskać seniorzy od marca Interia Kobieta Tyle wyniesie Trzynasta i Czternasta Emerytura w 2027 roku. Oto pierwsze wyliczenia Gazeta Pomorska Budżet na 2027 r. uchwalony. Emeryci mogą zyskać ponad 2000 zł na rękę, ale część straci czternastkę Gazeta Prawna Tyle zyskasz po waloryzacji emerytury w marcu. Zobacz dokładne wyliczenia GS24 Jaka jest prognoza waloryzacji emerytur na rok 2027? Renta z tytułu częściowej niezdolności do pracy Gazeta Wrocławska",
+     "summary": "Waloryzacja emerytur 2027. Tyle mogą zyskać seniorzy od marca Interia Kobieta Budżet na 2027 r. uchwalony. Emeryci mogą zyskać ponad 2000 zł na rękę, ale część straci czternastkę Gazeta Prawna Tyle wyniesie Trzynasta i Czternasta Emerytura w 2027 roku. Oto pierwsze wyliczenia [20.12.2026] Gazeta Pomorska Tyle zyskasz po waloryzacji emerytury w marcu. Zobacz dokładne wyliczenia GS24 Waloryzacja emerytur 2027 - Wyliczenia przy wskaźniku 3,96 Gazeta Pomorska",
      "image": "",
      "publishedAt": "2026-12-19T12:00:02.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:49.453Z"
+      "fetchedAt": "2026-12-20T01:06:54.001Z"
      }
     },
     {
@@ -592,76 +656,12 @@
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-19T18:29:52.939Z"
      }
-    },
-    {
-     "id": "economy-7da5bc8cbd9104185753",
-     "title": "Polska sieć sportowa rozrasta się. W planach 50 nowych sklepów",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVBzTXE3dHRsckxYWi1OZFh2cXRlaV9Odld3QmJFMGJ6am1UeXlubU5HemF3NmluZnRPWGlZNGwwbGNXRm83dEZNNU5oOFYzMHd3a0s0aW50akdGWWVjWlNva1NkSENBMXowc1dBZmpvVjFJUWlvOFBmQnZ2cTdMbk9SR1VvREhCQ0l0WTlxaWhJajlNbkZDemg0a3BPQzJsazc4?oc=5",
-     "source": "WP Finanse",
-     "sourceUrl": "https://finanse.wp.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-19T09:43:57.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T13:18:43.313Z"
-     }
-    },
-    {
-     "id": "economy-d4ae0d4e190373ee311d",
-     "title": "Nie każdy powinien dostawać emeryturę minimalną? Ekonomiści podzieleni",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkVON0R6T0F3ejdMQU9EQ1NLdXdGWTRMUjFDRTlJUjVMR0tqZDVqbHBuSGlySVdYTHNZSG5jblNSR0ZiVU5UMnYxOVYtRDZFVW1jQXFDZnlwOHZnUW9UZFpHWTJNeWNMUVVDVDRfN3JqUFI4b3FvRG84bk50c0hkQ3daMzVZVHpJTEtkbUZ4WHZFdlpFVVVuQ2FraFdJYmZuZUhTMGdhOVduVnBET2w3SnFJOXM?oc=5",
-     "source": "Interia Biznes",
-     "sourceUrl": "https://biznes.interia.pl",
-     "summary": "Nie każdy powinien dostawać emeryturę minimalną? Ekonomiści podzieleni Interia Biznes Zmiany w emeryturach? Oddzielmy wiek. Inspiracji dostarczają Szwedzi [OPINIA] Money.pl Dopłata do minimalnej emerytury pod nowym warunkiem. Eksperci wskazują luki projektu Gazeta Prawna Emerytura minimalna na nowych zasadach, prawie 800 zł mniej. ZUS pokazał kwoty PulsHR.pl Koniec z emeryturami dla tych osób. ZUS musiał zdecydować 18.12.2026 GS24",
-     "image": "",
-     "publishedAt": "2026-12-19T09:32:51.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T13:18:43.313Z"
-     }
-    },
-    {
-     "id": "economy-71fb3ae7d2613694f908",
-     "title": "Tyle zyskasz po waloryzacji emerytury w marcu. Zobacz dokładne wyliczenia",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRF9xQzJWbVpnZFpSaEFIZFU4YU94VXlBSFpJRzZickhMTmhac1c0V2JDdC1DV0tTWGFnLV8zVmNhd0U5RnpncG05ZTltZExFOWF2Y1JZSGFoRW45MDl1bzVmcGMyajhSc2ZJMnB2Szg2SHlkV2hleWdUS3VaaDdxU180YWVkS1VZOHBHc3JvV2U4aWhUcW1YazdHZjJMTS16ak5yNDEwMWQ?oc=5",
-     "source": "GS24",
-     "sourceUrl": "https://gs24.pl",
-     "summary": "Tyle zyskasz po waloryzacji emerytury w marcu. Zobacz dokładne wyliczenia GS24 Emerytury w 2027 roku: od stycznia nowe zasady w ZUS, a w marcu waloryzacja. Co zmieni się dla seniorów? Gazeta Prawna Waloryzacja emerytur w 2027 roku. Ile zyskają seniorzy od marca? Interia Kobieta Jaka będzie waloryzacja emerytur w 2027? Strefa Biznesu Unia Europejska z ważnym apelem do seniorów. Chodzi o emerytury 19.12.2026 GK24",
-     "image": "",
-     "publishedAt": "2026-12-19T09:05:36.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T13:18:43.313Z"
-     }
-    },
-    {
-     "id": "economy-5e7ea10f78bae1177470",
-     "title": "15. emerytura, czyli świąteczny prezent od ZUS dla seniorów. Takie są kwoty",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHdja3hQUTNPWE5BMEx5dEpBMmNqQTFWLUEzREpaQjA0OXBRVW01MnhnbExISndLcW5aZ01zWEZFa045ZWdqTFRFMnhwb2NmZUZ3aG45UjBXTlZxdExSWWVHWmxnUi16YW9UTkFfZmU5cERfdU9Ec0N1LXNaY2JQU29rVzRvQU8xbDZvVUg3Wm83YmQ5OE80VmYyVkpYM0lWMHA1a0JPRnk?oc=5",
-     "source": "GS24",
-     "sourceUrl": "https://gs24.pl",
-     "summary": "15. emerytura, czyli świąteczny prezent od ZUS dla seniorów. Takie są kwoty GS24 Tabela emerytur netto - grudzień 2026 Gazeta Pomorska Dwie emerytury z ZUS-u w grudniu? Spora część seniorów będzie zaskoczona Interia Kobieta Dwie emerytury w grudniu. Szykują prezent na święta wnp.pl Kalendarz wypłat emerytur i rent na przełomie 2026 i 2027 roku. Część świadczeniobiorców czeka długa przerwa między przelewami Gazeta Prawna",
-     "image": "",
-     "publishedAt": "2026-12-19T09:02:05.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T13:18:43.313Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'İş dünyası / Ekonomi' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-19T22:14:49.453Z"
+    "lastFetchedAt": "2026-12-20T01:06:54.001Z"
    }
   },
   "politics": {
@@ -681,7 +681,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -697,7 +697,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -713,7 +713,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -729,7 +729,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -745,7 +745,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -777,7 +777,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -793,7 +793,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -809,7 +809,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -825,7 +825,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -841,7 +841,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -857,7 +857,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -873,7 +873,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -905,7 +905,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -921,7 +921,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:51.940Z"
+      "fetchedAt": "2026-12-20T01:06:56.068Z"
      }
     },
     {
@@ -992,7 +992,7 @@
    "explain": {
     "why": "Google Haberler'de 'polityka Sejm rząd prezydent' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-19T22:14:51.940Z"
+    "lastFetchedAt": "2026-12-20T01:06:56.068Z"
    }
   },
   "weather": {
@@ -1012,7 +1012,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1028,7 +1028,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1044,7 +1044,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1076,7 +1076,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1092,7 +1092,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1108,7 +1108,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1140,7 +1140,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1156,7 +1156,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1172,7 +1172,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1204,7 +1204,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1220,7 +1220,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1236,7 +1236,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1268,7 +1268,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T18:29:57.319Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1284,7 +1284,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1300,7 +1300,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:54.270Z"
+      "fetchedAt": "2026-12-20T01:06:58.311Z"
      }
     },
     {
@@ -1323,7 +1323,7 @@
    "explain": {
     "why": "Google Haberler'de 'pogoda prognoza IMGW' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-19T22:14:54.270Z"
+    "lastFetchedAt": "2026-12-20T01:06:58.311Z"
    }
   },
   "culture": {
@@ -1343,7 +1343,39 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
+     }
+    },
+    {
+     "id": "culture-21990a1eed215c19ef5c",
+     "title": "Co Blanka Lipińska kupiła za wypłatę za pierwszą książkę? Tanio nie było",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSkVHSE92Z05nRHRlWjRJTEthYmdHbnlrTlZuYXdtNmFQdDNrMDhoWmgwWkVSNE1QWHhzcHRNTEZ4UVpldG9fbVBMWUdtSkJ4Z09lMlg2LUhxRmc2UW5sS1poVWU0RGxXQ3RaVnlTMHlCbEhacDFxcXdRYlo5bkFBZEVmR2NBTGN2eFZvUnRVSUYtcXY3ZWtaTVZRYUpvY3V5MmJRVXhqcFFPdlFDcERHbWMxZDVXVXppaG5NV3VZQ0R4NEZWUjZXai1XeWtOb2o0MGUwWGctN3pzTUluMkpxVWl0Ulk0R1J6?oc=5",
+     "source": "Pudelek.pl",
+     "sourceUrl": "https://www.pudelek.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-19T20:45:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
+     }
+    },
+    {
+     "id": "culture-5a7fb971ba3d1fc287c9",
+     "title": "Urodziła, mając 60 lat. Co stało się z dziećmi Barbary Sienkiewicz?",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeEkxb0ZoSDVQS0swMzhYUmh4dVNBTGQ1bkhlTGJ1QUw0czJENUdzd1R2TTdTTXNXdzZVVk53NWRXVUFlOXo2QVM5VG9RSDFja1cyYS1wdFNMeDZFY2h5eFFORXBoRTdIc2NES19DVGlsSkkwN2xXM1ZObWo3ZTFzUFFiTElDUjMzTHg2TlZVcVVkNEo1aGtSYnVkSURmaVFwbThWQ3pTUGZILVNHY3VmbWZpSENiR0VIMm5oSWJQOUw1Sm96azF6QnhvWXpneXUwUjF4RXc3cERNc1FlYXpnN202Q093ZmsxM1N3?oc=5",
+     "source": "Pudelek.pl",
+     "sourceUrl": "https://www.pudelek.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-19T20:25:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
      }
     },
     {
@@ -1391,7 +1423,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
      }
     },
     {
@@ -1423,7 +1455,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T18:29:59.605Z"
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
      }
     },
     {
@@ -1455,7 +1487,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
      }
     },
     {
@@ -1487,7 +1519,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
      }
     },
     {
@@ -1496,14 +1528,30 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZS1IU2I1dm5ZNUR5dGl5N2djYUpKYVVlczMtdzlQY0JjZF9odjlDV1NtZjQ5d2o0X3lFZF9Ea2F2eWprTjdRMk0zM2pJbkRNVVRoZF9RRW5WcmlUbjljYkhnU0NXbTlib1Nyc1pJdWlLNlU2RTVKZWhvY1ZLSUJnNGQ3Vko2amhfcUlxODd6eUJfYVlaYUg0R1V3?oc=5",
      "source": "naEKRANIE.pl",
      "sourceUrl": "https://naekranie.pl",
-     "summary": "Prawdziwe wyroki ze zbrodni połanieckiej. Finał Wśród nocnej ciszy vs. rzeczywistość naEKRANIE.pl \"Tak się kolejno odbywało to zabijanie\". To on odkrył tajemnicę zbrodni połanieckiej Onet \"Wśród nocnej ciszy\". Co jest prawdą, a co fikcją w serialu? Scenarzysta ujawnia Polskie Radio 24 Ostatni odcinek \"Wśród nocnej ciszy\" ma 9,5/10. Polacy płaczą i przewijają sceny naTemat.pl \"Wśród nocnej ciszy\" to \"spełnienie obietnicy\". Pomysłodawca o kulisach powstania serialu TVN24",
+     "summary": "Prawdziwe wyroki ze zbrodni połanieckiej. Finał Wśród nocnej ciszy vs. rzeczywistość naEKRANIE.pl \"Tak się kolejno odbywało to zabijanie\". To on odkrył tajemnicę zbrodni połanieckiej Onet \"Wśród nocnej ciszy\". Co jest prawdą, a co fikcją w serialu? Scenarzysta ujawnia Polskie Radio 24 Czy Karasiowa z Wśród nocnej ciszy została skazana? Tak potoczyły się losy siostry Wojdy HISTORIA.org.pl Ostatni odcinek \"Wśród nocnej ciszy\" ma 9,5/10. Polacy płaczą i przewijają sceny naTemat.pl",
      "image": "",
      "publishedAt": "2026-12-19T16:13:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
+     }
+    },
+    {
+     "id": "culture-30a2fea33165db7202eb",
+     "title": "\"Kosmiczne jaja 2\" wyśmiewają Disneya za scenę po napisach w nowych \"Avengers\"",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON2VSbHo2dFFET0ktVVpnQXUzMGxKZkVqbHdBZmcyNzlmcUJnYk8za3ZUekJ6VUY3cEg4d0hRamhvczJZVHRkblFhMVpIMm5SZEpTYkJqek5tSjZ5dFpERUI4NkFnX0w3Z3dsWjdYWUhaSzlvRFlnelBWVjB6ckg2SUFwaldOUnc4WWcxbEJoUUJmYmNNam8wcVZLSzIzRFNZWTBZWGJydDRlOUpGa0RTeDZoX2JsWF9kUVJ5WVZ0c1RTa2x4dVhtSEpjcGgwVnFWd2c?oc=5",
+     "source": "Filmweb",
+     "sourceUrl": "https://www.filmweb.pl",
+     "summary": "\"Kosmiczne jaja 2\" wyśmiewają Disneya za scenę po napisach w nowych \"Avengers\" Filmweb Co się dzieje z \"Avengers\"? Ludzie na świecie zwracają bilety w kinach WP Film Stawka jest ogromna, takie powinny być zatem emocje. Niestety, nie tym razem Wyborcza.pl To tylko kolejny koniec świata Filmweb „Avengers: Doomsday” – recenzja. Prawdziwa zagłada dla Marvela właśnie nadeszła CD-Action",
+     "image": "",
+     "publishedAt": "2026-12-19T16:07:02.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
      }
     },
     {
@@ -1560,14 +1608,14 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUZ5VkJ0QlVOOExUamNVM2hfdGpEM2JfaXE0UWtmbmlJcF9lTzZfcHZTSW8wOG1vTjN4Rng0dDc2bUpZYUVxSEpHNkZRSzBUejJnM2xaVG9Iak51bFFJd19aZ0tyMFVweUNlaDFfbzdNQ3QyVVM4S1d0Q3BydkVFbmc2T3U2eDY1c243enZlT1QtUHJveWJ0S2piOG9TanlDY2pUSDB5aEtJTVd3cmk4SXNMb2JERS1Qb3p5bmFXWWlhRzJlQzhXS3RZQQ?oc=5",
      "source": "Pudelek.pl",
      "sourceUrl": "https://www.pudelek.pl",
-     "summary": "Joanna Przetakiewicz zaprosiła kamery do swojego LONDYŃSKIEGO apartamentu. Bogactwo? (ZDJĘCIA) Pudelek.pl Tylko u nas: Odwiedziliśmy Joannę Przetakiewicz w Londynie. Świąteczne dekoracje w jej apartamencie wyglądają jak z najpiękniejszej bajki Viva.pl Tak Joanna Przetakiewicz urządziła się na święta Bożego Narodzenia. Jest na bogato! Czuć luksus? Telemagazyn Święta w barwach bieli, czerwieni i czerni. Tak Joanna Przetakiewicz udekorowała dom! Super Express Joanna Przetakiewicz zaszalała na święta. Pod zdjęciami jej willi posypały się zaskakujące słowa! Kozaczek",
+     "summary": "Joanna Przetakiewicz zaprosiła kamery do swojego LONDYŃSKIEGO apartamentu. Bogactwo? (ZDJĘCIA) Pudelek.pl Tak Joanna Przetakiewicz urządziła dom na święta Bożego Narodzenia. Jest na bogato! Czuć luksus? Telemagazyn Tylko u nas: Odwiedziliśmy Joannę Przetakiewicz w Londynie. Świąteczne dekoracje w jej apartamencie wyglądają jak z najpiękniejszej bajki Viva.pl Święta w barwach bieli, czerwieni i czerni. Tak Joanna Przetakiewicz udekorowała dom! Super Express Joanna Przetakiewicz zaszalała na święta. Pod zdjęciami jej willi posypały się zaskakujące słowa! Kozaczek",
      "image": "",
      "publishedAt": "2026-12-19T15:10:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T18:29:59.605Z"
+      "fetchedAt": "2026-12-20T01:07:00.611Z"
      }
     },
     {
@@ -1601,60 +1649,12 @@
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-19T18:29:59.605Z"
      }
-    },
-    {
-     "id": "culture-d6bcc93959d1afe99f33",
-     "title": "Ma polskie korzenie. Wystąpi w nowym \"Harrym Potterze\"",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcjRXUVFNZTg1bm93dmVrakJuWmpIejloZFBoZExtejhRWVlaVkRhVk1UT1lDOE1GOWJXU1l1V0wzMEJNazVYcUZ6anZlS3VmckFSRUM1blJSN1hkQW10anZrZGpLYTFiSHlId3NTcVlmWXhEM1Zwc1k5V3djVTRnZG43ckFKaVo4bU9GUzRMWG9BQ0NiQ1E?oc=5",
-     "source": "WP Kobieta",
-     "sourceUrl": "https://kobieta.wp.pl",
-     "summary": "Ma polskie korzenie. Wystąpi w nowym \"Harrym Potterze\" WP Kobieta Stara i nowa obsada \"Harry'ego Pottera\". Tak zmienili się bohaterowie kultowej serii Kultura Onet HBO postawiło wszystko na jedną kartę. \"Harry Potter\" ma być wielkim hitem Świat Seriali Gwiazdy serialu \"Harry Potter\" na premierze. Zobaczcie zdjęcia z uroczystości w Londynie Filmweb Zawrotne sumy! Nie uwierzysz ile kosztuje sezon Harry'ego Pottera od HBO! Antyweb",
-     "image": "",
-     "publishedAt": "2026-12-19T14:32:58.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
-     }
-    },
-    {
-     "id": "culture-74e44bd555064ee9c92f",
-     "title": "Trzeźwość pomogła Michałowi Wiśniewskiemu wrócić do Mandaryny. \"Zdziwiło ją to\"",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZlg0WUlWaWU0dVFEbzVWcUllVVVoRS1SdDh0bVY2d2t3Z3E5QmxGVTk4ZGtkVHpZeGV0dUdqOGc3NExlQUp5X2dHdjNabEpQSjZUbHhYZHRCMDdXTFNHRjhMQjJQRWp3U0Vqd3VVNGFONmxCU3g3MmhVaDA0LWJSQVJaeDhMdUJQOVZudHJyYnJLMnAxc3pUdzV2RF92Zk41U0NEMmhMX25oaTZIZ3Z3aDB4QjE2Q3pkdXp3bGY4UmhOemVRMUFlT3Z1ZDdYdw?oc=5",
-     "source": "Onet",
-     "sourceUrl": "https://www.onet.pl",
-     "summary": "Trzeźwość pomogła Michałowi Wiśniewskiemu wrócić do Mandaryny. \"Zdziwiło ją to\" Onet „Dobra, odwal się ode mnie”. Mocna reakcja „Mandaryny” na propozycję Michała Wiśniewskiego Polsat.pl Wiśniewski mówi \"stop\". Wściekły muzyk wprost o sopockim występie Mandaryny Fakt Zdradzili, co się zmienia po 50-ce. Wiśnia odstawił nałóg i zmienił nawyki Interia Muzyka Mandaryna zaczęła rządzić się w domu Wiśniewskiego. Skłoniła go nawet do czegoś, czego nigdy nie robił Pomponik",
-     "image": "",
-     "publishedAt": "2026-12-19T14:10:30.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
-     }
-    },
-    {
-     "id": "culture-a5106a5139640a230f48",
-     "title": "Chiny bojkotują \"Diunę\". Powód wydaje się być absurdalny",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0tpMUtXWWpYblg3b2pWY29WM2VINnFOdlQxVk52alk4ZkdBNTdwdTV1UW1QYTlxVXlSUVZNRWxzeE9lZkFGSGF5Wnp6Zm9rbUM5dWt1b25EdmFFMGZWMFQyUmxrOGFpcEtsNkdRLVFqTFZnZWVQeHdNVlU2X1lmMEtZNVZzLVBWNHFMZkJqaGlhV0hoazJrSDY2V1ZOcVY2Mm1jMg?oc=5",
-     "source": "WP Film",
-     "sourceUrl": "https://film.wp.pl",
-     "summary": "Chiny bojkotują \"Diunę\". Powód wydaje się być absurdalny WP Film \"Diuna: Część trzecia\": Pokazy odwołane. Wszystko przez jedno zdanie Interia Film Najgorsza część \"Diuny\"? Myślę, że reżyser zrobił to specjalnie Gazeta Diuna 3 - Denis Villeneuve tłumaczy ważną zmianę. Chani obiera inną drogę niż w książce naEKRANIE.pl \"Diuna\" wraca do telewizji. TVN pokaże obie części filmu Kultura Onet",
-     "image": "",
-     "publishedAt": "2026-12-19T13:52:14.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-19T22:14:56.592Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'Eğlence / Kültür' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-19T22:14:56.592Z"
+    "lastFetchedAt": "2026-12-20T01:07:00.611Z"
    }
   }
  },
@@ -1662,50 +1662,50 @@
   {
    "category": "culture",
    "provider": "google-news-rss",
-   "at": "2026-12-19T22:14:56.592Z",
+   "at": "2026-12-20T01:07:00.611Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 426,
+   "durationMs": 90,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:ENTERTAINMENT"
   },
   {
    "category": "weather",
    "provider": "google-news-rss",
-   "at": "2026-12-19T22:14:54.270Z",
+   "at": "2026-12-20T01:06:58.311Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 320,
+   "durationMs": 298,
    "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "pogoda prognoza IMGW"
   },
   {
    "category": "politics",
    "provider": "google-news-rss",
-   "at": "2026-12-19T22:14:51.940Z",
+   "at": "2026-12-20T01:06:56.068Z",
    "status": "ok",
    "count": 14,
-   "durationMs": 328,
+   "durationMs": 241,
    "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "polityka Sejm rząd prezydent"
   },
   {
    "category": "economy",
    "provider": "google-news-rss",
-   "at": "2026-12-19T22:14:49.453Z",
+   "at": "2026-12-20T01:06:54.001Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 484,
+   "durationMs": 65,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:BUSINESS"
   },
   {
    "category": "technology",
    "provider": "google-news-rss",
-   "at": "2026-12-19T22:14:46.868Z",
+   "at": "2026-12-20T01:06:51.797Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 582,
+   "durationMs": 201,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:TECHNOLOGY"
   }
