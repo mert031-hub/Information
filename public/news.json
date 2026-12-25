@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:31:14.118Z",
+ "generatedAt": "2026-12-25T06:15:20.714Z",
  "store": "snapshot",
  "categories": {
   "technology": {
@@ -338,6 +338,54 @@
    "label": "Ekonomi",
    "articles": [
     {
+     "id": "economy-083503a9c7462cd70f91",
+     "title": "Sztuczna inteligencja wymknęła się spod kontroli. Raport ujawnia szczegóły",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSDFkblhGbTNrT0FlZ2pmVWpyQm1lT0xQeVoySS02T1U5WDlQLURTMmdydVBVekZzTnFITWI5VzE2emloYWVxeTQwckRvc1dmT2t5SS1kbXFiX2xWcWw0clhycklyLWkwSmNNVmQxblIybF9zNjFLbEplZ2Z1b3dPNGVtNGtzM2NQR29JY2VFb05GSV9BZU1QMjIyTHRSblhfSmlBVlNnN29ZQQ?oc=5",
+     "source": "Wiadomości Onet",
+     "sourceUrl": "https://wiadomosci.onet.pl",
+     "summary": "Sztuczna inteligencja wymknęła się spod kontroli. Raport ujawnia szczegóły Wiadomości Onet AI stworzyła \"córkę\" i zaplanowała wesele. OpenAI wznawia testy Benchmark.pl AI wymknęła się spod kontroli. \"Uważam ten incydent za najdonioślejszy\" Interia Biznes \"Nigdy nie było to tak bardzo ludzkie\" TVN24 AI zaczyna pytać o własną świadomość. Nie czują, a mimo to błagają, żeby ich nie wyłączać ANDROID.COM.PL",
+     "image": "",
+     "publishedAt": "2026-12-25T02:29:16.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:13.104Z"
+     }
+    },
+    {
+     "id": "economy-2fdea5db362991f24b18",
+     "title": "Spór o chipy dla AI. Trump zapowiada podpis, Pekin grozi odwetem",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYTJkOGsxekY4RUhtdC1FZVdnZzJJNldpOFM5OEVvNENXMUpCMXBHU2xNQ3JhR1dGejhVQTZ4eGRyUzVfRzE3a2x1RUtsQlRpREV5YjF4TGFxendJY2lrSGFFR2lSR2VMTDJpdUpNeTlFWUZiV3RNTkJ5QVdEdG5OUFIySzhNWEFVUng3WFpUMkNjNEo1SEZQQ0h6VS05NW1NaE5fZQ?oc=5",
+     "source": "Wiadomości Onet",
+     "sourceUrl": "https://wiadomosci.onet.pl",
+     "summary": "Spór o chipy dla AI. Trump zapowiada podpis, Pekin grozi odwetem Wiadomości Onet \"Wojna handlowa z Chinami na dużą skalę\". Trump ostrzega i sprzeciwia się decyzji Kongresu TVN24 USA zatrzymuje eksport, Pekin zapowiada odwet. “To pięta achillesowa” TOK FM USA chce ograniczyć eksport chipów. Trump straszy, że dojdzie do wojny handlowej z Chinami Interia Biznes Zaczęło się od walki o chipy. Teraz zagrożone są ceny produktów, które mamy w domach Fakt",
+     "image": "",
+     "publishedAt": "2026-12-24T22:08:22.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:13.104Z"
+     }
+    },
+    {
+     "id": "economy-8a622d000b0656bcb9f4",
+     "title": "Niepokojące sygnały z rzeszowskiego PGE. W tle cyberataki na Orlen i Tauron",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYm1kRUpZRmw2UVFGaEg3X255UE92ZWRKVW9NenJzdk4wVG4xQ09LMnV3V2k3cEVZblRqTTRYbkxvaUR5czRhTkdPWWxyMHRwdFBwbGN6THFidHIwaUs4ZTQ3WVlSU1A0X2dpZ0ZtZ1RzdmRUNXdmMTVGXzlOa3VhUzJMMnhDMFk4cFQ2bVpudXRlMWVERExWWUxlZ3RqbXJU?oc=5",
+     "source": "Rzeszów News",
+     "sourceUrl": "https://rzeszow-news.pl",
+     "summary": "Niepokojące sygnały z rzeszowskiego PGE. W tle cyberataki na Orlen i Tauron Rzeszów News Wielki wyciek danych. Tauron pisze do klientów, co może się stać Money.pl \"Zatankujcie samochody przed świętami\". Niepokojący apel wiceministra Interia Motoryzacja Tauron wysyła ostrzeżenia po cyberataku. Spółka radzi klientom zastrzec PESEL Next Gazeta.pl Orlen nie osiągnął jeszcze pełnej sprawności po cyberataku. \"Nauczka\" Wiadomości Onet",
+     "image": "",
+     "publishedAt": "2026-12-24T19:30:35.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:13.104Z"
+     }
+    },
+    {
      "id": "economy-9beb92303a736a2114f7",
      "title": "Polska ma powód do dumy. Nasze ozdoby trafiają na choinki za oceanem",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeU4tRllsNzNnZFAzUXpPRXh4Ung2bE5nRm1CMWI4b0ozTmhxTlN3WHBlRWc0bWxyQkZmNDBiS01VNERJQ0VwT2VzdEZ0LVZ1YnRCczEtaHdya3hJRkh0YXhNS2NabUdCTjdrV3pQSDNYX2Z5RjhPUmhBOXVwV0dwNHFiQ3REMDFvbjgzeXRUNXRYSllPR2ZydUlrUGR0bXQ4UnkwbHMzTkl5UDlweUVyWkVBdVJTZw?oc=5",
@@ -359,14 +407,14 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1BSeWV0TlU2M1liRjB1VURINDBuczZTX0gtYWxJTWczTUVfcENxMzNEYXpta2VaU0NIQm5mX3Y2OWFRWU9jY3NENFdMSjJ6OFk2akFuVVRuOFE2V3FXWGVDcWJ5QUVlT3QzTEN1elAxWHotZVNQT20yR1VSY2hHT21pVUQ2VzBwOTBDVEI2OWdHUlp0UTBDQk9yTGpUWUVUMWc?oc=5",
      "source": "Money.pl",
      "sourceUrl": "https://www.money.pl",
-     "summary": "OKI nie wystarczy? Ekspert ostrzega przed pułapką Money.pl Nowe oprocentowanie obligacji. W tle rewolucja z OKI i wyższe limity IKE/IKZE Bankier.pl Obligacje bez podatku? Od stycznia na nowym koncie. Ministerstwo podało oprocentowanie Parkiet.com OKI wystartują lada moment. Warto pamiętać o prowizjach i kosztach Interia Biznes Oferta obligacji na styczeń 2027 r. Resort finansów przedstawił szczegóły Puls Biznesu",
+     "summary": "OKI nie wystarczy? Ekspert ostrzega przed pułapką Money.pl Nowe oprocentowanie obligacji. W tle rewolucja z OKI i wyższe limity IKE/IKZE Bankier.pl Wyższa marża kontra podatek w OKI. Które obligacje kupić? Liczę! Subiektywnie o finansach OKI wystartują lada moment. Warto pamiętać o prowizjach i kosztach Interia Biznes Obligacje bez podatku? Od stycznia na nowym koncie. Ministerstwo podało oprocentowanie Parkiet.com",
      "image": "",
      "publishedAt": "2026-12-24T16:32:39.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T18:50:36.880Z"
+      "fetchedAt": "2026-12-25T06:15:13.104Z"
      }
     },
     {
@@ -383,6 +431,22 @@
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-24T18:50:36.880Z"
+     }
+    },
+    {
+     "id": "economy-b3b9aecb1792b8e93a7d",
+     "title": "Ceny paliw na święta. Jest drożej",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOC1CZ0dkVDE4bVpLTHBua0t6QVNRdTEwZXJTOEpiUHJUMnZQUTZtMEVLdE9PWHVHLXZXdnhiTTExcHhaN1pETThGZGhTTHZNTEQtYW1KU2Z4YlA2bzZfc3RmSTNwZnRRV2ppTnpCRnM1cF8yQnVyZWIwSWJDeWYyQXB1NEhQN2ZyMTJRLUhn?oc=5",
+     "source": "Money.pl",
+     "sourceUrl": "https://www.money.pl",
+     "summary": "Ceny paliw na święta. Jest drożej Money.pl Oto świąteczne ceny paliw w Polsce. Zwróć uwagę na diesla Auto Świat Takie mają być stawki cen paliw na święta. Jest prognoza Business Insider Polska Ceny paliw na Boże Narodzenie. Oto nowe maksymalne stawki Interia Biznes Od tej decyzji rządu zależy, czy na pylonach pojawi się cena 8 złotych. Poznamy ją 29 grudnia Rzeczpospolita",
+     "image": "",
+     "publishedAt": "2026-12-24T12:11:29.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:13.104Z"
      }
     },
     {
@@ -407,14 +471,14 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb290VGNOYkM5b3RmOEtzMEZxby1MMXJUUmRSTGx1S0NEMDRYZndzZGNLaGJpWUNIdElrNG1XTzhVQ2c2OWVQa05CUEhTb0loY1JrMGhqYTd5eTFiZFFLaDBpWGR4RzFUT3ZEN2R5ZVREempJMDVsYVZPX25RUW1feHB5SUhJTm9Qd0FGMjYtRFhuY1dMNkRaMWpnVDdvSXNUQzNaOVBSNXI5YmVTYk1fcVVyZHRuMEcyQmd4c3AzOA?oc=5",
      "source": "Bankier.pl",
      "sourceUrl": "https://www.bankier.pl",
-     "summary": "USA chcą zgarnąć 45 mld dolarów po Rosji. Amerykański gaz ma zastąpić Novatek Bankier.pl 45 mld dolarów za LNG z USA. Europa zmienia dostawców Money.pl Putin rozpętał wojnę, Rosjanie płacą rachunek. Gaz drożeje jak nigdy dotąd Rzeczpospolita Tak USA chcą wykorzystać nowe sankcje dla Rosji. Chodzi o 45 mld dol. Wiadomości Onet UE żegna rosyjski gaz, USA liczą na miliardy. Belgijski terminal na celowniku RMF24",
+     "summary": "USA chcą zgarnąć 45 mld dolarów po Rosji. Amerykański gaz ma zastąpić Novatek Bankier.pl 45 mld dolarów za LNG z USA. Europa zmienia dostawców Money.pl Putin rozpętał wojnę, Rosjanie płacą rachunek. Gaz drożeje jak nigdy dotąd Rzeczpospolita Sankcje stworzą \"ogromną lukę\". USA szykują ekspansję w Europie TVN24 Tak USA chcą wykorzystać nowe sankcje dla Rosji. Chodzi o 45 mld dol. Wiadomości Onet",
      "image": "",
      "publishedAt": "2026-12-24T11:00:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T18:50:36.880Z"
+      "fetchedAt": "2026-12-25T06:15:13.104Z"
      }
     },
     {
@@ -487,14 +551,14 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSnlJdUZBRDc0dzRPMEQtVGltTWZWTFA0aDNtcVphVGRsWTNJOTVKMzIxdWFwdFFqM2lwdEpSanA0YkFqV1plV2dlS1RzTEpNWnpoV3VQV3BZNW5qMVAyVHFIckRYZ05xbkRSbk1HZjRSd0ZQdHRvZmhxREQzZHNNX0hISDlzOHlkTndxaDh3MUwxVHZ0bGY0emx2UVM4T3YteUcyb0RUaGFSeDFoME5zWHg3RlhyNE9GQVpBZw?oc=5",
      "source": "Interia Motoryzacja",
      "sourceUrl": "https://motoryzacja.interia.pl",
-     "summary": "Od północy zmiana na stacjach Orlenu. Przeczytałem regulamin, są pułapki Interia Motoryzacja Tankuj i ładuj taniej na ORLENIE. Nawet 35 groszy rabatu na litrze paliwa ORLEN Taniej na stacjach Orlen od 24 grudnia, ale jest haczyk za 5 zł Bankier.pl 70 zł oszczędności na paliwie. Świąteczna promocja na stacjach DlaHandlu.pl Wróciły rabaty na paliwo. Na tych stacjach zapłacisz mniej Tabletowo.pl",
+     "summary": "Od północy zmiana na stacjach Orlenu. Przeczytałem regulamin, są pułapki Interia Motoryzacja Tankuj i ładuj taniej na ORLENIE. Nawet 35 groszy rabatu na litrze paliwa ORLEN Orlen rusza z promocją świąteczną. Rabat do ponad 50 zł na tankowanie Business Insider Polska Wróciły rabaty na paliwo. Na tych stacjach zapłacisz mniej Tabletowo.pl Tankujesz przed świętami? Orlen szykuje niespodziankę dla kierowców Fakt",
      "image": "",
      "publishedAt": "2026-12-24T09:51:40.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T11:36:44.078Z"
+      "fetchedAt": "2026-12-25T06:15:13.104Z"
      }
     },
     {
@@ -592,82 +656,34 @@
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-24T11:36:44.078Z"
      }
-    },
-    {
-     "id": "economy-f7b34384b0882e57baf8",
-     "title": "Do której otwarta jest Żabka w Wigilię? Godziny otwarcia",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNy12RTZSQmk5V2E4X3hQdU1kekdGNDQwUHBCZ2ZaWFQzSEVtUzM3eFFLTklGOXNISDVMU0NaeVB5VU15am1VZHd3dVBVX0xUbzhjSTFZaHNRMk5CU0M3Rk5yTFE0dFRKVHJONUxZX0JHemxZZE1QaEJWS2ZUTEN6TlFHLXpyOV9IamJvNXFJZ2wzNElub2FSb09IcEc0bHpmb2NvTVVyUmwwZHpnN0xLWjZ0MVhlSno4b1BOSQ?oc=5",
-     "source": "Dziennik.pl",
-     "sourceUrl": "https://wiadomosci.dziennik.pl",
-     "summary": "Do której otwarta jest Żabka w Wigilię? Godziny otwarcia Dziennik.pl Dwie Biedronki otwarte w Wigilię 2026. Sklepy będą czynne od 6 rano Polskie Radio 24 Zakupy w Wigilię. Znaleźli sposób. \"Nikt nie chciał się zgłosić\" WP Finanse Obchodzenie zakazu handlu w święta? Związkowiec: patologia Money.pl Takich świąt jeszcze nie było. Kolejne takie Boże Narodzenie dopiero za 11 lat Wiadomości Onet",
-     "image": "",
-     "publishedAt": "2026-12-24T07:22:49.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T18:50:36.880Z"
-     }
-    },
-    {
-     "id": "economy-f06eddff142e8dd848d7",
-     "title": "Najniższa waloryzacja od lat. Mamy tabelę brutto-netto",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkEzOWF2eHl0WHVmeEkyMGtqSlpfcmZlLUNDR0dOc0RuYUozalNRaXRQODJkaUhkY1JzcElDZnRsVXR2N1JLVGFfNXd1OTUycVgyN0NTc19vN0U4VGd2a2w4RU9xTG0tUk81UUJMX2V3MG1TTXB1cUVkdklQZG5HZVMxcVhDSzQ3RVZBZ0JNeWhDZGtiWHFOMndnR2dyNWFEN25Sdw?oc=5",
-     "source": "WP Finanse",
-     "sourceUrl": "https://finanse.wp.pl",
-     "summary": "Najniższa waloryzacja od lat. Mamy tabelę brutto-netto WP Finanse Oto wyliczenia brutto i netto emerytur po waloryzacji 2027 Nowości Dziennik Toruński Taka będzie emerytura w marcu po waloryzacji. Mamy dokładne wyliczenia 24.12.2026 GS24 Ile wyniosą emerytury i renty w 2027? Aktualne prognozy marcowej waloryzacji Gazeta Pomorska Zła wiadomość dla emerytów: średnia krajowa wzrosła w listopadzie poniżej oczekiwań. Jak to wpłynie na podwyżki emerytur od 01.03.2027 Gazeta Prawna",
-     "image": "",
-     "publishedAt": "2026-12-24T06:03:16.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T11:36:44.078Z"
-     }
-    },
-    {
-     "id": "economy-5895c88807643005630c",
-     "title": "Sklepy otwarte w Wigilię i Boże Narodzenie 2026. Gdzie zrobisz zakupy w święta?",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHpkYndabm5QUGlkMEwwcjE1YjJrdVZ3czZZeUp1X21WUzViS0lPOHQ4V1k3amZPTWxKeC03VzZ5d2NBNUhyejU3U0swZzB5c0oxdlRfdFoydDEwQmt3bnhuSExITkhyQktrWHdOOW1TWVR1em45aGdJU0JGMzZSN2V6TDl0Z3RwLURSenFwbWV5c3V4LW1YWEFJZ3ZuOVNaRVVSbHR6Wi1yUm9qLWZnTFVHQQ?oc=5",
-     "source": "Polskie Radio 24",
-     "sourceUrl": "https://polskieradio24.pl",
-     "summary": "Sklepy otwarte w Wigilię i Boże Narodzenie 2026. Gdzie zrobisz zakupy w święta? Polskie Radio 24 Cztery dni bez handlu. Te miejsca ominie zakaz TVN24 Cztery dni bez handlu w Boże Narodzenie. Biedronka rusza z dostawami do domów Fakt Dwie Biedronki otwarte w Wigilię 2026. Sklepy będą czynne od 6 rano Polskie Radio 24 Świąteczne zakupy na ostatnią chwilę. Do kiedy sklepy są otwarte przed świętami? Business Insider Polska",
-     "image": "",
-     "publishedAt": "2026-12-24T05:10:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T11:36:44.078Z"
-     }
-    },
-    {
-     "id": "economy-3c893237eb71611d35b2",
-     "title": "Wózki schodziły na pniu. Dziś dramat. Rodzinne fabryki na skraju",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd183VUdRZEY4RmJFNXBTaFFDZDlnMG5kNWlGMkowcVVXWHhHWEE1d0QzS2RQV0cwZjc0TlctaFZrUFhjeFl1X2pxa01PazcyaUJzeEtfTU5SVnN4NUxRRkZPOWRjYXUyLXlFX2lKTm1QaHhraFIzdy1pd2p3LXhUQTdKaWJZNFZ1WFRQb2hCbFNiR3FyUjAzbDE0bTdFT0dqS3lMYWdVcGlsYWRuUm96MHJuQQ?oc=5",
-     "source": "Money.pl",
-     "sourceUrl": "https://www.money.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-24T04:46:32.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T18:50:36.880Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'İş dünyası / Ekonomi' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-24T18:50:36.880Z"
+    "lastFetchedAt": "2026-12-25T06:15:13.104Z"
    }
   },
   "politics": {
    "category": "politics",
    "label": "Politika",
    "articles": [
+    {
+     "id": "politics-911b2766695010d32321",
+     "title": "Były minister finansów o rządzie Tuska: oceniam na 4 w 10-stopniowej skali",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTnQtc0NRSkRueXBNUWktNTM5OEYzWjZST2xRUWk1STJFdFRUTTAtSzNpVGJLR3VkS2xIbUZlaWcwZkY4NUZORklhOEdzbjdLbU01b1M3Sk5XTVhsWHJLNmtlLS1YcEEyTWNjOU5OUlMxcmxGMGlrRGlucFNuSnozczgwZWlyY3A2WGhyTWxmWXBOWWc0U3ZvaW5wZDZLajlJb01LUXlYSHc?oc=5",
+     "source": "Fakt",
+     "sourceUrl": "https://www.fakt.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-25T06:00:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "polityka Sejm rząd prezydent",
+      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
+     }
+    },
     {
      "id": "politics-ad7d5456c3dc82c7438f",
      "title": "Dwie ustawy zawetowane przez Prezydenta RP",
@@ -681,7 +697,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -697,7 +713,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -713,7 +729,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -729,7 +745,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -745,7 +761,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -761,7 +777,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -777,7 +793,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -809,7 +825,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:08.639Z"
+      "fetchedAt": "2026-12-25T06:15:15.709Z"
      }
     },
     {
@@ -971,34 +987,66 @@
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-24T03:23:00.804Z"
      }
-    },
-    {
-     "id": "politics-600a13978c387c390bcb",
-     "title": "Nawrocki zawetował ustawę 3003. „Polacy nie chcą i nie będą żyć w świecie Orwella”",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByY3RJRFprV21YWklyRFp4c19OMkJNSlJrSnBnclZ2THR6a1hxNDVBNFc5Y3NSVlQ5SGdwRk10akUyTDVyRGNpbjMzMnRhYU1CMkE?oc=5",
-     "source": "Nasza Polska",
-     "sourceUrl": "https://naszapolska.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-22T10:29:20.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "polityka Sejm rząd prezydent",
-      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-23T17:27:08.527Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'de 'polityka Sejm rząd prezydent' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-24T23:31:08.639Z"
+    "lastFetchedAt": "2026-12-25T06:15:15.709Z"
    }
   },
   "weather": {
    "category": "weather",
    "label": "Hava durumu",
    "articles": [
+    {
+     "id": "weather-8bc341fe4c014b9d6dfc",
+     "title": "Pogoda na Boże Narodzenie 2026. Czy czekają nas białe święta? Prognozy IMGW 25.12.2026",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjJJa2NrSmhWUllBZU03VHFpdzhab0VPUVlKU0h1a2lKeDNZZWZaZFVYek02X3RNc0ZGZ3NQQTNkU0dwN1NnOFRVZkZzc1E5NXJYdmZXQ3g5c1VIbDV5cHJBdDhFMmdxQV9zNklVMk1QOFFCSFp0VU1DeEQ0Sl9Eekp5azkzT2NMVnhPazMyNFR6dks3Wng2UVpFS0ktU1ZNV01yRUQ2aUxYMGRSZWFBa3ZGVXZGZkVB?oc=5",
+     "source": "GK24",
+     "sourceUrl": "https://gk24.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-25T05:44:39.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
+     }
+    },
+    {
+     "id": "weather-784b323681ec005411b9",
+     "title": "Pogoda Bielsko-Biała, Cieszyn 25.12.2026 (piątek): ostrzeżenie IMGW 2. stopnia, intensywne opady śniegu",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdW10Ty1XaXR3aVJ1Q2MwR0M1eW9hMmxLQkJzczRBM2JKUlZPWTVyeEpROHNWckZBY0VPU1ZQVDJwa1dqSlpXNVRDeExqOWV3T3pvZjlUYXhneWhVQ2hwbFBPUkw4QlVKLTNlVnRLaDVoMlRPemI3RnBqc3RtdjJDSUZaLW5ENFF1SllkMUdJQjZ2VU03RE00QjcydVRCMHhN?oc=5",
+     "source": "Tylko Śląsk",
+     "sourceUrl": "https://tylkoslask.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-25T04:30:39.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
+     }
+    },
+    {
+     "id": "weather-ca88a6ee1e1569f49f0d",
+     "title": "Czeka nas “zima stulecia”? IMGW zdradza, co szykuje pogoda!",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQllwWXotdGtQWlE5V0pyZzBRWW9UWE1WdWVUeWNlM1VEbzR4QmZCZ3JsZjJKZHA5VWQ1N2oxR25KTDZVZE9reHI4M0RuM1kwSF91RlhFMXJxa2lNeHYwZjUzX3dBVWk4dXNfb1J6SXpQZXBhUElMSnFuTzU2RzBfSXh6cEFKUXpGWWM5VDBQUHk?oc=5",
+     "source": "AgroNews - Wiadomości rolnicze - Ceny rolne",
+     "sourceUrl": "https://agronews.com.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-24T16:33:24.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
+     }
+    },
     {
      "id": "weather-5cb644a2c4e94a9c4ed5",
      "title": "IMGW ostrzega przed śnieżycami. W tych miejscach spadnie nawet 30 cm śniegu",
@@ -1012,7 +1060,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1028,7 +1076,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1060,7 +1108,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1076,7 +1124,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1092,7 +1140,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1108,7 +1156,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1156,7 +1204,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1172,7 +1220,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1188,7 +1236,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1220,7 +1268,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1236,7 +1284,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
+      "fetchedAt": "2026-12-25T06:15:17.933Z"
      }
     },
     {
@@ -1270,60 +1318,12 @@
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-24T11:36:48.520Z"
      }
-    },
-    {
-     "id": "weather-99730efbd8d3f8386d82",
-     "title": "Na białe święta mogą liczyć nieliczni. IMGW ostrzega kierowców",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUZvOUJQcTRPYW5wdG9zaktfNE5kTjJHc0w0d2xyaHhUbE1HekVvZFdjeUkxMEdyWVItZmFyY2xfd2lvUW56TE5Gb3EwY3JtaFFKY0dHaHpUWDFnT2c3dC02QzdMVVpWUkF3bmZqeHZ4UE4xQ1RieEd2Sk5OQ1NfYksxOEJmSm1PX2ptVko2Yjd6cV9FNG5XSnlucTZ3eEhkQ0c1bzlSTDlYS1N0b05aWjFsUQ?oc=5",
-     "source": "Newsmax Polska",
-     "sourceUrl": "https://newsmaxpolska.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-23T12:02:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
-     }
-    },
-    {
-     "id": "weather-d9be9b304b709d11f1eb",
-     "title": "Pogoda na Boże Narodzenie 2026. Czy spadnie śnieg? Najnowsza prognoza IMGW",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMVNKelBiYWozTmV2TTJWUk9IRXcxVnd3MUpHRG9LanIxM3pvc3d4X2o3b1Y5SE1zSUtpUUo3N1NsUVV6YXBCam1uSldHTld4QzhDWU1zTGI4aUxEM0JWWUZSUFZ6OU9oNkdKdXdNbTM0amJPdDJlSTFEcEdPZll4Y2c1SG9rbjFiX2hZd2d5S3ZJSmt5M2w5Q2luejI1X280YmpDUGVn?oc=5",
-     "source": "TVP3 Łódź",
-     "sourceUrl": "https://lodz.tvp.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-23T10:29:17.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
-     }
-    },
-    {
-     "id": "weather-f4df636b2298cbb49a53",
-     "title": "Jaka pogoda w święta Bożego Narodzenia? Jest prognoza IMGW",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0lCQUZUYUVFaE5YRXB4V2p2UERtRTExME1vdmQ5aUdjRGxnVFVXNDJldkM0RkJyYWFiZHZENEU2VWhJY1ZtMk9lM21sbGhGRThTQ2hyNno2Z0hMdGJtYUtnNWJQRHhxdF9kNFNwQmhBakZGdE1PY29pa0ZCSnhERXJBV0hBaE9BNGE3cWRWbnJZQQ?oc=5",
-     "source": "Polska Agencja Prasowa SA",
-     "sourceUrl": "https://www.pap.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-23T10:29:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:11.135Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'de 'pogoda prognoza IMGW' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-24T23:31:11.135Z"
+    "lastFetchedAt": "2026-12-25T06:15:17.933Z"
    }
   },
   "culture": {
@@ -1336,14 +1336,14 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnpva01meG9fUmFnMUp3My12NzJLM3pFeUNiN0lubVJtaGxDaUJRZW5FNkhmVTVaNUVXQmpYLVJOQTlOYVR0aVdtbXVLal8zSzlTT2Y1YTJrQmxwVWUwcmxVQV9XVzhhc2RBMl9ZQ0x6cWpzNm9xZjhzZG53OEprWWRZUjNLOURHLVFkU1ZmaEh6R1cyaDVQTTBpY3E4TW1EZVo3WjhHWk8xMUpqd2ppRzl6ODFtMXlOaWl5cFNYVE0?oc=5",
      "source": "Telemagazyn",
      "sourceUrl": "https://telemagazyn.pl",
-     "summary": "Łukasz z „Rolnik szuka żony” usadzony na wizji! Manowska nie wytrzymała: „No, to zamilcz” Telemagazyn Łukasz z \"Rolnika\" ma nową sympatię: \"Znajdujemy czas\". Co na to Agnieszka? Pudelek.pl Program tv dla Rolnik szuka żony 13 , sezon 13, odc. 13 Pilot WP \"Rolnik szuka żony\": specjalny odcinek przyniósł niespodzianki. \"Nie kłócą się, ale droczą\" Świat Seriali Świąteczny odcinek „Rolnik szuka żony” 2026. Kiedy i o której emisja? Gdzie oglądać? Express Ilustrowany",
+     "summary": "Łukasz z „Rolnik szuka żony” usadzony na wizji! Manowska nie wytrzymała: „No, to zamilcz” Telemagazyn Program tv dla Rolnik szuka żony 13 , sezon 13, odc. 13 Pilot WP Świąteczny odcinek „Rolnik szuka żony” 2026. Kiedy i o której emisja? Gdzie oglądać? Express Ilustrowany \"Rolnik szuka żony\": specjalny odcinek przyniósł niespodzianki. \"Nie kłócą się, ale droczą\" Świat Seriali \"Rolnik szuka żony\". Łukasz zdradził, co dalej z jego związkiem. \"Myślimy o tym\" Plejada",
      "image": "",
      "publishedAt": "2026-12-24T20:00:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1375,7 +1375,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1400,14 +1400,14 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYkpoc19uRWxLTXlEZjZKNnBaaUNKMmNBYjVhdzhHSkZHMEc5dE90Wkk0cS12RXhPcS1CQkJ4TXJfZEhiS21jc0RZWkF2UzNONU4zNGZGMmd3czZFUXlFTDRiVVl5amRIblNzVmF2akFJWF82SnFPejNzd3pwLUVtRGZRdzluaDVRNHFBRHdPZ1l5REFxbUlUckctMzdUYVhLQ19hV2ZhUjJXbWxTTlZPaFh6Z3V2LXFBZFZqMTNiQ29KVHJ1eHNUMkU5WUpEc3dF?oc=5",
      "source": "WP Wiadomości",
      "sourceUrl": "https://wiadomosci.wp.pl",
-     "summary": "\"Wśród nocnej ciszy\" to nie atak na Kościół ani na wieś. \"Obejrzyjcie, zanim się oburzycie\" [OPINIA] WP Wiadomości \"Wśród nocnej ciszy\" Jana Holoubka. Po serialu zostało mi jedno pytanie Onet Nawet w święta usiłujecie podzielić Polaków. Serial „Wśród Nocnej Ciszy” o potwornej zbrodni stał się bronią w politycznej wojence Gazeta Wrocławska 'Wśród nocnej ciszy' obnaża mechanizmy manipulacji. Awantura wokół serialu je demonstruje Wyborcza.pl Serial \"Wśród nocnej ciszy\" powstawał w województwie śląskim. Mamy zdjęcia z planu Dziennik Zachodni",
+     "summary": "\"Wśród nocnej ciszy\" to nie atak na Kościół ani na wieś. \"Obejrzyjcie, zanim się oburzycie\" [OPINIA] WP Wiadomości Straciła dzieci, ale została we wsi. Jej losy pokazano w \"Wśród nocnej ciszy\" Kultura Onet 'Wśród nocnej ciszy' obnaża mechanizmy manipulacji. Awantura wokół serialu je demonstruje Wyborcza.pl Serial \"Wśród nocnej ciszy\" powstawał w województwie śląskim. Mamy zdjęcia z planu Dziennik Zachodni Nawet w święta usiłujecie podzielić Polaków. Serial „Wśród Nocnej Ciszy” o potwornej zbrodni stał się bronią w politycznej wojence Gazeta Wrocławska",
      "image": "",
      "publishedAt": "2026-12-24T17:59:28.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1423,7 +1423,23 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
+     }
+    },
+    {
+     "id": "culture-53e402a1e1aa0bdf172d",
+     "title": "Duże bombeczki, świąteczne pieski i pyszne pierożki. Polskie gwiazdy świętują Boże Narodzenie!",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUmgtSG5iU3N0WGt5Y0pSVm9WbGlxOF80dGpoX3NseUtFX0t0eHZraDEwY283QWVhVTh0S3NZTFdDMUlkdGZpS01JaEx5cDlGeVdmWjA4dmNwTlhMVEZ5SUZmZXdGQXF2T2didHJnU2NqX2lkVjJHYW9oMzY0RzA4WVJoSkNKdlhVSTZJM2c1cktBS0xaWnA0YUJQZjN0T240UFBHaWc0dV9aRnE1YXVROGQ5YzZnNnlVVmt0b1hPUktMRFBickozMDJYZHJYNFlWczdySVk2VXVYZU1KRHFqQ3ZqbFl0Y2s?oc=5",
+     "source": "Radio ESKA",
+     "sourceUrl": "https://www.eska.pl",
+     "summary": "Duże bombeczki, świąteczne pieski i pyszne pierożki. Polskie gwiazdy świętują Boże Narodzenie! Radio ESKA Pavlović w hotelu, a Kajra i Sławomir po raz pierwszy od dawna we własnym domu. Oto jak gwiazdy spędzają święta Pomponik Rubikowie spędzają święta na drugim końcu świata. Pokazali wigilijne kadry Fakt Tak gwiazdy świętują Boże Narodzenie 2026. Agata Rubik śle życzenia z Sydney, a Magda Gessler ma do Polaków szczególną prośbę Kozaczek Pierniczki, choinki i jarmarki. Świątecznie u gwiazd Czwórki tv4.pl",
+     "image": "",
+     "publishedAt": "2026-12-24T17:02:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1432,14 +1448,14 @@
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRDl3b29WNlpMUzZRc0xYczdDc0RDNk12MUlNYmJpNGZZeXdGdllpYVRoRE4tWjR1aklUcllFZGRPTXJaY3R4X0JVREFXUmF2WnItWXoxb0RmLW9odkIxUUhFeXRramZuc1g3MU9DaWd3SzRoeGhUSnFVTXIxR2ZWR09NUmlsaXNwblRrYl9YNF9jM1dla1dxZll5VUZ0dmFUQ1JuNzlmclFrbGliSGMwYjNySms4Sml3OW1GTFdmbFN3eDEyemE3WllwSEg?oc=5",
      "source": "Onet",
      "sourceUrl": "https://www.onet.pl",
-     "summary": "Lewandowscy złożyli życzenia w dwóch językach. Tak świętują Boże Narodzenie Onet Lewandowscy na świątecznym spotkaniu z przyjaciółmi. Wśród gości znany muzyk Przegląd Sportowy Wystrojeni Anna i Robert Lewandowscy z córkami składają świąteczne życzenia przed Wigilią (FOTO) Pudelek.pl Wigilia u Lewandowskiego. Jak zawsze w Polsce, z bliskimi. Piękne życzenia dla wszystkich kibiców Gol24 Anna Lewandowska wystroiła się na Wigilię. Jeden szczegół przyciąga uwagę Fakt",
+     "summary": "Lewandowscy złożyli życzenia w dwóch językach. Tak świętują Boże Narodzenie Onet Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
      "image": "",
      "publishedAt": "2026-12-24T16:47:47.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1471,7 +1487,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1528,14 +1544,14 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNlBRVklKQ0otQy1UZ1l3VUpTNF9IbHdxaHUxTk43d1NoX1ZQRVVjNHNGUFdiQ1R3X3hVTzI4MUQ0eUt5MkxYOVBnMFdOVWZwYmg5NlQxYXdDZ0tsOEtWTkNoM2d3U05DcHlBeno2Nm1JaWFlNDJOSzFxalM5SUZ2STAweFQyT3V2YjN1ekxKZjJabFFaTmlITFVZdXI1STB5YVdoZXlKbTVINFhaQU8yOUFESWlid3M?oc=5",
      "source": "Filmweb",
      "sourceUrl": "https://www.filmweb.pl",
-     "summary": "Mark Mylod o \"Harrym Potterze\": Nie chcemy zastępować filmów Filmweb Serialowy „Harry Potter” budzi skrajne emocje. Powrót do Hogwartu dzieli fanów Zero.pl Memy o serialu Harry Potter. Internauci są bezlitośni naEKRANIE.pl Polskie głosy Harry'ego Pottera i Hermiony Granger. \"Dorastaliśmy z postaciami\" TVN24 Magia wielkich pieniędzy. Tyle zarobią nowe gwiazdy \"Harry'ego Pottera\" Kultura Onet",
+     "summary": "Mark Mylod o \"Harrym Potterze\": Nie chcemy zastępować filmów Filmweb Serialowy „Harry Potter” budzi skrajne emocje. Powrót do Hogwartu dzieli fanów Zero.pl Polskie wątki w Harry Potterze. Fani sportu zacierają ręce przed seansem serialu Interia Sport Polskie głosy Harry'ego Pottera i Hermiony Granger. \"Dorastaliśmy z postaciami\" TVN24 Magia wielkich pieniędzy. Tyle zarobią nowe gwiazdy \"Harry'ego Pottera\" Kultura Onet",
      "image": "",
      "publishedAt": "2026-12-24T11:38:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1560,14 +1576,14 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDZfcTFNbk5kd3JtcnpjUGZDdUkyS1YxYS1ZdjhkWkFRQzIwR0JMdVFUQmNTd0JVTXduQnBZVU13SzJtQmlvdzJBQ1JSdm1CTGtwbGJOTnVtYTlBcVpmcGVWMGZQbWdzM19kRVBYMWc1RFdqN2hYMVlZVUxsZzZJMldiUkt0N2lxV21MN21fNUlVVEdMNnFOczdOLUxhb1F0Zm5Mb2FYQXIxUVlWY1dQWW95aC1TMFdsV3hj?oc=5",
      "source": "Gazeta",
      "sourceUrl": "https://kultura.gazeta.pl",
-     "summary": "\"Kevin\" ma mocną konkurencję. Te 4 świąteczne filmy warto obejrzeć po wigilijnej kolacji Gazeta Świąteczna ramówka pełna hitów. Oto co warto obejrzeć w TV Kultura Onet Quiz dla fanów świątecznych filmów. 10 pkt to nie lada wyczyn Plejada Wigilia bez lukru. Polskie filmy świąteczne WP Film Bożonarodzeniowy przegląd filmowy. Podpowiadamy, co oglądać w święta w telewizji Wyborcza.pl",
+     "summary": "\"Kevin\" ma mocną konkurencję. Te 4 świąteczne filmy warto obejrzeć po wigilijnej kolacji Gazeta Świąteczna ramówka pełna hitów. Oto co warto obejrzeć w TV Kultura Onet Program tv dla Święta na ekranie: filmy, które kochamy Pilot WP Ile można oglądać Kevina? 9 filmów, które warto zobaczyć w święta Trojmiasto.pl 10 nietypowych filmów świątecznych. Co można obejrzeć w wieczór wigilijny? naEKRANIE.pl",
      "image": "",
      "publishedAt": "2026-12-24T11:01:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1584,6 +1600,22 @@
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-24T23:31:13.397Z"
+     }
+    },
+    {
+     "id": "culture-f2bb2e56e949c99975cf",
+     "title": "Robert Eggers przesadził? Ten horror przekracza granice",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVVpTC1sMnQ4QnJaZkFYeld1aEVMc0hyM1Q1OVdzRHFfVS1WS3hicVg4OWxiTkpadndNXzlUZFhCLWJqV2hPMWl6b1E0ZEVmRVg4UnB1VmNRc21ZdkZiN2ZYMUFsMXFrTXp0akFZNjNnRmZiM3NmbTVwTTdqVWg0RERQcTdrd1lnZHhab0QyamkyLUxza3hUSGN2WE1vV2VpLTJacHVER2ZJaGxXVjMxbQ?oc=5",
+     "source": "Kultura Onet",
+     "sourceUrl": "https://kultura.onet.pl",
+     "summary": "Robert Eggers przesadził? Ten horror przekracza granice Kultura Onet Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
+     "image": "",
+     "publishedAt": "2026-12-24T10:51:22.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-25T06:15:20.176Z"
      }
     },
     {
@@ -1617,44 +1649,12 @@
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-24T23:31:13.397Z"
      }
-    },
-    {
-     "id": "culture-df7cc005eefaf66ee1d6",
-     "title": "Nowe widowisko Marvela zbiera mieszane recenzje. Odpowiedź reżysera pogłębia problem",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDlCVFdhbUNBcjY3TlBjXzBhUzlNczNZZ053OXN0ckhHaFRoQmFwMTRwLXozWnNoc3E2SzUyOEh3NmhRbXdCOHY2bXpaRHg3MU83UURrdEtSQlYzcG5VOVVsU0x5TGxmQlVxWDZJRHJTdHJGbXpJamJMaW1oWHBjYk5adFYydExLbnlMdEFxRU11dFNDMFNZag?oc=5",
-     "source": "naEKRANIE.pl",
-     "sourceUrl": "https://naekranie.pl",
-     "summary": "Nowe widowisko Marvela zbiera mieszane recenzje. Odpowiedź reżysera pogłębia problem naEKRANIE.pl Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
-     "image": "",
-     "publishedAt": "2026-12-24T09:52:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
-     }
-    },
-    {
-     "id": "culture-7d2233364c4e1e964498",
-     "title": "Kolejna część \"Kevina\" w produkcji? \"Wejdzie w buty rodzica\"",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHNYVWVEZUdkUzNVOEprbnBZenJvMnNQaUlLWVZQRzQ5aG1vdFBTTFJDLXo2RzdfYVdKTEpmcDJMTVc1aU5sdklkYkRtM1JHWnhKOTVMVlVjWVVHX2hXTjVISlRCcDAxWm5Qdlc3VjNycl9GeUhfN2xTS3BuY0V6ZFpTcEtESnE4VnQzMHBkZGxjUGp6WUNydk9iN0VCUEx1SmE2VkJBUldEWmhaZ1dCbGhHWGxydw?oc=5",
-     "source": "PolsatNews.pl",
-     "sourceUrl": "https://www.polsatnews.pl",
-     "summary": "Kolejna część \"Kevina\" w produkcji? \"Wejdzie w buty rodzica\" PolsatNews.pl Aktor grający Kevina McCallistera założył rodzinę ze znaną aktorką. To gwiazda Disneya halo tu polsat Joe Pesci unikał Culkina na planie \"Kevina samego w domu\". Zostawił mu pamiątkę na całe życie WP Film Polsat przygotował dla widzów dwie filmowe propozycje na wieczór Interia Film KEVIN SAM NA STADIONIE | Edycja: Lechia Gdańsk Lechia Gdańsk",
-     "image": "",
-     "publishedAt": "2026-12-24T09:49:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T23:31:13.397Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'Eğlence / Kültür' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-24T23:31:13.397Z"
+    "lastFetchedAt": "2026-12-25T06:15:20.176Z"
    }
   }
  },
@@ -1662,60 +1662,60 @@
   {
    "category": "culture",
    "provider": "google-news-rss",
-   "at": "2026-12-24T23:31:13.397Z",
+   "at": "2026-12-25T06:15:20.176Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 713,
+   "durationMs": 528,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:ENTERTAINMENT"
   },
   {
    "category": "weather",
    "provider": "google-news-rss",
-   "at": "2026-12-24T23:31:11.135Z",
+   "at": "2026-12-25T06:15:17.933Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 261,
+   "durationMs": 241,
    "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "pogoda prognoza IMGW"
   },
   {
    "category": "politics",
    "provider": "google-news-rss",
-   "at": "2026-12-24T23:31:08.639Z",
+   "at": "2026-12-25T06:15:15.709Z",
    "status": "ok",
-   "count": 8,
-   "durationMs": 373,
+   "count": 9,
+   "durationMs": 222,
    "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "polityka Sejm rząd prezydent"
   },
   {
    "category": "economy",
-   "provider": "gdelt",
-   "at": "2026-12-24T23:30:56.143Z",
-   "status": "error",
-   "count": 0,
-   "durationMs": 10493,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+   "provider": "google-news-rss",
+   "at": "2026-12-25T06:15:13.104Z",
+   "status": "ok",
+   "count": 20,
+   "durationMs": 602,
+   "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+   "query": "konu:BUSINESS"
   },
   {
-   "category": "economy",
-   "provider": "google-news-rss",
-   "at": "2026-12-24T23:30:55.865Z",
+   "category": "technology",
+   "provider": "gdelt",
+   "at": "2026-12-25T06:15:00.968Z",
    "status": "error",
    "count": 0,
-   "durationMs": 276,
-   "error": "HTTP 429"
+   "durationMs": 10134,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)"
   },
   {
    "category": "technology",
    "provider": "google-news-rss",
-   "at": "2026-12-24T23:30:53.444Z",
-   "status": "ok",
-   "count": 20,
-   "durationMs": 419,
-   "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-   "query": "konu:TECHNOLOGY"
+   "at": "2026-12-25T06:15:00.576Z",
+   "status": "error",
+   "count": 0,
+   "durationMs": 390,
+   "error": "HTTP 429"
   }
  ]
 }
