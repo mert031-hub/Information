@@ -1,11 +1,43 @@
 {
- "generatedAt": "2026-12-27T16:18:12.371Z",
+ "generatedAt": "2026-12-27T21:28:29.716Z",
  "store": "snapshot",
  "categories": {
   "technology": {
    "category": "technology",
    "label": "Teknoloji",
    "articles": [
+    {
+     "id": "technology-70e8299624bd6866bb46",
+     "title": "\"Jesteśmy celem\". Sikorski zapowiada reakcję, 48 godzin",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWhRdUVwMzFzbUJQSnlTSWxBVFMxdW9kekRaOFFuRDlucjNHVjcwQmtMbWNYMlZlTW41YWY0Sm1WeVNIekNJdW1OYXBUY1N3dk5WT0F2RUszRF81VlF4eG56R2JqdkYzRHVIcVJfQkRnQVpEbE1NLW8xSW9laHJvWUthbW9pTnc0eDZybTlmY09zV1pUTE5icjVGUVF2bWgwWk1STmtreXFBQzh1YUpnT1FCdmNvLVY0?oc=5",
+     "source": "PolsatNews.pl",
+     "sourceUrl": "https://www.polsatnews.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T20:44:11.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
+     }
+    },
+    {
+     "id": "technology-9263fea555293f727c11",
+     "title": "Cyberatak w Krakowie. Duże problemy z miejskimi usługami",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQk0tS3JaY1RlcmxsLWRJS25MWlBBQktsc2JBNUswVldGNjFDX19GSmZMWlppZmhRSV9YdjROMkNLUUNBTF94NnVMRHZfU1Q1TndBYnhkcXlneTJlMlVLc0o2czNBRWJDaGNnai1GWFBxbUNOdTFFZFdXNkdfaE80NTVuQzFVNElPRzE0VkVLZ0N4eUZHMkVMSHJiQzlDeGpLNTNjbnZaS2FsaXlIa2EzS2NB?oc=5",
+     "source": "Wiadomości Onet",
+     "sourceUrl": "https://wiadomosci.onet.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T16:01:36.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
+     }
+    },
     {
      "id": "technology-9c293dca3a2cecb59722",
      "title": "Drugi alert RCB w ciągu dnia. Podniesiono gotowość obrony powietrznej",
@@ -19,7 +51,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -35,7 +67,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -51,7 +83,23 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
+     }
+    },
+    {
+     "id": "technology-1cfa5efe9159a088d21e",
+     "title": "Oto najpopularniejszy komunikat KE w 2026 r. Dotyczy platform dla dorosłych",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQllXZjNibXdKMVk3d3hhN3lOUldwRERieWVGdHlJd19OaGZkYmRrVEw3Y0dINW9aR1J2blh3QlFMazhrZGJjTXVDdWpieHl3eVA4ZHFTWnY5d2xJbHBDRUJEamRMaWtRYWJIWTQ5Vk03OS1Fd2hCbEJoTGN5Y3VrS3dKNHBrTnVXVlZ0ejh2b2p1S1BrY1k1TUFIQlcyRmRfX0V4dEpzVWRlWnhqYTlxZVR3R0NWbHFnVThzY3B3?oc=5",
+     "source": "o2",
+     "sourceUrl": "https://www.o2.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T12:39:59.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -67,7 +115,23 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
+     }
+    },
+    {
+     "id": "technology-38cbba44cd614403cf05",
+     "title": "Napaść na 38-latka koło Kamienia Pomorskiego. Mężczyzna trafił do szpitala",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1YtbjVXaEtqVWVWcjZGejJ4YnFrMDJ4VjAwa0ZRYllCeENYUXh4dkUzd29aQW4zbE5PSXlrcmNYcndydk9XbFI5UWRBUnBpeHZodEQ2RUwyazZrMko1Y3IxRHB6ckx6aVd4SlpuSGFRWS1sUXRSUDVlaC1abm1LYzVwMUVmaXM2OFloc3hIR2JhZFF1b1I5bFZhU0phUllWbEd2dzVpYmVPSTA?oc=5",
+     "source": "Wiadomości Onet",
+     "sourceUrl": "https://wiadomosci.onet.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T11:01:10.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -83,7 +147,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -99,7 +163,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -115,7 +179,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -131,7 +195,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -147,7 +211,23 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
+     }
+    },
+    {
+     "id": "technology-e3c856cc1a860f69a521",
+     "title": "\"Nie zlecajcie AI pisania e-maili\". Ekspert mówi, co to robi z mózgiem",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVWpMZlZpR3B4S2JONzdPN3FqUGV0VkliUXYxNVY0cmRvb3o3Tzc2V0VKTDgxTE5qZEVQVnA0TThIUGNvMmhScTdSSVNqLXROU2oxNjltODYxYmJ6MGNaWGowR3prUFlqYzlWeXFSSnUxdkJUNUxOVlp0MkNmSndNTjVDNGZTUXVKd2xVSkVFTUlMbTFKWUd4anVOaE5RYWRKTXprNWJ5VVhmU00?oc=5",
+     "source": "Business Insider Polska",
+     "sourceUrl": "https://businessinsider.com.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T08:02:53.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -179,7 +259,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -195,7 +275,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     },
     {
@@ -243,100 +323,84 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
-     }
-    },
-    {
-     "id": "technology-848410134a9a034d83f0",
-     "title": "Koniec „romansu miedzi ze sztuczną inteligencją”? Ceny surowca spadły do rocznego minimum",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRUJQSFpWNTE3dElwd0xFU2h4Nlg4aUdCcUVZMGkybFFxcjB5SFJDcW5ZQlRMWEEtYW9LSklSNGdlSVVRbnJwbE1UU3B2NmRCdzF5d05sUzgwN3ItNlZyYmJLR0dRcWs5VnRJelk5a0NJMWVmRUk3MlZ0M3ZDQ3RPWHM3YzVLQzZOSm9qUmZ3ZWpKU05uMFpRRVh0NndSNG5NNFdjb0NpTHZRVzVFQ1lZTVpENksxaTJWYmpoS1NHRkJaVFFrbVF1NUc3S2w?oc=5",
-     "source": "Bankier.pl",
-     "sourceUrl": "https://www.bankier.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T17:00:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T01:37:25.752Z"
-     }
-    },
-    {
-     "id": "technology-e22298d215b0477cbc8d",
-     "title": "PS5 z nowym jailbreakiem! Sony ma poważny problem",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1FHMlV3bEpYelVwSG1RTkZldXQtQV9QNkxuY0ZBS2NPbUdnaHdCdnNkaDFDajhOY2NEeTZIMVFmZ1RqbmpMcno2Z0NYVk9nb096dkpqM252aUdSb05ldmYzc056WmtXLVlnYzR0WnF6WFd4NlppNDFGX1phUXNDMUlNNEhCRW9OWFdoUw?oc=5",
-     "source": "PPE",
-     "sourceUrl": "https://www.ppe.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T15:30:35.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
-     }
-    },
-    {
-     "id": "technology-067d3711ce4a4f24978e",
-     "title": "To może być największy przełom w historii AI. Anthropic wskazuje konkretny termin",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRGRnMzNRSVdtUkt6NW9YWGFjZGxpV1FKbE81UzVyN2Ntb0ZuSXJXanJjU2p0Vkd2cmdjRXZieXB3TnpLeGNSOWhod0FISlNncldRbnNwZi1EWDREZENrbE5DZ0JRa1VXWklVbngzMGxPcnA4Y3hhaXp5cC12Z3lHQ2EyaHdBWmVLMDhIeWwwQldmQ25EWUU1UDZoNEVyR0lqZmVkZEM4NUZHQUFPeF92YkZqcVZ4WWdWVWpNSVMxS2l4dmVZMEdlU1R0cGhCczZuN2c?oc=5",
-     "source": "Parkiet.com",
-     "sourceUrl": "https://www.parkiet.com",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T14:35:17.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
-     }
-    },
-    {
-     "id": "technology-a18a7d2c6e3239be595a",
-     "title": "Dwie kultowe części GTA do zgarnięcia za darmo!",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNV9rLWw3a01sdklEeG9QejBRbmJtek5LRlRjU0lSb25NdW9EbG9jTFBPS010djI4dkpXYzFCSEtITHJFZXl1Q3VjbmZ4bHRDRkhHUkJvUHl3b0RHUnpkaGhTanFqaTJoUEQ4cm9uTnktSHBUVElDWmZ3OVFFRmFSR0dqcTZkUTk3cnc?oc=5",
-     "source": "PPE",
-     "sourceUrl": "https://www.ppe.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T14:30:32.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
-     }
-    },
-    {
-     "id": "technology-2403cf3feb9389331fb1",
-     "title": "Koniec zawieszenia broni na Ukrainie. Prezenty z dronów dla mieszkańców Ołeszek",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVJsb2ZRaTR5RU1DdWN0RWdmelh4LTZMc2tob0JQS3MxSEp5VVBicjB2dTNrQzhaZkZMWXgwbUtSOV8wcV9LSEZIQVBGdmhWaW9lNHc2ZlFKb0JvbEpaaHBjLWxtUlZLcFZBVk93UkJTaldNaW5Jc29JaHZiRzVKM3F2UEFXNlcxQWhKaDdWMm5OQ0REZHNkcU9MLWVIRXBoSmdMZVBEcDBxajRhM1pTa1VrNWw0Rmc?oc=5",
-     "source": "Do Rzeczy",
-     "sourceUrl": "https://dorzeczy.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T13:31:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:02.076Z"
+      "fetchedAt": "2026-12-27T21:28:19.133Z"
      }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'Teknoloji' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-27T16:18:02.076Z"
+    "lastFetchedAt": "2026-12-27T21:28:19.133Z"
    }
   },
   "economy": {
    "category": "economy",
    "label": "Ekonomi",
    "articles": [
+    {
+     "id": "economy-a3401b45706b39ebe63d",
+     "title": "Waloryzacja emerytur 2027 - Wyliczenia przy wskaźniku 3,96",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeS1iM2hrRUlYZHRIbVBNaWFDSGNYTl9ydV8zY2pBSWVPN1FaY3UtaFM0SXJ4enJGLVVmRWM0MjhCZUs0ZlBZTlR1aHZLZUI5T0pNWkN0cTU5UmlYQ3lRdnh2SFZuQ1VwcllPRE1pampsdmQxQ0x0NDJ0S0ZZVTB4a1JLaXlSTVN6cjhKbGU2ZW42ZE5aV0tUVklJaUdaNHlFVlByc3RfYV9sSUlnU195RGxBSE1NejZ6?oc=5",
+     "source": "Gazeta Pomorska",
+     "sourceUrl": "https://pomorska.pl",
+     "summary": "Waloryzacja emerytur 2027 - Wyliczenia przy wskaźniku 3,96 Gazeta Pomorska Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
+     "image": "",
+     "publishedAt": "2026-12-27T20:47:30.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
+     }
+    },
+    {
+     "id": "economy-cfa15014a0774b8a99c5",
+     "title": "„Teraz Chiny najadą Tajwan, to nieuniknione”. Trump oskarża Kongres",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdTAyTFR3ZDJhanZiaVJqMER6cFhLNnRKNlJaclZwNGNmVHgyUFJBbExzX2FKTlZkcE5QYlFBVWpIS185NEVvSW9rb1pHRTBUVVFtSFp1QWc3aWQ2T0sxdm4wSHpDZVh0TFZBLXVvSjhKdU90dFV5LVBjVTRkVndmdWtuUEZGa2tfZEZDenA5VkJ1SzUyWVJuYS1HNi1lWEFSbG5peTg3T0RBWkNta1R3?oc=5",
+     "source": "Rzeczpospolita",
+     "sourceUrl": "https://www.rp.pl",
+     "summary": "„Teraz Chiny najadą Tajwan, to nieuniknione”. Trump oskarża Kongres Rzeczpospolita Pekin ostrzega Waszyngton. \"Zakłócenia i chaos\" TVN24 Ustawa przyjęta stosunkiem głosów 330:0. Trump ma inne zdanie RMF24 MATCH Act czeka na podpis Trumpa. Stawką sprzedaż ASML w Chinach Gazeta Prawna Trump uderza w Chiny. Pekin szykuje bezlitosny odwet WP Wiadomości",
+     "image": "",
+     "publishedAt": "2026-12-27T19:29:22.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
+     }
+    },
+    {
+     "id": "economy-e3479be6145c0964f88f",
+     "title": "Dla kogo emerytura po świętach 2026? Oto tabela wyliczeń netto i terminy wypłat z ZUS",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWtvbXp2SkFWSmV4dkVVTDhLUlFEOHRTeXk2d2hHSUUzeVVjMEVyUkhOZmJmb09mQzkybFBZSVphY1NKbXE4eTFYR1ZYUld1bHZFMmZaOUZGRVA5RTkzN01OQ290WWVzT0FwSU5QNnhEdzctQXA5a1JiWVRpREd0TVdkX2NOeUQ3Z1B1QmVqd2dsNDJNemx0WDJUaF8xcTJBWWhiSHhBblYzemhfQUVNVHN1Q0VxbkZHZl9MLXBn?oc=5",
+     "source": "Gazeta Pomorska",
+     "sourceUrl": "https://pomorska.pl",
+     "summary": "Dla kogo emerytura po świętach 2026? Oto tabela wyliczeń netto i terminy wypłat z ZUS Gazeta Pomorska ZUS zmienia terminy wypłat emerytur w styczniu 2027. Niektórzy seniorzy w tym miesiącu bez przelewu Dziennik.pl Dwie wypłaty emerytury w grudniu. Więcej pieniędzy, ale w innym terminie 25.12.2026 GK24 Emeryci dostaną wcześniej pieniądze z ZUS na Święta, Nowy Rok i Trzech Króli Rzeczpospolita Emerytury i 800 plus przed Wigilią. Kto dostanie przelew do 23 grudnia? Gazeta Prawna",
+     "image": "",
+     "publishedAt": "2026-12-27T18:37:45.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
+     }
+    },
+    {
+     "id": "economy-8cfeda3a0384aecedf30",
+     "title": "Efekt nowych opłat w UE. IATA: spadek liczby paczek z Chin o 40 proc.",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTk9CVW5jZi02Sm5HMzJIc3ZRMmNZd0xnRkVkbTUyNElveURsLUFfTFBmY3NtcGlzM1lESzk2OHYtLWJFeFF0M3lUV2hNTWtWb1Nrc0FmN3hZRDZrMkhTcVlFSUZXU2QwbWRaa1owWEZHSGsxZ2dVelVva2JydVF6YnBnTmRUeHUxeGV5c3lOa2lCT09Jc2lGS1ZmcHNGelRfdDZBVVlQU2xOanp2QXU3b1hmemhHNWw2WDVsTnJ1d0pFd3JaRGtSN1pRVF90a3E5?oc=5",
+     "source": "Money.pl",
+     "sourceUrl": "https://www.money.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T18:04:09.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
+     }
+    },
     {
      "id": "economy-2e7d92fe7549b79b3e2e",
      "title": "Dla kogo emerytura po świętach 2026? Oto tabela netto i terminy wypłat z ZUS",
@@ -359,14 +423,14 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOekpJS0dLMFVkYUl5QVRSRWRkbDY4ZUZ3RlJ5Vk53NVNjOVBEczhJQmlWZ2doSlpnZ2tOdlhEb2VoVTRvR212YnFvWGk4MkRNb0Q2N2FMTXJUekxRdWs0QUdiOXNXXy1tSmxoZlFEc3lqYkVMN20wX2k4ZzVWZnBfc2VZcDB1cHR4UXJ0WGhfNW5NQVowWXpmbA?oc=5",
      "source": "TVN24",
      "sourceUrl": "https://tvn24.pl",
-     "summary": "Cyberatak na jedną z największych firm telekomunikacyjnych. Wyciekła część danych TVN24 Znów wyciekły dane Kanadyjczyków. Nazwiska, adresy, telefony Rzeczpospolita Cyberatak w Kanadzie. Hakerzy zaatakowali giganta telekomunikacyjnego WP Wiadomości Kanada: cyberatak na jedną z największych firm telekomunikacyjnych wnp.pl Rogers: możliwy dostęp do danych klientów — Channel NewsAsia UA.NEWS",
+     "summary": "Cyberatak na jedną z największych firm telekomunikacyjnych. Wyciekła część danych TVN24 Znów wyciekły dane Kanadyjczyków. Nazwiska, adresy, telefony Rzeczpospolita Hakerzy uderzyli w kanadyjskiego giganta. Dane klientów z trzech prowincji zagrożone Bankier.pl Cyberatak w Kanadzie. Hakerzy zaatakowali giganta telekomunikacyjnego WP Wiadomości Rogers: wyciek danych klientów internetu i telewizji KarloBag.eu",
      "image": "",
      "publishedAt": "2026-12-27T14:03:41.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -382,7 +446,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -391,14 +455,14 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLUh6aFRPcEhvVTBpZktaRy1MdjJIajhROTlwSmNFdUczX0QtRDBueXhIM2xqLXowS3dUeVJ2bXRaX2ZXVl9ySXhiYlNSWEpJNW9aQ29TVU53U0hsVHpsUVJiQjhmR2xMUG5oVUdudm1CRllqbnowM2tqWWNFTHJ6OU1TX01uYnpKYWxWX2RXTEtnQUVRMlVFcDF5SWlPeUtoTnRxVWdoamFpQW44c2c?oc=5",
      "source": "Next Gazeta.pl",
      "sourceUrl": "https://next.gazeta.pl",
-     "summary": "Chiny znowu to robią. Tym razem wywracają globalny rynek diamentów Next Gazeta.pl Luksus ma cenową granicę. Ceny diamentów znacząco spadły Filary Biznesu Anglo American CEO Magazyn Chińskie diamenty rewolucjonizują rynek światowy. Vietnam.vn Chińskie diamenty syntetyczne zmieniają światowy rynek. Ceny sprzedaży De Beers spadły o 37 proc. CEO Magazyn",
+     "summary": "Chiny znowu to robią. Tym razem wywracają globalny rynek diamentów Next Gazeta.pl Koniec monopolu. Chiny hodują diamenty w fabrykach, a ceny runęły Wyborcza.biz Luksus ma cenową granicę. Ceny diamentów znacząco spadły Filary Biznesu Anglo American CEO Magazyn Chińskie diamenty rewolucjonizują rynek światowy. Vietnam.vn",
      "image": "",
      "publishedAt": "2026-12-27T13:56:10.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -434,6 +498,22 @@
      }
     },
     {
+     "id": "economy-64207b9c713fbf26d2a1",
+     "title": "2027 r. może nas uśpić. Sprawdzian dla portfeli Polaków przyjdzie w 2029 r.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0pRT2tLaFIyM0tIbHhlc3g1YjFkNi00by04b1VUZlRKeWlXLTBaQTJMbXJsaWdPcE56NGVLbmVFRzFHNmVjcWl3dFhLbFpucHlXRXZiRlZoWkx0c3pocWhBWE9EeG1McF9kcU1TUjNLSURMOXlVYzZtLTNtRDFkQW5xTmZCYW9aTnFoWmhOaGtjUWdud0h5SFJxdnZoenRja1hEMnpWX29NNjZCWVRpbEROWC14M25oeGFjUA?oc=5",
+     "source": "Business Insider Polska",
+     "sourceUrl": "https://businessinsider.com.pl",
+     "summary": "2027 r. może nas uśpić. Sprawdzian dla portfeli Polaków przyjdzie w 2029 r. Business Insider Polska Kolejna transza z KPO w Polsce. Tusk ujawnił, na co pójdą środki WP Wiadomości Koniec KPO. “Takiego przelewu z Brukseli do Polski jeszcze nie było” TOK FM 12,7 mld euro właśnie trafiło do Polski OKO.press KPO w Europie. Miliardy wydane, efekty wątpliwe Wszystko co najważniejsze",
+     "image": "",
+     "publishedAt": "2026-12-27T11:27:27.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
+     }
+    },
+    {
      "id": "economy-72b9307ef3aa1abd3d01",
      "title": "500 zł netto dziennie dla kierowcy. Polscy przewoźnicy pod ścianą",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOTZPNmFZVFZxcHZzcWlnZEtRTjh5OEJEYVNoZEVaTTlnTXNydUFzWDZiSzh6NkJ2YTJ4czd4ZndiZ2cwYklRQXZtUzJKMzMydU1NV2FIeUg5TEtxam9uYXJHdlVMTjFmRWV1ODVrWXRTM0lzQ2tMdjFXdXRHemU5SmkzdnFPTzBYdDFVS0czV0dpbXZncXh0R3E2NkxNeU0yWWU2S19xUzVKdm43NjJybDZLbmJQNEZDR1FIcG4weHdyZw?oc=5",
@@ -455,14 +535,14 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPczhtcUYxSU9oMC1Jc1dtRHNLWmxQZ3FLZmxRajI1aXVaakNjd1M4TEY5bUtNeGczQ1J5Slk0LVV1QU9sWUNyUVl5OThZa2lQMTd1UXl2VFd1ZllYVkU0LWJKWF9vRGt4MHdnNHBGNnlmQl9VYi1rOXo0ZTJBb3hkVjRpT1JSVjFjLUlVVkVFc3ZLRS1JcndMZlBndGk3eGszSUJBSmtVNVRoRG9vN3VBdml0ZWNqbS1sQ1h1M0hXWGZ0cFI4V0E?oc=5",
      "source": "INFOR.PL",
      "sourceUrl": "https://www.infor.pl",
-     "summary": "O ile wzrosną emerytury od marca 2027: kto i kiedy zdecyduje o wysokości wskaźnika waloryzacji INFOR.PL Zmiany w wypłatach emerytur w 2027 roku. Ważne informacje dla seniorów Forsal.pl Wszystkie emerytury będą zwolnione z podatku w 2027 roku? Oto nowe wyliczenia Gazeta Pomorska Waloryzacja emerytur 2027. Sprawdź, ile możesz dostać na rękę [WYLICZENIA] Dziennik Zachodni Emerytura w górę, czternastka w dół. Policzyliśmy, kogo to dotknie w 2027 roku naTemat.pl",
+     "summary": "O ile wzrosną emerytury od marca 2027: kto i kiedy zdecyduje o wysokości wskaźnika waloryzacji INFOR.PL Waloryzacja emerytur 2027. Sprawdź, ile możesz dostać na rękę [WYLICZENIA] Dziennik Zachodni Oto wyliczenia brutto i netto emerytur po waloryzacji 2027 Gazeta Pomorska Emerytura w górę, czternastka w dół. Policzyliśmy, kogo to dotknie w 2027 roku naTemat.pl Seniorzy odzyskają nawet 800 zł. Taki będzie zwrot podatku dla emerytów 27.12.2026 GS24",
      "image": "",
      "publishedAt": "2026-12-27T10:53:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -478,7 +558,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -487,14 +567,14 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1N5YjhHb25oRldxdnMzVVZFRDh2TjQ2TFAwMnY1Qnljc3d3dkZyUEF5TDhxbHQ3Z3JlbVF6cWNQa0ZnVmpYTkZLLVQwbnF1N2txeDBfV3YtdWI1SGhkUjJodnpQY0xqV25XMzlubzdiLWRaaThJNThRZ2lLNG1OVGdlUURfdS1Nb3RYN2ZzdjhqdU1OME1WUmRhankzV3UtdE0tak1BY0pFMXp1UEo5RUVBMA?oc=5",
      "source": "Fakt",
      "sourceUrl": "https://www.fakt.pl",
-     "summary": "Ile naprawdę zarabia się w Lidlu? Sieć podnosi pensje w 2027. Tyle dla kasjerów Fakt Tyle zarabiają w 2026 r. w Biedronce. Oto dane dla kasjera, magazyniera i kierownika Business Insider Polska Właściciel Lidla podnosi pensje. Oto stawki od stycznia 2027 WP Finanse Podwyżki w Lidlu i Kauflandzie od 2027 roku. Tyle zarobią pracownicy PulsHR.pl Nawet 6750 zł dla kasjera. Sprawdź, ile płacą Lidl, Dino, Biedronka i Kaufland PulsHR.pl",
+     "summary": "Ile naprawdę zarabia się w Lidlu? Sieć podnosi pensje w 2027. Tyle dla kasjerów Fakt Tyle zarabiają w 2026 r. w Biedronce. Oto dane dla kasjera, magazyniera i kierownika Business Insider Polska Właściciel Lidla podnosi pensje. Oto stawki od stycznia 2027 WP Finanse Podwyżki w Lidlu i Kauflandzie od 2027 roku. Tyle zarobią pracownicy PulsHR.pl Takie są zarobki w Biedronce w 2026 roku NewMedia24",
      "image": "",
      "publishedAt": "2026-12-27T10:03:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -503,14 +583,14 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMFpBb3NheTVuQ1RZRUMwdmktQTVBMTJ1b3BDd00wQTVndk5VVWgtTnYzM1E2YzM5MGhsc1ROLTZEM2lObFBZeXI5ZmpKaDA2aVNJSGFIRl9xTHp5cHRDd3Atc1F1UHFlQXNRYzg1VUgycjZvNHdVaGZrc1kzdkdkU2JGSEZIOV8yd2R0OHJ3dFl5SmFhYUJjTDdKRDB2RktRUHpSMGwyempUMzlHd01pNUZUY29ZUy1NR3NNRUxNLTRIaEdvSy1NZWFMN1FPaXF3Q2lSeW9GNkM?oc=5",
      "source": "Rzeczpospolita",
      "sourceUrl": "https://www.rp.pl",
-     "summary": "Imię, adres, telefon i numer karty. To mogli przejąć oszuści w sklepach znanej marki AGD Rzeczpospolita Cyberatak na znanego producenta AGD. Mogły wyciec dane kart kredytowych Rzeczpospolita Australia: Electrolux Group: cyberatak na nasze sklepy online mógł dotknąć 18 tys. osób wnp.pl Urzędy przechodzą w tryb offline. Australijski rząd obawia się cyberataków TVN24 Electrolux wstrzymał płatności w pięciu sklepach internetowych. Badacze wykryli kod przechwytujący dane kart Magazyn MANAGER+",
+     "summary": "Imię, adres, telefon i numer karty. To mogli przejąć oszuści w sklepach znanej marki AGD Rzeczpospolita Gigant AGD informuje o cyberataku. Dotknął klientów na Antypodach Money.pl Urzędy przechodzą w tryb offline. Australijski rząd obawia się cyberataków TVN24 Electrolux wstrzymał płatności w pięciu sklepach internetowych. Badacze wykryli kod przechwytujący dane kart Magazyn MANAGER+ Cyberatak na znanego producenta AGD. Mogły wyciec dane kart kredytowych Rzeczpospolita",
      "image": "",
      "publishedAt": "2026-12-27T08:52:26.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -519,14 +599,14 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHZodUJrQ0FhczlpbFF4RjUxR3M1U05xYzA5V28za2pJVFpmS2JOd2dhQzRWN1BwRl9JV203Sl8zMm9qaUUtTGNPOW9aN1llRUtLYmRBZ3hRbkk1YjFWQmxIbktXODhFWFRmUXJBWktqMHdXWERzcWpQaTNwbnZOVUlIMGdaMEZOaEgzaW5HWFNHT1ZXU1QwWm1rU2JhY09OQTlXTnF2M29xc2tLNTM0?oc=5",
      "source": "Wyborcza.biz",
      "sourceUrl": "https://wyborcza.biz",
-     "summary": "Opłata paliwowa w górę od 2027 r., a co z tarczą CPN? Kierowcy czekają na decyzję rządu Wyborcza.biz Tyle kosztuje paliwo w drugi dzień świąt. Ile zapłacimy na stacjach benzynowych? Polskie Radio 24 Paliwowe trzęsienie ziemi na stacjach. Po 29 grudnia benzyna 95, LPG i diesel już po tyle. Mamy najnowsze zestawienie Dziennik.pl Ceny paliw po świętach. Tyle zapłacimy za tankowanie TVN24 Drożej niż przed Wigilią. Takie są teraz ceny paliw Money.pl",
+     "summary": "Opłata paliwowa w górę od 2027 r., a co z tarczą CPN? Kierowcy czekają na decyzję rządu Wyborcza.biz Co dalej z cenami paliw? Kierowcy czekają na decyzję rządu TVP Kraków Tyle kosztuje paliwo w drugi dzień świąt. Ile zapłacimy na stacjach benzynowych? Polskie Radio 24 Diesel nadal poniżej 7 zł. Co czeka kierowców po 1 stycznia Farmer.pl Ceny paliw po świętach. Tyle zapłacimy za tankowanie TVN24",
      "image": "",
      "publishedAt": "2026-12-27T08:29:49.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
+      "fetchedAt": "2026-12-27T21:28:21.616Z"
      }
     },
     {
@@ -576,98 +656,34 @@
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-27T16:18:04.741Z"
      }
-    },
-    {
-     "id": "economy-912b59bc934617480e01",
-     "title": "Optymalizacja podatkowa na giełdzie. To już ostatnia szansa w tym roku",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUG5kTzU4TnpPbjRBWWcyQmt2WXVuOFZVUVN5NVFISTRmR1ZZcEJaTTJYV25oSk1UZHJUNGc4S1hnQzFfY0VhS0FNZm5PYVp1S0p6STBienkybi1qM0lXanNIX0hfU3MxVWdsOG5vOWJSYk9vT0d3bmRJOV9wQVNac2p0Yl8wbnZydEFrUVZCZmpqbE0zTFhVYTVMQWdIVmxBUWV1N19hSjl6NGxBbjRjblNSMW1QYTlBZ21DdDhHUQ?oc=5",
-     "source": "Business Insider Polska",
-     "sourceUrl": "https://businessinsider.com.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-27T07:59:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:21.311Z"
-     }
-    },
-    {
-     "id": "economy-5cd58a5327acc9d02b0d",
-     "title": "Kolejny taki dzień w pogodzie. Mgły, deszcz i temperatury na plusie",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUxQcVlnV3dvZTY0RUxIWVBsYy1yaDZGSlJLLV9rTHY0LThzaVJCSEV6ekFNbElBMFpXb1VnNEhrOXlQX2FyUzBzREJzRkI4aTlSQVRmbjJGWXViNUJWa1pEaURncDkwbjMxSENXUUJQU0V0eDZkRmZXbUEzY1RQdzdtdE9zbXVoZnkyNnhKMWU2b3c3azNEZVVGN3JWVWdaZG5pUlFhZE1FWERa?oc=5",
-     "source": "WP Wiadomości",
-     "sourceUrl": "https://wiadomosci.wp.pl",
-     "summary": "Kolejny taki dzień w pogodzie. Mgły, deszcz i temperatury na plusie WP Wiadomości Pogoda na dziś. To będzie ciepła i deszczowa niedziela TVN24 Prognoza pogody na 27 i 28 grudnia: deszcz, śnieg i silniejszy wiatr, miejscami mgły Farmer.pl Pogoda na niedzielę i poniedziałek. Mgły, opady śniegu i silny wiatr Radio ESKA Niedziela przyniesie wyczekiwane rozpogodzenie? Codzienny Poznań",
-     "image": "",
-     "publishedAt": "2026-12-27T06:24:12.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:21.311Z"
-     }
-    },
-    {
-     "id": "economy-9ab303968b6606685abb",
-     "title": "Brytyjskie samoloty zhakowane. Tak Rosja wpłynęła na GPS",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUkU3cXhTcXNyVENFbXFSUjExN1czZzdMRmFDSGRwMUgyY2NTTlljb1NycTdhcng2aE42SXBYd2F4VVMtZDhYQW5ZZldfUWRreGtkOGFDYkFnMlBZNXE4VUtBRXBKcWZiclRSVjUyR3JGSGstOThkbm5acGViNVpwdmFyS2dYTGdUbkJ4ZnVPMG54d2ZMd2xuR2dwRU4wcGk0MC0yWEM4ZkF3emVOVjZqLXVZeDFRMFBhb3c?oc=5",
-     "source": "Money.pl",
-     "sourceUrl": "https://www.money.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-27T06:19:12.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:21.311Z"
-     }
-    },
-    {
-     "id": "economy-d733c1b702b6d8556ecc",
-     "title": "Zakupy w niedzielę po świętach. Te sklepy będą dziś 27 grudnia otwarte",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2VWQTRCUEh1VWxDZUJPSmlVYzJCb1N0NFY3TDJlOGlhM0NyLVg1N3RRSnRWY0U0dGpQT3ZESkxRb1FpYnhyNlhMM1NHX1JHS0daelo0bEpKaEpfRW1QVmNqLVgxVDctOW1rbFlzbU5KYTFXdjd6M2tNeWwxNzZOaUVmWEFBVmlCSl9VMjVSVDBtbFhSNDdrX1h3UHZGQzJQRnV0alhwOG9qYUJhQXc?oc=5",
-     "source": "Wiadomości Onet",
-     "sourceUrl": "https://wiadomosci.onet.pl",
-     "summary": "Zakupy w niedzielę po świętach. Te sklepy będą dziś 27 grudnia otwarte Wiadomości Onet Czy jutro jest niedziela? Sprawdzamy, kiedy Biedronka, Lidl i Dino otworzą sklepy po świętach Gazeta Prawna Niedziela handlowa 27.12.2026: sklepy otwarte 27 grudnia czy obowiązuje zakaz handlu. Czy dzisiaj jest niedziela handlowa? Forsal.pl Niedziele handlowe 2027. Wiadomo, kiedy sklepy będą otwarte SadyOgrody Niedziele handlowe 2027 – kalendarz. Kiedy sklepy otwarte? Wroclaw.pl",
-     "image": "",
-     "publishedAt": "2026-12-27T06:09:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:21.311Z"
-     }
-    },
-    {
-     "id": "economy-d51d8b4d6223bd7a231f",
-     "title": "Wyciekły nawet kody CVV. Właściciel Przelewy24 potwierdził cyberatak",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVzhROWpSeUJLejRiUDBxSFpiVFRCVXNfNFE4blZEYjFQdm9rOTU5YzVmOHNMQ0JLZi04dmY1Wms1cldRSTlwZjdETE9XaFlGSDBhdEdORFBDeWIyb2RsTkFoWnFnWklESU9yQmZxMWFkWUY5eWw3WFl0Umt5aGozU1FUblpRbTZBT0JoaXJFcnlhanM?oc=5",
-     "source": "ITHardware",
-     "sourceUrl": "https://ithardware.pl",
-     "summary": "Wyciekły nawet kody CVV. Właściciel Przelewy24 potwierdził cyberatak ITHardware Cyberatak na Nexi. Wyciekły dane kart płatniczych, w tym kody CVV Cashless.pl Kody CVV wyciekły z Nexi. Do włoskiej grupy należą Przelewy24 Bitcoin.pl Świąteczna fala cyberataków w Europie. Hakerzy uderzają w sektor finansowy, energetykę i administrację Magazyn MANAGER+ Cyberatak na Nexi. Wyciek danych kart i kodów CVV Bs.net.pl",
-     "image": "",
-     "publishedAt": "2026-12-27T06:01:30.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:04.741Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'İş dünyası / Ekonomi' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-27T16:18:04.741Z"
+    "lastFetchedAt": "2026-12-27T21:28:21.616Z"
    }
   },
   "politics": {
    "category": "politics",
    "label": "Politika",
    "articles": [
+    {
+     "id": "politics-74c020ee2860106c7260",
+     "title": "Ten spór dzieli koalicję rządzącą. A Karol Nawrocki się zgodził",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkhQeVpuV0dlSjFKdTd3NW5zZWt0YVc0WThXcElRakJvZGxaV09QTDQ2SnFoWENDMUZnWFlSLVZ1OW1IMVhNUGV0QUJKRzFKWUtGNGp2cy1QODdDa0VZWG84cjJiUnc5a1NldnI4ektiQUJRZXFFdDJ3UVBXdE42TUxuNGh5YTltYnN5V21yaEdNQ0FxSWwzbTZzQ2VscU5xLWxPMy0yZnZlV0VWdmo4UGlUbGlLMjNR?oc=5",
+     "source": "Rzeczpospolita",
+     "sourceUrl": "https://www.rp.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T17:01:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "polityka Sejm rząd prezydent",
+      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:24.495Z"
+     }
+    },
     {
      "id": "politics-ad7d5456c3dc82c7438f",
      "title": "Dwie ustawy zawetowane przez Prezydenta RP",
@@ -681,7 +697,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:07.294Z"
+      "fetchedAt": "2026-12-27T21:28:24.495Z"
      }
     },
     {
@@ -697,7 +713,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:07.294Z"
+      "fetchedAt": "2026-12-27T21:28:24.495Z"
      }
     },
     {
@@ -713,7 +729,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:07.294Z"
+      "fetchedAt": "2026-12-27T21:28:24.495Z"
      }
     },
     {
@@ -971,34 +987,50 @@
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-24T11:36:46.250Z"
      }
-    },
-    {
-     "id": "politics-1e200e04e9a385ee0c62",
-     "title": "Jest reakcja na weto Karola Nawrockiego. \"Dostanie pan to\"",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEcyU3dNclhmS01XMkY1VXM2XzZaWTdUYjNKR2tXcFU4Q2NlTEkxd2pFbFUxdTZ0Y0VWQ3ZnN2JtNmNSSU1HY1JaWnR0ME9RQlZEbkZsbTNLYUVaWk1YODFwU1c2Y3pMTDh2V2NNaUdWeTdEOHFvR1ZadERDcXJzczhlLUFKM2ZLWDlOR19VVEFibzBQb3dsNkp1OEVJaFBSNlFpemg4OUM?oc=5",
-     "source": "Fakt",
-     "sourceUrl": "https://www.fakt.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-22T15:05:34.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "polityka Sejm rząd prezydent",
-      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-24T11:36:46.250Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'de 'polityka Sejm rząd prezydent' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-27T16:18:07.294Z"
+    "lastFetchedAt": "2026-12-27T21:28:24.495Z"
    }
   },
   "weather": {
    "category": "weather",
    "label": "Hava durumu",
    "articles": [
+    {
+     "id": "weather-17f7b798d627a01cacec",
+     "title": "Prognoza pogody na tydzień 21-27.12.2026",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1keTl5anUzMzFGek5zZFpkZEZRa3JjaG1TY3RsbEFIZklsNUNoOU84c3B3SHUzQkl0U0V5d2VwdHZmTDQycUs5UzZYRXEtVE0wSTlSaGd0VlRXbU9CSFZOT2kxT0pnb25W?oc=5",
+     "source": "IMGW",
+     "sourceUrl": "https://imgw.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T17:20:32.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
+     }
+    },
+    {
+     "id": "weather-6ad1d2ebfcc624c44ee9",
+     "title": "IMGW ostrzega przed oblodzeniem na południu kraju",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjRPSjI2RnZ3TE9CS1k2MDJsOXpTUWttZUZMWHo5QnlXcWMyMjUtQUxGWXhYQ2c2RzhmZ3I3YUhDOGNNRTg5TlkyamprU0JmNkM5Y2Y5a1NTQ1FIX2Zaa2cxX1B4eFc2cDRWNU91UjJuMVB5Z01YN2Q5SzR6UVhvaEQwZGZuN2I2MUZIckV4enFaZw?oc=5",
+     "source": "RadioMaryja.pl",
+     "sourceUrl": "https://www.radiomaryja.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T15:48:12.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
+     }
+    },
     {
      "id": "weather-a0608c199186a5d32f22",
      "title": "IMGW wydał ostrzeżenia. W trzech województwach pogoda zrobi się niebezpieczna",
@@ -1012,7 +1044,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1044,7 +1076,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1076,7 +1108,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1092,7 +1124,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1108,7 +1140,39 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
+     }
+    },
+    {
+     "id": "weather-f569b6cf3e9576bae410",
+     "title": "Prognoza pogody na 27 i 28 grudnia: deszcz, śnieg i silniejszy wiatr, miejscami mgły",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE5ZTW5fd1NnX2ZoYlNrOWxUcURGODNrQXFXeWpNV242NDFicFJMWnZjOTRTNld0N1VUQ09tTFFYcU5mVlE0dFZkU1VqVmdKLVh2N1JUTGEwNHl6cWlwOUtyT0M0V0wyNFRPNk0ycDBhcUlUSDlObnVxeDZWV1RtbWFMYXoxQWIxZVplT3JpZlVReDZzMUt6SU0xaWZCVkxvS2tvUTJPQUNVQTgyS2I3UVdNT0hVbUowRUpZUjF3?oc=5",
+     "source": "Farmer.pl",
+     "sourceUrl": "https://www.farmer.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T06:25:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
+     }
+    },
+    {
+     "id": "weather-cc2af26391bd7e75fb24",
+     "title": "Prognoza pogody na sylwestra i Nowy Rok gotowa. Po imprezie poczujemy niezłą zmianę",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQzd6Njk4bENMUURudXg4dUdjWTJVd3hfMjlmbVZDZkhnX1ZHaHhlU2w3eDJhTE1GZ0VCMmhfTE5VVVJYZURuMThqWDZ0UnZmaVBab1BGNHNSdDY3X05nV0ZzeURoUHZQVU9MWEJjaE91ZnBrRWVRWXoxNnF0bzhfUUxDRGpYUEh6dldRMDZNNjNUT1Z2a2pOTGNTOVBrakRjb3JnUzlFVFlvT0Ey?oc=5",
+     "source": "naTemat.pl",
+     "sourceUrl": "https://natemat.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T05:12:01.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1140,7 +1204,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1156,7 +1220,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1188,7 +1252,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1204,7 +1268,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1220,7 +1284,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     },
     {
@@ -1252,84 +1316,164 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
-     }
-    },
-    {
-     "id": "weather-eea6eac44b07e351c6b1",
-     "title": "Pogoda na dzisiaj - Warszawa i inne miasta. Uwaga na gęste mgły",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlpxSkFSbGRUWmlNc0dHcGJLSTZmOHFIeHl2WG41Tm15WUZfbFZ5VEFmVHFtTWxocy1SQWY3TjFlUU9aM2dBQTdwMHRoYVJuMGZ1UE5SUWg3S3JoUHZkZkxHLTJKMi10c1A5WXVXY2loNFVDTXZrUi1xQXl2c3dMSlFncHlCUmpJcWd5ekFCcFFmQnkzaDBaYkgySTB5YTRhX1hYUjA2dE9yVzhCWERF?oc=5",
-     "source": "Dzień Dobry TVN",
-     "sourceUrl": "https://dziendobry.tvn.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T12:29:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
-     }
-    },
-    {
-     "id": "weather-d34f315bfc8a05fe38a1",
-     "title": "Trudne warunki na drogach w sobotę. IMGW zaapelował do kierowców",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGJhNndMdENmcEVsU1hnTjYxeEIwa1FoRDRrVHpNNTA0SEFzUnFrcWJzckZHTEdSSFQtT1dielRJNGpqT2JIZFdyWW95RHdOcWhyLVFzWUtHVkYzN3ltUk1XUGZqV1JxX2U5NnhXZjJkR192cVZnTXhfaEUxWWh3MVZhVWNJN2VqbFBlUVQyWDBVM0hTQjhHalBlZVJPV1k1eVAw?oc=5",
-     "source": "Radio Zet",
-     "sourceUrl": "https://wiadomosci.radiozet.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T10:46:37.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
-     }
-    },
-    {
-     "id": "weather-67c8447d1780bace736b",
-     "title": "Pogoda zaskoczy na koniec świąt! Nawet 9 stopni na plusie, ale IMGW ostrzega przed mgłami",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWZZWkFDcUt1bkM0MUZoZzAwSTlIamtGaVd1THNmc0kxYTVQblkxZGNXd0UyNjlfc2g1emF3MGh3Ykt4YTlENUl1M3lFcTg4MjRDSnFlRVRiaWd3SS1wTXBpRFNjZUR3d3AzMXhYcGRtTWZwU3ZsNk03TVJodURwa0YzeGtoeTIySjFrSmlrNHk1NVc3VUxUUjBPbEduYW5PZ25fNm1pcXoxTWFsSTJhdzdR?oc=5",
-     "source": "TVP Katowice",
-     "sourceUrl": "https://katowice.tvp.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T09:55:04.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
-     }
-    },
-    {
-     "id": "weather-2f1edaa43a62bed6b5a2",
-     "title": "Drugi dzień świąt pod znakiem deszczu. IMGW wskazuje regiony, w których będzie padać",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOME1VUFo0S253dndhWV9rVzZlb3pIelBsLXhoVGhIa0E3TnpWdnlKcUdONzhMOUdiZURnZ2tPT3ZYV0tHaWJGaC1GMlg4R1RsWVNTX01FbVpXeFVvRHZTUjR5OW5QdUw4UmowUGxVeGFyUVM2T0RJWE5Mcll2SXpOMWwzaldqY0RpRGpncWs4VUlmdTVZT0tXRWdGZw?oc=5",
-     "source": "Polskie Radio 24",
-     "sourceUrl": "https://polskieradio24.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-26T08:00:44.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:09.523Z"
+      "fetchedAt": "2026-12-27T21:28:26.718Z"
      }
     }
    ],
    "explain": {
     "why": "Google Haberler'de 'pogoda prognoza IMGW' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-27T16:18:09.523Z"
+    "lastFetchedAt": "2026-12-27T21:28:26.718Z"
    }
   },
   "culture": {
    "category": "culture",
    "label": "Kültür & yaşam",
    "articles": [
+    {
+     "id": "culture-aed5fefd963e5f59771b",
+     "title": "Fala komentarzy po kolejnym odcinku \"Rancza\". Widzowie jednogłośni",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1A4bHpKRWRHeU1naWtsN2dwSEhqVVIyYTRURzNKakNmOUJDVGFsakxDYm9fN1pyWEJJWERyTjFUNWljV2xtMXJvVmE3aGc4b0RLRVJiU0loV3ZyY0VfTFVaVFplVGc0YnJLeFJvd3ZlVllXRngyWEhydWxDaGJkbU1nTFB6TWQxWTFZdTh3?oc=5",
+     "source": "Plejada",
+     "sourceUrl": "https://plejada.pl",
+     "summary": "Fala komentarzy po kolejnym odcinku \"Rancza\". Widzowie jednogłośni Plejada Ranczo: sezon 11, odcinek 4 - recenzja naEKRANIE.pl Ranczo. Zemsta wiedźm - Odcinek 6 Sezon 1 - streszczenie odcinka Telemagazyn „Ranczo” w TVP. Czy jest dziś nowy odcinek? Taka decyzja nadawcy po świętach RMF FM Zwrot akcji na ostatniej prostej. Ten polski serial wyprzedził \"Lalkę\" Dziennik.pl",
+     "image": "",
+     "publishedAt": "2026-12-27T20:53:10.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-5847b621e72326739a67",
+     "title": "Świąteczny tryptyk Julii Dybowskiej: sesja na tle choinek, szampan w Dubaju i smażenie się na Malediwach (ZDJĘCIA)",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSm1iQjlXbTBGcXhkbFE4ZnAtczdZQVFWZmZ0LVU1VW80WWt3U01hc24yd01JMWdFZE9ONVZsQzloblMwd2tWQTYzcFdPWlBHOHpiX09rTGFrTXJIR0YwWG5tbThiLUV1YzZFc25YREExYk1ienF2R0pLVHRUSUdEUUlYTXc0bFRkV01USFN0a2UzWUk2UWEyT25feS11c00yMjVNWS1EZHRjXzlwMGtpcHlSS1JvaHlSMFNzT01JSDdNb0FVS19qbGZXcnBNVHo1cTBwdXlWcGlwR1M3ZFJsYXVIOU03dw?oc=5",
+     "source": "Pudelek.pl",
+     "sourceUrl": "https://www.pudelek.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T20:30:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-a28a301c2b6665e737f8",
+     "title": "Książulo wydał 2200 złotych na świąteczny catering od Gessler. 'Straszny wstyd' to dopiero początek",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3U4Q3M2NTl2em5GdDRDUVFBRVU0VXh2LVg2WHRuemZDbExXRmtfUlpRZEtqSDA2NzByQnRBTTZJa2NjSjB0Y21RbmRLUk9Ca0htTzZTd05lZGpRSEw3c2p0R0dIQkdZTmlYbXBiQThLRWxXbFExTEZxcnVyTGUxOHV4X29IcUIxdGZZSEZtSmEySzZaR1ZKWFdtdVp4Rk81OWlyUTNXN1Rjd200bEdiYVNmb1oxbzQ?oc=5",
+     "source": "Plotek.pl",
+     "sourceUrl": "https://www.plotek.pl",
+     "summary": "Książulo wydał 2200 złotych na świąteczny catering od Gessler. 'Straszny wstyd' to dopiero początek Plotek.pl Magda Gessler odpowiada na krytykę cateringu Książula? Wymowny wpis Pudelek.pl Książulo skrytykował catering Gessler, później restauratorka zabrała głos. Wymowne słowa Plotek.pl Książulo przetestował catering Gessler. Tak potraktowali go w U Fukiera Fakt Książulo krytykuje świąteczny catering Gessler, a Magda odpowiada. Chce spokoju Pomponik",
+     "image": "",
+     "publishedAt": "2026-12-27T20:11:22.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-e7eac4fe6d8ce2ae5e5b",
+     "title": "Zerwała z wulgarnym wizerunkiem i została wizażystką. Tak dziś wygląda \"Duża Ania\"",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRlJEbGtZTGlMWU85UWhfaXY0VWJGa21ZNTd1Wm5BSlhWeXdzWlJYek1maWxQa054WVJiLXNyV0lWb0hWOHBlR0F6NnpTdEgycXFZOUoyTlpqd3pQNzh0aEJ1d25tc1RkdHc2Z1RaQnd3cjM5RnROWVdadVpxM3JnZlVPMy1oemp3T0drdjNRWE9idlNNZ0g4QUhwNUhxVzJ4MjlmQ0dzQlZaQzhFRUZYTVN4czNlM3JwU296ckpEeEVSbzZXeWg1YlROM3FhamFxYUNmNE9taDVzQ0lyZHpLQ0lBeVpydTYxUXlB?oc=5",
+     "source": "Pudelek.pl",
+     "sourceUrl": "https://www.pudelek.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T20:00:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-ec5d567c24b58237b36b",
+     "title": "Iga Wyrwał ostro o Bożym Narodzeniu. Padło osobiste wyznanie",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbzRtZHd6S1NVNjgyMDlpUW5UOHVSTWxuMW1rZ2xEcXhLbGhnbmVKQ2NmcXc5YWNrWFU1YklQc2htQk5uX243dHg5T28wUndnNmFpU0tlM056c0JvRlRzdjZxOVlKZGoyc3Vod2ZfbUVUQ1dlWDdkMGRsbV9VbnREQllDMThJUk84NFZKRURWbUlOeWkwYmhkdFlCM05vZEJvWS1VV3JDWGIyU0tLdWlITGR1dkVSWERTU3AtbUktQU5lWWp6YUU0MmZIU0xzR0xsd0tyYUtNU1pyREtiaks0c1E4QQ?oc=5",
+     "source": "Pudelek.pl",
+     "sourceUrl": "https://www.pudelek.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T18:40:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-9c953c5be7dcb1d775a1",
+     "title": "Sylwester w hotelu Kuby Wesołowskiego? Przygotuj się na spory wydatek",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHNTSFBvWEc5WUxOaGxzZkpPTTFmaEdDek95Z0lPZ3RKalJxTnBsa2w1U3YteTFTY2hOM2tRVmRiWHpta3dvcEtaZ1VOTVJHOEE1WVRXQ0xZa3ItOWVKVnpSR2xBejR1WHlpZzdveVpKNmlrUll1OU5td2liSi1FM3NpUHdEbi0xU0kyakNTUy0yNk5obzNfNDRwbWE1YW5jZjBnMnNvT2tzNjZtRHNsVXVzYjMwd29vVkpWWUZiYw?oc=5",
+     "source": "Plotek.pl",
+     "sourceUrl": "https://www.plotek.pl",
+     "summary": "Sylwester w hotelu Kuby Wesołowskiego? Przygotuj się na spory wydatek Plotek.pl Jakub Wesołowski zaprasza na sylwestra. Jest ważny haczyk Jastrząb Post Jakub Wesołowski od lat prowadzi hotelarski biznes. Wiadomo, ile trzeba zapłacić za sylwestra. Para musi głęboko sięgnąć do kieszeni! Kozaczek Jakub Wesołowski organizuje bal za 699 zł od osoby. Nocleg w hotelu trzeba opłacić osobno Styl.fm",
+     "image": "",
+     "publishedAt": "2026-12-27T17:46:41.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-03452f51111d68993719",
+     "title": "Madonna, jej WYGŁADZONE LICO, córki i młodszy o 38 lat wybranek spędzili święta jak z bajki. Fajnie mieli? (ZDJĘCIA)",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQzhQdnN2RWl4bm12R0RRRGtfY0JicjJvdmxtUXYxT1RGLXpKdDdzN2VXLVVzMWc5SFVXWXR6UWtKQ2JMejZMUlRKVzFyLV95T2dNTVMxUUNUdlhIdG5iRFFxSENoN3ZLa25ibmpmMVY0bU1QMElOeGlXSGdwOXNONkJOSlpQajgyWXBuN214WGFlT1UtZ0JORGZsdnN1S1RLWGl3elF0b3p2ZmY4dFFSWms5amktOHRXdzBpMWpadlRoOU1UWHRSLTYwdWtSRTZLRmp5NzNtNE1Ob1hVeDBsRXJFTHRZZw?oc=5",
+     "source": "Pudelek.pl",
+     "sourceUrl": "https://www.pudelek.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T17:40:27.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-4ae04bcf88f6cb574c00",
+     "title": "Kate Middleton i 14-letnia Georgina Sperling. Ekspertka wyjaśnia świąteczne nagranie",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUVXTjdhcGhFZ0tmNVc3enMtVU5FOTRMa3d4eHEtbXcxYU5pMTZqa2ctMzd3Y1cwbkpObGhtSHFYTkNBNmh4ekNfY1pWTi01ZVNxVmdIN2gta0R6ZFJfR1FMSlh5Yjg2LUVXQXNLNG91dVdQNTI0T3ppaV80Uk9ySXdnWTBxVkZIRGJ0cHMzaTg5cm5DY25RcVJuRHVWYThET1Vr?oc=5",
+     "source": "Jastrząb Post",
+     "sourceUrl": "https://jastrzabpost.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T16:23:22.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-8f8917bc0788b84f032a",
+     "title": "Musiałowski wyprawił bal w swoim zamku. Towarzyszyła mu brytyjska projektantka",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSlJYTlNiZlctbm1IMkZtMVlDVnVLaHhPR1AtQVZtNkdFbDR0YjFsU3l6Nmp1bUo2NWxya3FEa0p5VGFBSXVFeGFwU3BNUVpHYlN4UC1lWDlzQ05Za2EwMDhKc1QyMVJTM3hDY2JSVzJ5VUFxakhPMkFqbVFUQkpLOUZ3SGFBQWFEcjBTdHFDTEhNYk0xSXo1ZnlQWVdFYVV4UnMtUjBuS2JyekthRGVvVVVCU1Z3Qjl2TVFRTVljZjlkbm5IWmtIWnNXUlVLTzg?oc=5",
+     "source": "Onet",
+     "sourceUrl": "https://www.onet.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T15:59:59.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
     {
      "id": "culture-2165e825216e9ee92aa1",
      "title": "Kowalewski i Suchora. Ich miłość wywołała skandal",
@@ -1344,6 +1488,38 @@
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-27T16:18:11.811Z"
+     }
+    },
+    {
+     "id": "culture-f48f128d949068a730d7",
+     "title": "Przejmujący wpis Marka Kaliszuka. Internauci okazali mu wsparcie",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnZuYzdFNXk2TEFQNVlPbFlQN2pmVHFJdXFSZnJZTGtYc01HZkgxWWxVendFYzliSW1nbWNMdXdpVUxoVlJPV3FPLVo0WG5VUDRfOW9UZmdkellnS3lybW9HamZXTzE4LUxiUko3aDlkWlZ2UXJqZ2VicGlRekkxdGxPQm52Tm5Rb1NydUNVcmtnTTc3OGV0cDJWOGxEVXhkVUszZ1Bn?oc=5",
+     "source": "Plejada",
+     "sourceUrl": "https://plejada.pl",
+     "summary": "Przejmujący wpis Marka Kaliszuka. Internauci okazali mu wsparcie Plejada Marek Kaliszuk w żałobie. Aktor poinformował o stracie bliskiej osoby Super Express Smutne wieści od gwiazdora „M jak miłość”. Marek Kaliszuk przeżywa osobisty dramat. Płyną kondolencje Kozaczek Marek Kaliszuk w żałobie. „Dziś straciłem bardzo bliską mi osobę” RMF FM Smutne wieści od Marka Kaliszuka. Tuż po świętach aktor stracił bliską osobę Radio ESKA",
+     "image": "",
+     "publishedAt": "2026-12-27T15:32:19.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-3ec805665dcaf396e838",
+     "title": "Naturalna Salma Hayek z mężem miliarderem i 19-letnią córką przygotowują się do podróży na lotnisku (FOTO)",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOFhNNDNRbzluM3RjY2tKWUVrTTNlbDZrQkFfTnp0czcwME1pRWFDdV9jS010Rjd6OFNZMU45Ry1ZRHlvUGRFbXdKazFVLWoxdXFZMHBzOHlVcTQwRkVObG1xbnhGVkhNSVBwZzhPVkNHZlIzT0MyenpJU3RHNl9YSFhBb3ExVl9MYzd1NjRNSERkdjlKUVA1ckNiYjZDWXliT3djV2RVQWJrcjdqVVpSLTljOEhIUVBRVlZUS1psUEp5QmpNRmQ2NHl6RVl1d1RJR3FZWnlvQm0tRjFySFE?oc=5",
+     "source": "Pudelek.pl",
+     "sourceUrl": "https://www.pudelek.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T15:00:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
      }
     },
     {
@@ -1363,6 +1539,38 @@
      }
     },
     {
+     "id": "culture-38dfcf1c44dc81cf7ad6",
+     "title": "Córka Doroty Szelągowskiej ma nauczanie domowe? Już wszystko jasne",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDBCMTN0NnM4cVhpNEY2LV9WUXJmMzJJeHpuWlpESmtvdlJ6QTlPbllGN3pfWGVxbS1WYU9JU3VPQTJNRklqWFBPTzdoeU1qWDVWU1oxTmVVUUY4VmJtajJKOWk4bmd1NFFSSmxkVHA1cFN3RnhicE9qdDBic3kzd084eHdHYmc4RlZBbkFNRzdsT2o5b21UTm5VYkVTaVdfRVJGZ2Z2eGMzeWVXakR6NzZkVlJ0bG0yNkwzbXNZUUZTUQ?oc=5",
+     "source": "Onet",
+     "sourceUrl": "https://www.onet.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T14:44:05.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
+     "id": "culture-60b842942efba2ac72fe",
+     "title": "Jak mieszkają Hakiel i Serowska? Pokoje dzieci urządzone jak z modnego katalogu",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzZaOFFFUEdsLXVfaG4tUjdlb2VYcElfSnJtZXVBUVJfQlhTejMxcWx5YkdwV0ZMYmFqLS1DZFRoVWVTazIwTEJqaHRqZUZmVV9DQjd3T2FRTUNGbV9xYms2M2ZRWGc3c0MxbkhraWtpR0ZBdVJRTl9qbGVPY1hzbWFEUXdWR3I4VXVoVjVqMVVvb1JyYXNJbGg2YXpMQmxxUnR6eWRQZXJCRXRU?oc=5",
+     "source": "Portal i.pl",
+     "sourceUrl": "https://i.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-27T14:25:56.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
+     }
+    },
+    {
      "id": "culture-66b2d96c1726e7f85486",
      "title": "Metamorfoza Waldusia ze \"Świata według Kiepskich\". Wystąpił w FAME MMA",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZmhqcW1qUlkzQ2hxYTYycXcxYVJSUUV6Y2lGcWlkZkRMQ0VnRGhtOUxLWUh2RkxsWkJFVmNLT1dyeWs5WENrTEU2djBkQm5Jb2dzZzR1d1gtQXg1SHA5TVVESW1uMVZVYVhtRW91VG5VNXI4Q2Q1R1pmbEVSN1BXUXZZaUNzS25ETkFPQWJLZVZtUjZCdDg1WnduYVFPeHB6OGIzaE42SklhRUx1U1dBZlZqTEJLNmY2M3BfUWZhLWFDeTZN?oc=5",
@@ -1376,6 +1584,22 @@
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-27T16:18:11.811Z"
+     }
+    },
+    {
+     "id": "culture-288ae757096d48f626bb",
+     "title": "Igor Herbut zmierzył się z utworem Ireny Santor. Lawina komentarzy",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUE2cVFfSUk4U0tQZzNkTkVYTE9nem9zNklvc29qVFhza0lPUFpGR1Jhcy1jQjZ1d1pHNW15YUstVDhocnI5RjRKUFU0enBkY3h3RXNhM01QRGJsdjRmaTdyRVVORllqVVN3Z0pvX1k3VlJHNjkwN295bHdCZXY0aG9GTjJ5cl9jMDNPOGZfbFpTUWx6NFRUcks0a21CQnFM?oc=5",
+     "source": "Plejada",
+     "sourceUrl": "https://plejada.pl",
+     "summary": "Igor Herbut zmierzył się z utworem Ireny Santor. Lawina komentarzy Plejada Niespodziewany gość na jubileuszu Ireny Santor. Artystka nie kryła poruszenia Onet Program tv dla Kręci mnie ten świat - jubileusz 75-lecia pracy artystycznej Ireny Santor Pilot WP Nazywają 92-latkę \"Damą Polski\". \"Chciałabym tak wyglądać w jej wieku\" Interia Muzyka TVP pokazała jubileusz Ireny Santor, a w sieci wrze. \"Ile mamy czekać?\" Fakt",
+     "image": "",
+     "publishedAt": "2026-12-27T13:56:25.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
      }
     },
     {
@@ -1400,14 +1624,14 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmFrNFlQclZDODVQaEZRNWF0Z3RHS0RnTjhrWmdlS3N2dVJ6V3FyUHlDN3pvVXhKRWN6amFlZ2tfY1hDZG1mWXplYTVCZEc1R0syeEdNVUJ0SVFSd096V0dtUlRuVlZxb2s5bU5oaGw5Um5UWnc4RFBtQ3NhRlFiUXFXUHltakZkYlRrZUtqUElIaVRQcDdLOWdSTlFmSzQ5Wm5J?oc=5",
      "source": "Fakt",
      "sourceUrl": "https://ludzie.fakt.pl",
-     "summary": "",
+     "summary": "Żona Skiby schudła 17 kg. Tak pokazała się podczas świątecznego wyjazdu do Ciechocinka Fakt Karolina Skiba pokazała się w stroju kąpielowym. Mąż nie mógł przejść obojętnie. \"Piękniejsza od Wenus\" Super Express Karolina Skiba w stroju kąpielowym w Ciechocinku. Mąż porównał ją do Wenus Radio ESKA",
      "image": "",
      "publishedAt": "2026-12-27T13:32:08.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
+      "fetchedAt": "2026-12-27T21:28:29.024Z"
      }
     },
     {
@@ -1425,236 +1649,12 @@
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-27T16:18:11.811Z"
      }
-    },
-    {
-     "id": "culture-142a7522f89c7822bed6",
-     "title": "Córka Clinta Eastwooda pożegnała ojca. \"Najlepszy tata na świecie\"",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQnc3eHRWblpHdzYtTTJTMlNyVWNoeEwxc28wY3RremR6UXVhWkxEU0thQ0YySmxmZ2cwaWg3b1VxQXZrY0J0ZkNZc2pqQ1NWa1JJYWlhRFVVM1JGdlgtenVISHkwNEZIaC1TeUxnVFZHMmlwNGd0N2V2M2tnSEU2WlFKcDVqMDh3clJtRWNqeVZFRXJ0R2d4dHJLT2F2UTBPM0E?oc=5",
-     "source": "WP Film",
-     "sourceUrl": "https://film.wp.pl",
-     "summary": "Córka Clinta Eastwooda pożegnała ojca. \"Najlepszy tata na świecie\" WP Film Ujawniono przyczynę śmierci Clinta Eastwooda RMF24 Trzy razy Polak, zawsze przy samochodach. Czym jeździł Clint Eastwood? Rzeczpospolita Dzieci Clinta Eastwooda wspominają ojca i dziękują za wsparcie Filmweb Clint Eastwood pokazał, ile kosztuje bycie twardzielem. Pożegnanie Kultura Onet",
-     "image": "",
-     "publishedAt": "2026-12-27T12:14:14.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-61a0822d82224f1dae2c",
-     "title": "Celebrytka przerwała milczenie w święta. \"Za uśmiechem są łzy\"",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlRpcDFHWkZPZ1d0ZXhHOEtIYkczcWFtdUMyODFUaFBWa1AxSXN2Y00zaFBVa0lPdFhubEZMUzkyMG5SdmVpbFJjNktobmJLaThvZmI1U1phWmp4YU5iVUpvb3VtODAtQ2JTTFlvblp3OEFwcWRwSEFtNl9EMWVlekpKLXhRcm9BWUg5aVRHT2h0Zkh2OXo4S1Jkb1JDc2ZZZEttaXdfSEJVUjcwNGNnUHR3?oc=5",
-     "source": "Rozrywka Do Rzeczy",
-     "sourceUrl": "https://rozrywka.dorzeczy.pl",
-     "summary": "Celebrytka przerwała milczenie w święta. \"Za uśmiechem są łzy\" Rozrywka Do Rzeczy Niepokojący wpis Mai Hyży po świętach. Fani pytają o związek Onet Jej święta nie należały do szczęśliwych. Hyży mówi o łzach i wielkim strachu Interia Muzyka Maja Hyży pokazała świąteczne kadry. Internauci szybko zauważyli pewien szczegół Super Express Smutne wpisy Mai Hyży w święta. Fani dopytują o jej partnera Radio ESKA",
-     "image": "",
-     "publishedAt": "2026-12-27T12:02:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-0123d92db8ae337f3058",
-     "title": "Maciej Musiał już nie stawia na karierę w USA. Wyjawił, co jest jego priorytetem",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRkplVUZtOEowaEtTX3dlcGhKSmY3Y2pEX0UzeG5LNG56N3VUVG5Cb0NhOHF6blR6VjRpWC1YTU8wblg3SlZGaG1YVlB1aW82Z2NMbkV0RENMMlVDeUtJUlRKUTUyd0xyR3ktSU1LTGVRdXdCenlrWVZJZzlJOFduS2NNYmhaNlpwcG1Vc0hnZjBGc2ZNZk1ZWlY5ZG9VYUdOM25MVE11djNxOUUzcFBOX2pFRDdhOWZKa08xcTVwUlR6ZnM?oc=5",
-     "source": "Onet",
-     "sourceUrl": "https://www.onet.pl",
-     "summary": "Maciej Musiał już nie stawia na karierę w USA. Wyjawił, co jest jego priorytetem Onet \"Już nie szaleję za Stanami\". Maciej Musiał o życiowych priorytetach i pasji, która zaczęła się od starego Golfa halo tu polsat Maciej Musiał marudzi na USA. Odwidziała mu się Ameryka Jastrząb Post",
-     "image": "",
-     "publishedAt": "2026-12-27T11:41:35.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-08c69c591325f1ea9b3c",
-     "title": "\"Zostałam odstrzelona\". Mówi, co się stało po rozłamie w kabarecie",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV0t0QnZfX05pLUtLemQtcmloMlE1U1Z5LVJ6cFVxVHlwYWJNdHZ0RmxuOWF6MFJJa2pfQWZ3N3NaXzFhSi1XWXBWeUJPem1ybGZ1cE52YlpLTlRSWDJrSDJQamEzQXZUUFF4WDQ2c2htdWRMVDhCWmpVRm9NY0tqY2dhalRRaDFVRFRfUk84anZuSVZQVHFqcG1nN0FWOXF0c0hXZw?oc=5",
-     "source": "WP Kultura",
-     "sourceUrl": "https://kultura.wp.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-27T11:40:15.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-b653ab2772d46c56c3d4",
-     "title": "Robert Downey Jr. pokazał tajemniczą listę postaci Dooma. To zapowiedź Avengers: Secret Wars?",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0tqUDg3RkJmTTdTV1hkeWNmUXNYeHBsWGdKZy1KV0d0MjBjOW5mamVYalBJaU4zZ2dqQThZcnVYemExS3dmZVZIVXk2RUlvYWdqY3ctemVmdFFqODdBMW16SS0xZ1l2X3JoQm9PVURXRWNGSUFObXJYNHZDUDlQZng1dm1XekxBWkV5cGRZY3FET00?oc=5",
-     "source": "naEKRANIE.pl",
-     "sourceUrl": "https://naekranie.pl",
-     "summary": "Robert Downey Jr. pokazał tajemniczą listę postaci Dooma. To zapowiedź Avengers: Secret Wars? naEKRANIE.pl \"Avengers: Doomsday\": świąteczna lista doktora Dooma ujawnia sekrety \"Secret Wars\"? Filmweb Marvel znów zaskakuje. Słynny czarny charakter powróci do uniwersum? Interia Film Robert Downey Jr. opublikował listę Dooma. Szykują się wielkie powroty? Telepolis.pl Co po „Avengers: Doomsday”? Marvel ma już plany na kolejne lata Antyweb",
-     "image": "",
-     "publishedAt": "2026-12-27T10:16:30.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-59a40dc4ac61e075775a",
-     "title": "Dominic McLaughlin: kim jest nowy Harry Potter? Wiek, pochodzenie i wcześniejsze role młodego aktora",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOXptZ3JvaGpwVF9IY3lIUUt2Vk8waElpM1JOUGF3bDd6TldGNzhQWFdOT2xhNkhBemRqRUJBdENNVlhmRmZnd29tM3c3RWlkY2xvMzB6UzhabUlHazkzWGJ3bFUzYjQ1bkQzeXRjVFpaeW5hLUtNVnpPNlZkYlhTZDhfZEVOc2dmODlEX3dmRTl0S0dKMTgwWGdPQno3blQwenZEWC1GTVJYakdkYWVQZVFQUzN5NU50S1lOQkhZQ0xITUo2NzJmV19wOFQwOGExZkJZNHhYaURFXzBkenVwVkRR?oc=5",
-     "source": "Filmweb",
-     "sourceUrl": "https://www.filmweb.pl",
-     "summary": "Dominic McLaughlin: kim jest nowy Harry Potter? Wiek, pochodzenie i wcześniejsze role młodego aktora Filmweb Wróciłam do pierwszego \"Harry’ego Pottera\". Nie wszystko przetrwało próbę czasu Interia Film J.K. Rowling zachwyca się Paapą Essiedu jako Snape'em. \"To absolutnie wierne postaci\" WP Film Ksiądz o Harrym Potterze: nie szukajmy zagrożenia tam, gdzie ich nie ma Onet „Najbardziej magiczna telewizja” czy „bezcelowy remake”? Pierwsze recenzje nowego „Harry’ego Pottera” Polska Agencja Prasowa SA",
-     "image": "",
-     "publishedAt": "2026-12-27T09:03:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-3d2bfec214234bc40f3c",
-     "title": "Schudli nawet 130 kg, inni pożegnali się z włosami. Tak zmieniły się gwiazdy w 2026 r.",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmRxWXpGV183ekNNN1pLVnJmZFY3d3pQZndrTWplZHdZWnYxeU9qeHAzamxHMDdKcFkxeWQ5SVF2RTd3LVNTXzBsWDBhZWs0QW1uOEFxTzA5WHd0aTJNR095UHVtNG1YODlmSnFJektMcEljN0NHemo1cjFQaUdILThFOTVIVlViZ1dtRVhBNzRsSmlGVFhCczhiVjUwekZZcE5qbjBCdS1jZEFYVThOdktnZHlzank4b2xXdGNYd0t2c3N0aHhlSg?oc=5",
-     "source": "Onet",
-     "sourceUrl": "https://www.onet.pl",
-     "summary": "Schudli nawet 130 kg, inni pożegnali się z włosami. Tak zmieniły się gwiazdy w 2026 r. Onet Największe metamorfozy polskich gwiazd w 2026 roku. Te przemiany przyciągały uwagę Super Express Nie do poznania! Te polskie gwiazdy eksperymentowały z wyglądem w 2026 roku Kozaczek Sandra Kubicka, Dorota Szelągowska i inni. O tych metamorfozach gwiazd było głośno w 2026 roku VOX FM Te gwiazdy przeszły głośne METAMORFOZY w 2026 r. Nie tylko Borys Szyc... [ZDJĘCIA] Jastrząb Post",
-     "image": "",
-     "publishedAt": "2026-12-27T09:00:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-81f87ae90575c4545fa5",
-     "title": "Horoskop dzienny na jutro poniedziałek 28 grudnia. Lew Ryby Baran Byk Bliźnięta Strzelec Panna Koziorożec Wodnik Waga Rak 28.12.2026",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa1Y0bGZmNkMtNE9OMVBwVkdBYkVyNkg5ejQtamFtN0tQREZGYk1Jb044SmFMbjRubjZLT2RiUWx6dENkZngyandyNXdXNjhxeHZfanBZUjc0TU45SExGdkphWl9aM2tQQ2pDbHNucHRCZXg4UjFSWTRQLWdneFdmTzdSOUVfWlNBZHJPbEl2TTVIYmVieTd2RWpqcEhhODVyam1HSGZnR2IyOWpwVE5DVFhFamhzYi1TcklIZTVWRHQ0YVA4dnYxMEM2eVFWc3VwMmhDTTJHSG5GN2ZwQ3dSa0xGVW9hSlh0dnZKRXQ3NHlxSUNxYWFnUWljMVFqZXdkbVdTVA?oc=5",
-     "source": "Dziennik Łódzki",
-     "sourceUrl": "https://dzienniklodzki.pl",
-     "summary": "Horoskop dzienny na jutro poniedziałek 28 grudnia. Lew Ryby Baran Byk Bliźnięta Strzelec Panna Koziorożec Wodnik Waga Rak 28.12.2026 Dziennik Łódzki Szczęśliwe znaki tygodnia 30.11-6.12.2026 r. Horoskop Dziennik Bałtycki Ostatni poniedziałek 2026 roku sprzyja wszystkiemu, co nowe. Księżyc w Pannie to pomyślny układ Vogue Polska Horoskop tygodniowy. Co przyniesie przełom roku? Dzień Dobry TVN Oto horoskop dzienny na poniedziałek, 28 grudnia 2026 roku. Wróżbita Kris zdradza horoskop dla wszystkich znaków zodiaku na 28.12.2026 Echo Dnia",
-     "image": "",
-     "publishedAt": "2026-12-27T08:57:45.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-647f9d1da25fa9e23393",
-     "title": "Słynna pogodynka TVP zmarła w samotności 8 lat temu. Sąsiadkę zaniepokoiło wycie psa",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVpablZNNWoxdEtGVGlrblZmV28wejBjZkQteWJXUjlwYkpYVjhuX3Z1TlpHbUlKYkFxSjZMcTQ5MlY3cm43aWU4YjRqaXVFOUU3RF9pR2VFLVZ1VjBqaUo1UGl4LUwweTdQb01zZTd6YUd2aUF4WXpQSW10SHNVUlpyYmdFNnhhWEZnV3pESjVWVE1idFg4cUNQaU9CSFQ1VHhqZA?oc=5",
-     "source": "WP Kobieta",
-     "sourceUrl": "https://kobieta.wp.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-27T08:31:47.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-a788a0fbf27919e2d0f3",
-     "title": "„To jest impreza roku, na którą się szykujemy” Co Sławomir i Kajra przygotowali na Sylwestrową Moc Przebojów 2026?",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOW11RXlQWmE1OVdpby1FQUgwWWVvUmVKZk9vTWp1Rk1WRGZJM01UeEdDWl9ueThEV1NfNVhyUDMxOVdYdERuWWlxN3V0d2xKZjRwbk1iakMxd0hCODlreTJZdGhyVWZqVDZaQ1FXQzNodkdZRmJkR0swSjhqTkxrQVp0TXc3NDVfOG15R01iVUlXMTM2Yk4wYmsxXzBKV180?oc=5",
-     "source": "Polsat.pl",
-     "sourceUrl": "https://www.polsat.pl",
-     "summary": "„To jest impreza roku, na którą się szykujemy” Co Sławomir i Kajra przygotowali na Sylwestrową Moc Przebojów 2026? Polsat.pl Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
-     "image": "",
-     "publishedAt": "2026-12-27T08:11:20.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T16:18:11.811Z"
-     }
-    },
-    {
-     "id": "culture-a28a301c2b6665e737f8",
-     "title": "Książulo wydał 2200 złotych na świąteczny catering od Gessler. 'Straszny wstyd' to dopiero początek",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3U4Q3M2NTl2em5GdDRDUVFBRVU0VXh2LVg2WHRuemZDbExXRmtfUlpRZEtqSDA2NzByQnRBTTZJa2NjSjB0Y21RbmRLUk9Ca0htTzZTd05lZGpRSEw3c2p0R0dIQkdZTmlYbXBiQThLRWxXbFExTEZxcnVyTGUxOHV4X29IcUIxdGZZSEZtSmEySzZaR1ZKWFdtdVp4Rk81OWlyUTNXN1Rjd200bEdiYVNmb1oxbzQ?oc=5",
-     "source": "Plotek.pl",
-     "sourceUrl": "https://www.plotek.pl",
-     "summary": "Książulo wydał 2200 złotych na świąteczny catering od Gessler. 'Straszny wstyd' to dopiero początek Plotek.pl Książulo krytykuje świąteczny catering Gessler, a Magda odpowiada. Chce spokoju Pomponik Afera wokół świątecznego cateringu Magdy Gessler! Książulo pokazał, co dostał za 2 tys. zł. \"Straszny wstyd\" Kozaczek Książulo przetestował catering Gessler. Tak potraktowali go w U Fukiera Fakt Książulo ocenił catering od Magdy Gessler za 2 tysiące: \"Straszny wstyd\" Pudelek.pl",
-     "image": "",
-     "publishedAt": "2026-12-27T08:09:51.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:27.970Z"
-     }
-    },
-    {
-     "id": "culture-7b1a09b4abb1d9069783",
-     "title": "Najgłośniejsze ROZSTANIA gwiazd w 2026 roku: Tomasz Kot rozwiódł się w 25 minut po 20 latach, Chodakowska zupełnie niespodziewanie (ZDJĘCIA)",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaGpnUjBQT09QM3NjZzIyOTRVOEJpV1QtazFKQTFycndfZW5kVmJweVlDTkljSmkzTm9IbFZYT25uaDlFcnR3SnpKYzVKXzZIc01oTWZWb3lsRWNqZ0lKR1JnTGYwaEhENzFMb0pnNUNkTlN6VHVaQlk3UjZLMlYzQ1NvaXNqWkYwQlItUWNXTE1kUjNXMTZQXzhwUzhfaW9wZ2pjd1BnRUdqOC13dW5jN3hEYUV6VVNiakF2Q1FlblRzTHJZQjVwTF9BU1ZkVjc3VzMxNjlNU3AxTGtqdFVYWE1wLTM3dTF6ZUpPUnpwYWpSdm9SemtaY25xVmJUdTBpQ3FSMHVLUDU?oc=5",
-     "source": "Pudelek.pl",
-     "sourceUrl": "https://www.pudelek.pl",
-     "summary": "Najgłośniejsze ROZSTANIA gwiazd w 2026 roku: Tomasz Kot rozwiódł się w 25 minut po 20 latach, Chodakowska zupełnie niespodziewanie (ZDJĘCIA) Pudelek.pl Rozwody gwiazd w 2026 roku. Te małżeństwa nie przetrwały. Lista jest długa Super Express Najgłośniejsze rozstania gwiazd w 2026 roku. Te związki nie przetrwały! Express Ilustrowany Rozstania gwiazd 2026: kto zakończył związek lub małżeństwo Viva.pl Głośne rozstania gwiazd z 2026 roku pokazują, że relację najlepiej zakończyć z szacunkiem Vogue Polska",
-     "image": "",
-     "publishedAt": "2026-12-27T08:05:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:27.970Z"
-     }
-    },
-    {
-     "id": "culture-884d5c272c634d15462e",
-     "title": "Timothee Chalamet jest związany z Polską. Zaskakujące, co udało się ustalić",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0xUWmJ3RDQ0dEhRdkVTbGJqei1zNDMzRWExU3E1d25seVFBRUNBT3VidFEzUndWS3d2SGdLUGhTVlp3OHduT2Itb3hEcFlZbjdKZTRqSV9NU0NtZDlEWFpmWllKaTNUWEFreC11Ym12Qml0QV9pR1pMaGhJWXNkZHBDOS1XQ3ZVeThOd1Q5WV9rSmFidnkxSDJxeDJjUTUybnEwSDNGOEJaSXpaZVZyRXdSdw?oc=5",
-     "source": "Plejada",
-     "sourceUrl": "https://plejada.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-27T07:52:32.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:27.970Z"
-     }
-    },
-    {
-     "id": "culture-4796eda3212a7ba8448e",
-     "title": "Szczęście i znaki zodiaku 27 grudnia 2026 r.",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd2pDeE1RRDNhZjN2Rk9WM1E5d19GcEcxQmdvUUVsbnljbFk0N0gwVG9QdjFhQ29RVExJaEVIN0ZvQ2pQLXBjTkJSMjFmY1pQUnJTalJHVkVqbXRuOTVWb2hvVEN0OXBkbVZUaDdFa0VCVDQtMl9XUUpBbEtma2pBNlV3aWxLTHhoZHBiMzViUDNyeWs1emRQOTRjOG9acGZwUHhQc1NaemJ2OFJFOVhoUEFXNklXUXlWUWdtSmNpeFJ6Z1FpNVlZT2hHQ1pMcXZSeXRSMGNteV9pZ01WMXNmeW1tQVducnFmSjVCV2F1M2pVOTBV?oc=5",
-     "source": "Dziennik Bałtycki",
-     "sourceUrl": "https://dziennikbaltycki.pl",
-     "summary": "Szczęście i znaki zodiaku 27 grudnia 2026 r. Dziennik Bałtycki Horoskop na niedzielę. To może być moment rozliczeń Dzień Dobry TVN Horoskop dzienny na jutro niedziela 27 grudnia. Lew Ryby Strzelec Panna Koziorożec Wodnik Baran Byk Bliźnięta Waga Rak 27.12.2026 Dziennik Łódzki \"Daj komuś dobry przykład\". Wróżka Diana ma ważną radę dla jednego znaku na niedzielę Interia Kobieta Ostatni poniedziałek 2026 roku sprzyja wszystkiemu, co nowe. Księżyc w Pannie to pomyślny układ Vogue Polska",
-     "image": "",
-     "publishedAt": "2026-12-27T07:50:46.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-27T08:56:27.970Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'Eğlence / Kültür' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2026-12-27T16:18:11.811Z"
+    "lastFetchedAt": "2026-12-27T21:28:29.024Z"
    }
   }
  },
@@ -1662,50 +1662,50 @@
   {
    "category": "culture",
    "provider": "google-news-rss",
-   "at": "2026-12-27T16:18:11.811Z",
+   "at": "2026-12-27T21:28:29.024Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 552,
+   "durationMs": 684,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:ENTERTAINMENT"
   },
   {
    "category": "weather",
    "provider": "google-news-rss",
-   "at": "2026-12-27T16:18:09.523Z",
+   "at": "2026-12-27T21:28:26.718Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 279,
+   "durationMs": 305,
    "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "pogoda prognoza IMGW"
   },
   {
    "category": "politics",
    "provider": "google-news-rss",
-   "at": "2026-12-27T16:18:07.294Z",
+   "at": "2026-12-27T21:28:24.495Z",
    "status": "ok",
    "count": 4,
-   "durationMs": 216,
+   "durationMs": 222,
    "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "polityka Sejm rząd prezydent"
   },
   {
    "category": "economy",
    "provider": "google-news-rss",
-   "at": "2026-12-27T16:18:04.741Z",
+   "at": "2026-12-27T21:28:21.616Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 552,
+   "durationMs": 877,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:BUSINESS"
   },
   {
    "category": "technology",
    "provider": "google-news-rss",
-   "at": "2026-12-27T16:18:02.076Z",
+   "at": "2026-12-27T21:28:19.133Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 659,
+   "durationMs": 479,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:TECHNOLOGY"
   }
