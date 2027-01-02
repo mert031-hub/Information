@@ -1,11 +1,43 @@
 {
- "generatedAt": "2027-01-01T18:55:15.691Z",
+ "generatedAt": "2027-01-02T00:46:13.391Z",
  "store": "snapshot",
  "categories": {
   "technology": {
    "category": "technology",
    "label": "Teknoloji",
    "articles": [
+    {
+     "id": "technology-32117115c26646fb0b9d",
+     "title": "4,6 terabajta danych w rękach hakerki przebranej za Power Ranger. Uderzyła w nielegalny biznes",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYks0ZENybUdNSVBkWEZubEhodF8ycUk0Qks5WVBVdThHVVgzajdfODNYTm5jcU1FbFVNT2hJR2xTTEplT243WTNhLVZRWnRCNjExWkFBMUVfZ2YwZHluZHp6ZDBSekhPNVVOOXNleGRWd0lmYzNqYjdHNUk4ZWllSkRfQmY4UlBERzJBemQyWVJPbUtpMzQ1VnFic0JVV19XWEFvbzBpOW54bGY1WElEV0J1LV9QSWVaUkFkanRzSzI3Uks0WEhtdG5Eb1pHN1RucnN3Mw?oc=5",
+     "source": "Bankier.pl",
+     "sourceUrl": "https://www.bankier.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T20:30:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
+     }
+    },
+    {
+     "id": "technology-a7178ee153cd07c0c498",
+     "title": "AI, cyberbezpieczeństwo i nowa ekonomia biznesu [OPINIA]",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjUtb3BaZ3k3WFREdWJtQ3g0WmRObERfUkFza2YtOW1PR2QxNlgyQms2dWVzUExpeHVsbE84T1JKNC1OUzhRNGNWZkluaGlpVy12eHI3aW43RmtOQU9Ta0FiRm1EbHlvRmlPQXBRaHg1SmhaOWtLekxqNkJsSVhZSlNHRloyNDF4UzFpMG9ocXI1UFVibjZXZGxVbHRKVkJYb0QyQWN6a0x3aXFr?oc=5",
+     "source": "Money.pl",
+     "sourceUrl": "https://www.money.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T19:16:52.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
+     }
+    },
     {
      "id": "technology-a3fca55d2f81a21c5392",
      "title": "Światowej renomy neurobiolog o schizofrenii: występuje częściej niż się wydaje",
@@ -19,7 +51,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -35,7 +67,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -51,7 +83,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -67,12 +99,12 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
      "id": "technology-6d7796662f136ada7ab8",
-     "title": "Dyktafon AI miał ułatwiać życie. Hakerzy ukradli nagrania rozmów, tajemnice i próbki głosów",
+     "title": "Dyktafon AI miał ułatwiać życie. Hakerzy skradli nagrania, tajemnice i próbki głosów",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRTQ0M215UGpheDR5d2ZlazJORDhnbnZqWkI5VHVKZk9CdWpBaXB5a2tkNFBfWmx3MzRLUWx2T1lhS3NBNDB6ZTk5SzdyUllxX19mU1VjODJuOFdmRmxJOXdCSjlBcURtRm1jUkVkOVlQajZWVG00Uk1aVHVrZ0twQjNrTjNHa21RajBia0s5R3ZmaE1TQkpLa0hySk1CTTl1ZUtPMzRZcFo5MmVzeXFXbE9wZWZ1dVBPWFE?oc=5",
      "source": "Interia Wydarzenia",
      "sourceUrl": "https://wydarzenia.interia.pl",
@@ -83,7 +115,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -99,7 +131,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -115,7 +147,23 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:06.526Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
+     }
+    },
+    {
+     "id": "technology-27566b6335d8376605ed",
+     "title": "Rok rekordów w energetyce. W 2027 r. ruszą nowe elektrownie",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlVQemRuNlFzTzlIQ3dyLVItLWdtS216SjR4QWlYbi1xWmh0RENtV2RQSnBIQmFUNmx0YV9fd3lUZnpDYzFybXNoNXFDWVQwcDd6SnpyajIxNlFxWlJoZWlZY0s5YWtKdnpMNlM5b0hnVk9KTGlDOTlhQW1XZ2J4S0lpN3BiUmt4cmxLQ1d1ZExWeHBvNVU2a3lkUUl1c2QtSHFGZ0N3?oc=5",
+     "source": "Bankier.pl",
+     "sourceUrl": "https://www.bankier.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T09:00:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:TECHNOLOGY",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -131,7 +179,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -147,7 +195,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -163,7 +211,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -179,7 +227,7 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     },
     {
@@ -275,62 +323,14 @@
       "provider": "google-news-rss",
       "query": "konu:TECHNOLOGY",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
-     }
-    },
-    {
-     "id": "technology-ac6b97d416198915e1fa",
-     "title": "Dziecko zginęło w ataku na Charków. Rosjanie uderzyli mimo rozejmu",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJZOGlyTjh1Y0N5YkhfN01lNmVZT3dhNEFKdUxBaGItUWpVX203aEU4a0NxS055Z01MLVhSLV84YksycWJvWTRJX0xRbjlwV1FuOHVEQXBRb0N3WkZYSnI0WTVaYnpFRmpJbFY1cDJJT1B1YXhLRkJsWndITXFPZlRQOS1zZllJUFI5eTk3bXJtQ1E3MFpya0ZNQkpZN3p1V040NjR0ZGlITEV1aHY4RjBWZUI?oc=5",
-     "source": "Wiadomości Onet",
-     "sourceUrl": "https://wiadomosci.onet.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-31T15:15:39.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T02:47:05.457Z"
-     }
-    },
-    {
-     "id": "technology-a1b371a104f1b3a76e0a",
-     "title": "Wojsko kupi drony bez przetargów. Rewolucja w przepisach",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXlrcDlLam96YXFBRWlJWGpnTjhmNEt4VC1OUGZqZ2EwNk8tekJGTTY5cTQxUnBMeU5zR2ZmazdFTWtTbXVneF85bnh6R1paSGYzbmlJTk1QWWNsRUp6Sjhrckc5cGRZQWNwa3JWTWs4MnRJN1gxLUl1MU5mamVrMHlxMTU3MWZBZDVabi1ZcENBS0gxMXJ6cUpZZ0tWdHM?oc=5",
-     "source": "WP Wiadomości",
-     "sourceUrl": "https://wiadomosci.wp.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-31T13:02:42.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:06.526Z"
-     }
-    },
-    {
-     "id": "technology-8ed162f3eae1a6b35524",
-     "title": "Profesor astrofizyki: Morfeusz z Matrixa w tej kwestii miał rację",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjY5c0taSXdCdEdQc19PSGplVDdVV2ZRMTkxYUdXR1JkZl9JWFZpV2lyOWt0Z0dqcjVIZko4NkNhcWJEXzBLaXZ0WFBSRE5BZ3B6X3RYdUdzeG5HVHFSUnU0VTZCNlNfQXhEWUlEUklGZThFMWdUenFudjFHN2c5R0t3SjF1eWw0OGVPSHJXZFl0UGp3NjVNX1hVN0UxU3dIck5zV3RjTnVxbEVQOGc?oc=5",
-     "source": "Onet Facet",
-     "sourceUrl": "https://facet.onet.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-31T12:44:18.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:TECHNOLOGY",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:05.627Z"
+      "fetchedAt": "2027-01-02T00:46:04.251Z"
      }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'Teknoloji' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2027-01-01T18:55:05.627Z"
+    "lastFetchedAt": "2027-01-02T00:46:04.251Z"
    }
   },
   "economy": {
@@ -338,19 +338,99 @@
    "label": "Ekonomi",
    "articles": [
     {
+     "id": "economy-a7178ee153cd07c0c498",
+     "title": "AI, cyberbezpieczeństwo i nowa ekonomia biznesu [OPINIA]",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjUtb3BaZ3k3WFREdWJtQ3g0WmRObERfUkFza2YtOW1PR2QxNlgyQms2dWVzUExpeHVsbE84T1JKNC1OUzhRNGNWZkluaGlpVy12eHI3aW43RmtOQU9Ta0FiRm1EbHlvRmlPQXBRaHg1SmhaOWtLekxqNkJsSVhZSlNHRloyNDF4UzFpMG9ocXI1UFVibjZXZGxVbHRKVkJYb0QyQWN6a0x3aXFr?oc=5",
+     "source": "Money.pl",
+     "sourceUrl": "https://www.money.pl",
+     "summary": "AI, cyberbezpieczeństwo i nowa ekonomia biznesu [OPINIA] Money.pl AI miała zwiększyć produktywność. Jest jednak koszt, który może zmienić rachunek Rzeczpospolita Wyścig z czasem. \"Ataki na masową skalę i przy minimalnych kosztach\" TVN24 Bill Gates ostrzega przed 2027 r. „Co tydzień coś będzie się działo” Spider's Web \"Rekordowy rok pod względem cyberataków na firmy i użytkowników internetu w Polsce\" Radio Szczecin",
+     "image": "",
+     "publishedAt": "2027-01-01T19:16:52.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
+     }
+    },
+    {
+     "id": "economy-f223d501c07e9f9834e8",
+     "title": "Bank Millennium zaskoczył ofertą OKI. Płaci nawet 7% w skali roku!",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMldiOWtTbFNrTzYwRFVFVHItNFFFRFhsN1lMQUZGbXZMZlRYOUJpX28yVk5hbm9KdDg4TWJKR0VBX01MTUhpRHQzVW1NamlkSmszRmNYdzlyRTJmalEyRUU1RFd4SUo1ZnVHS1o1bTFvc2U4WFNGejlQUTlxZkZxVWFORFd1WV8zSUVOWEtn?oc=5",
+     "source": "Subiektywnie o finansach",
+     "sourceUrl": "https://subiektywnieofinansach.pl",
+     "summary": "Bank Millennium zaskoczył ofertą OKI. Płaci nawet 7% w skali roku! Subiektywnie o finansach Nowy sposób na uniknięcie podatku Belki. Od 1 stycznia można zakładać OKI Bankier.pl Wchodzą nowe limity IKE, IKZE i OKI. Ile możesz odkładać miesięcznie w 2027? Business Insider Polska To banki, a nie klient zarobi na OKI. Fatalne oferty na start programu Next Gazeta.pl Nowe konto inwestycyjne nadchodzi wielkimi krokami. Co to jest OKI i jak skorzystają na nim Polacy? Zero.pl",
+     "image": "",
+     "publishedAt": "2027-01-01T19:07:53.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
+     }
+    },
+    {
+     "id": "economy-eb168263ed13bab206fa",
+     "title": "Chińczycy zapowiadają odwet. Reagują na ustawę Donalda Trumpa",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1ZQZUJ0MUl6TlpZckhWN1U2UFhQZWRrRXE3RlBSWUZfZ3FiRC1qZk1jMmZ3UUZISHQyTlJQRm5kYkFabm5oeXJ2c3FGMzdQMzZVNFlKaHYwaUF6U1ptNUozQnlFTHpJSHNxcFV1bkQzMEhwQUMtWUFvalFpbDA3eGZKWUd4b2d5Y01tMjhaZzNVOUNiSmhxZlNZaDZkLVFVN0tr?oc=5",
+     "source": "Wiadomości Onet",
+     "sourceUrl": "https://wiadomosci.onet.pl",
+     "summary": "Chińczycy zapowiadają odwet. Reagują na ustawę Donalda Trumpa Wiadomości Onet Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
+     "image": "",
+     "publishedAt": "2027-01-01T17:41:12.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
+     }
+    },
+    {
      "id": "economy-bcee288514693e3d31d4",
      "title": "Niedziele handlowe 2027. Kiedy sklepy będą otwarte?",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdl9pdXRSbFdlTUdLZU1fN2pnRkVtZl9Dd1ladE50dU9uUkNSZGY2ek0zbzFtdXBla0hlQXJnaEZtX1hCdVJRMk1hMFFCUjlwTG9raFUxNUIzR09wMDR0eldoNzU2alZPY2gzOTVxeHE3QVhJS0hRdWdvbkFEWEpuUGtuUXRlWmJHazZSOGpHVUdRWjkxRHRaeTNydU54eDg4djRIbFBB?oc=5",
      "source": "RMF24",
      "sourceUrl": "https://www.rmf24.pl",
-     "summary": "Niedziele handlowe 2027. Kiedy sklepy będą otwarte? RMF24 Sklepy otwarte 1 stycznia 2027. Gdzie zrobimy zakupy w Nowy Rok? Polskie Radio 24 Tylko osiem niedziel handlowych w 2027 roku. Znamy daty, znów trzy w grudniu Interia Kobieta Przez 3 miesiące nie zrobimy zakupów. Tak przedstawia się harmonogram niedziel handlowych Papilot.pl Czy 3 stycznia jest niedziela handlowa? W tych sklepach zrobimy zakupy Dzień Dobry Bełchatów",
+     "summary": "Niedziele handlowe 2027. Kiedy sklepy będą otwarte? RMF24 Sklepy otwarte 1 stycznia 2027. Gdzie zrobimy zakupy w Nowy Rok? Polskie Radio 24 Przez 3 miesiące nie zrobimy zakupów. Tak przedstawia się harmonogram niedziel handlowych Papilot.pl Niedziele handlowe 2027 – Nowy Sącz. Pełny kalendarz zakupów miastoNS.pl Żabki otwarte 1 stycznia 2027 roku. Niektóre mogą być czynne nawet do godz. 23.00 [LISTA SKLEPÓW] Gazeta Prawna",
      "image": "",
      "publishedAt": "2027-01-01T16:24:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
+     }
+    },
+    {
+     "id": "economy-dbb53ef9afd84a1cf8ef",
+     "title": "Region. W 2027 r. bez nowych dróg w Podlaskiem i na Mazurach",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWGNua19pTTgyRFBETVFETDhZVUpmWmtjNUs5VlhYQWllS05hTkdOdHM0cElVWWZzc2dFSzh6a3dmSktyZ2sxNk1VTXA0bmZBRWZKdVRJYkU3MXZyY0p2RUxCRkh2elhJUlMzM3o4MVVMaTFqamF5TzUtZy01bU8wVnh2NHRQRElFZlBDTmJNcnhuSi1ocmpqUXdqTVB6T1hXZzF2WQ?oc=5",
+     "source": "e-Grajewo",
+     "sourceUrl": "https://e-grajewo.pl",
+     "summary": "Region. W 2027 r. bez nowych dróg w Podlaskiem i na Mazurach e-Grajewo \"Długością dróg Polska prześcignie Włochy\". Dlaczego jednak zacięły się budowy odcinków w środku kraju? Warszawa.Wyborcza.pl Nowe trasy przez Warszawę i Białystok. Znamy listę przetargów na 2027 r. Rzeczpospolita Budowa drogi S12 pod Łodzią! Przetargi na cztery nowe odcinki w 2027 roku [MAPY] ŁÓDŹ.PL Aż 226 km nowych dróg w 2027 r. Z Bydgoszczy do Torunia i z A1 na Słowację Interia Motoryzacja",
+     "image": "",
+     "publishedAt": "2027-01-01T16:20:54.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
+     }
+    },
+    {
+     "id": "economy-54b707eef4fd1a918be6",
+     "title": "Seniorzy mają czas do 25 stycznia. Za karę mniejsza emerytura",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0oxbll1eDhjRUdqc3ZmaUV4dUxLOXNGQTJ0akFxQWJBbnFMdVhKR0o5V09Nam9fV2J5ZlozLUZnczBlbXl5eFBaMk03R3IzeFNKd3dHU1p3TExxUDhWb2Y1SDBFYlJIZm15bnBueExIOHQ1MFJWQlpaQkcxX0pwNFIyTHpGTmItalh5UjZrSTl4WGtOWm5rV2VvYzZaV2h4S3RSNzI3blQ1enJXQ3RsZW5BdEQ?oc=5",
+     "source": "Dziennik.pl",
+     "sourceUrl": "https://gospodarka.dziennik.pl",
+     "summary": "Seniorzy mają czas do 25 stycznia. Za karę mniejsza emerytura Dziennik.pl Nie musisz płacić 414 zł za abonament RTV. Jest sposób, by obniżyć rachunek Fakt Od 1 stycznia 414 zł rocznie za telewizor. Można zapłacić mniej Farmer.pl Emeryci mają czas do 25 stycznia, inaczej mogą otrzymać niższe świadczenie Tysol.pl Kiedy senior nie musi płacić abonamentu RTV? Oto zasady [31.12.2026] Gazeta Pomorska",
+     "image": "",
+     "publishedAt": "2027-01-01T16:08:35.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
      }
     },
     {
@@ -407,14 +487,14 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNURSbHRvclRxUUpDOGRlVjQ2NWlzWUhma1Z5T3FRdXBSR2N6SVExUzkxR0VfeC0wNm0yMUpuNUUtX194RTlzVWxkSUJ6bkZEYjlMZ3NrLUZ3ZzM4dU9kUTRPa3hScnpwN1dUOGpPYmpXOVVuSjJZVzd2NHoxeVNPTHROZm1rQTd4UmFxdlZBekJzaDFqOFR4aDZldjBYelNOdzIzaXA0c0dRQ25iblR2Zlc1MG50MkNYX2Zv?oc=5",
      "source": "Auto Świat",
      "sourceUrl": "https://www.auto-swiat.pl",
-     "summary": "Nowy rok, stare ceny paliw? To tylko chwilowe. Wyjaśniamy, co się dzieje Auto Świat Ceny paliw pójdą w górę. Analitycy wskazują konkretny termin Business Insider Polska Zaskakujący prezent dla kierowców. Miała być podwyżka o 30 gr, tymczasem... Interia Motoryzacja 7,20 zł za litr już od 5 stycznia. Kierowcy mają czas do poniedziałku Dziennik.pl Ceny zmieniły się w nocy. Tylko przez miesiąc tańsze tankowanie? Fakt",
+     "summary": "Nowy rok, stare ceny paliw? To tylko chwilowe. Wyjaśniamy, co się dzieje Auto Świat Ceny zmieniły się w nocy. Tylko przez miesiąc tańsze tankowanie? Fakt Zaskakujący prezent dla kierowców. Miała być podwyżka o 30 gr, tymczasem... Interia Motoryzacja Benzyna 95 do 5,96 zł, diesel do 6,85 zł. Od piątku zmieniają się zasady CPN Rzeczpospolita 7,20 zł za litr już od 5 stycznia. Kierowcy mają czas do poniedziałku Dziennik.pl",
      "image": "",
      "publishedAt": "2027-01-01T14:06:42.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
      }
     },
     {
@@ -423,14 +503,14 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWGItVVJMZXJqY1BnY3YxUkV3NkJxSFdaRTdsUDZ4ZmZ1aXFMTGlOaEw1WkRxNkJ6cHQtNG5NbzAwczJYQ0Nla2E3NVdHRDZkV2x3VktadzNnOTJEOEMycGVBTHJpcElsTklWOW1nVkJSaDRzb1ozRVkyVUNhRElhSnN6VTJQR1J2ZTFheTFpaDFqeXMtT0w4Y1FKRXBSV0NWRWwzdHJjcXdPeUVrS3pIcUdzV0lHOGdDYjNGQlQtU0U?oc=5",
      "source": "Fakt",
      "sourceUrl": "https://www.fakt.pl",
-     "summary": "Koniec wyblakłych paragonów i nowe zasady przy kasach. KSeF zmieni zakupy Fakt Ważne zmiany nie tylko dla podatników. Te przepisy weszły w życie 1 stycznia Rzeczpospolita Wszyscy muszą już wystawiać faktury w Krajowym Systemie e-Faktur Gazeta Prawna KSeF w OSP. Co od nowego roku musi wiedzieć skarbnik jednostki? Remiza.pl Resort udostępnił testową aplikację. Chodzi o KSeF wlkp24.info",
+     "summary": "Koniec wyblakłych paragonów i nowe zasady przy kasach. KSeF zmieni zakupy Fakt Ważne zmiany nie tylko dla podatników. Te przepisy weszły w życie 1 stycznia Rzeczpospolita Wszyscy muszą już wystawiać faktury w Krajowym Systemie e-Faktur Gazeta Prawna Szef KAS: system KSeF jest gotowy na rozszerzenie o najmniejszych przedsiębiorców wnp.pl KSeF 2027. Jak najmniejsze firmy mogą wystawiać faktury bezpłatnie i usprawnić ich obieg? Business Insider Polska",
      "image": "",
      "publishedAt": "2027-01-01T14:00:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
      }
     },
     {
@@ -439,14 +519,14 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXNYeDhpTmRBRllMdG5lNWM4V0kzMDNlUlNPbTdYNHgwUVVuV0liMC1rdTI1bDNFRFRrWGhrZ1dIX1F4Nk9VQTQ4Z1N3aUdfZnotYndZRFBLMVpSZXJSTDUzOC11NEhCa2c0dXRvX0RZZXEzcjZlWlNsaU1yekJWbUtreENfa25aN0tsQ01BTk1DVHpWSE9nblRsRTRJa0xIT3d4a191ZEMwUFl1dEc1MkhWZXRNQQ?oc=5",
      "source": "Next Gazeta.pl",
      "sourceUrl": "https://next.gazeta.pl",
-     "summary": "Co podrożeje w 2027 roku? Zmiany w podatkach mogą odbić się na domowych budżetach Next Gazeta.pl Od 1 stycznia 2027 r. podatki w górę. Kto zapłaci więcej i dlaczego Business Insider Polska Od stycznia wiele podatków idzie w górę. To zła wiadomość m.in. dla emerytów Next Gazeta.pl Pamiętasz Gadu-Gadu i Naszą Klasę? Skarbówka właśnie kasuje pamiątkę z tamtych czasów Wyborcza.biz Podatnicy muszą przygotować się na nowości. Zmiany już od 1 stycznia Interia Biznes",
+     "summary": "Co podrożeje w 2027 roku? Zmiany w podatkach mogą odbić się na domowych budżetach Next Gazeta.pl Od 1 stycznia 2027 r. podatki w górę. Kto zapłaci więcej i dlaczego Business Insider Polska Nowości dla firm. Oto co się zmienia w 2027 roku Money.pl Podatnicy muszą przygotować się na nowości. Zmiany już od 1 stycznia Interia Biznes Pamiętasz Gadu-Gadu i Naszą Klasę? Skarbówka właśnie kasuje pamiątkę z tamtych czasów Wyborcza.biz",
      "image": "",
      "publishedAt": "2027-01-01T13:02:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
      }
     },
     {
@@ -462,7 +542,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
      }
     },
     {
@@ -478,7 +558,7 @@
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
      }
     },
     {
@@ -514,19 +594,51 @@
      }
     },
     {
+     "id": "economy-b857714be87f27b10971",
+     "title": "Butelki bez kaucji. Od 1 stycznia duży wzrost opłat",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM3FIc01xdjFwSm9BeXFaWnJVZ2xORVRtaVJNQl9BYjBrdk1XeDhRcEdaVlpVcDh5MVV0MHp1ekVyZUlRNVBKbDV1VXZkY3QzQ0Q5SnptemdnSDUySUdxa0ZjQUpUWm1yenJ5Y0lXU2NzcjAxR1ozRlBBOS14TTZhY09vZ2VGaUF4VUg2SmYzdTJ1WnpV?oc=5",
+     "source": "WP Finanse",
+     "sourceUrl": "https://finanse.wp.pl",
+     "summary": "Butelki bez kaucji. Od 1 stycznia duży wzrost opłat WP Finanse Butelki bez kaucji. Od 1 stycznia drastyczny wzrost opłat WP Finanse Zmiany w systemie kaucyjnym od 1 stycznia 2027 roku. Opłaty dla przedsiębiorców wzrosną pięciokrotnie Business Insider Polska Za nami pierwszy rok pełnego obowiązywania systemu kaucyjnego w Polsce TVP Wrocław Co trzeci Polak chce likwidacji systemu kaucyjnego. Ministerstwo planuje jego rozszerzenie Farmer.pl",
+     "image": "",
+     "publishedAt": "2027-01-01T11:11:28.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
+     }
+    },
+    {
+     "id": "economy-4a1e6f035102eb811674",
+     "title": "Hotelowy gigant zhackowany, dane klientów z Polski wykradzione. Przestępcy już zaczęli akcję wyłudzania pieniędzy",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXBxaWJ4YmtiZTM3YzhSMFJsWnNEUUl2dHRMZFhsMDFjTUVvcDdGVE5XbGp4a0ZIdTdTTC12bjlTUERlTnZpTFZhTWNsSkprUlhqMzcySkFXeDNEd1pPVFlMeGJDdGw0TFNLXy1wYnJEZ3dZVkhEcGVwQWx4RVM1d1Etd21KYXlESll6c2xHVXhpczhMalRENFI3UFpYa1BpY2FtUWhqSnVUajI0YTJrd0V2S0p5YjJIZHpuRVhfNkplZ0gwenRLMmtuenI?oc=5",
+     "source": "Rzeczpospolita",
+     "sourceUrl": "https://www.rp.pl",
+     "summary": "Hotelowy gigant zhackowany, dane klientów z Polski wykradzione. Przestępcy już zaczęli akcję wyłudzania pieniędzy Rzeczpospolita Atak na sieć hotelową w szczycie sezonu. Hakerzy mają wszystkie wrażliwe informacje Next Gazeta.pl Goście tych hoteli są na celowniku oszustów. Wyciekły dane rezerwacji Bankier.pl Rezerwujesz nocleg? Uważaj na wiadomości. Oszuści znają szczegóły twojego pobytu ITHardware » ⚠️ Uwaga na fałszywe wiadomości w sprawie rezerwacji noclegów! -- Niebezpiecznik.pl -- -- Niebezpiecznik.pl --",
+     "image": "",
+     "publishedAt": "2027-01-01T10:28:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:BUSINESS",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
+     }
+    },
+    {
      "id": "economy-41eabb352546f3c76ee7",
      "title": "13. emerytura trafi na konta emerytów w tym terminie. Prezydent podpisał ustawę zapewniającą finansowanie wypłat",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT0I2a1ZkcFZHblJsRElQejVhdDFGc1hOdWF6MUJEbnltNEpKUHJKRm5lYjVjczJpSERObHYxNm9lOXBEWng3dzNONFh4RTlxY1JNcl9ROHQyYlZVVjMxRFFUNzhOVkFjZzJLZDBGRm5WWFN2ZlNZRDFCUEZVNC1wYXBJeVNtZU5EQ25xeDhBMDlJaHVKWUZSRkJYWGd0TXFTVW8wRl9Cdy1CM3lReEpJbTFmQjNsOEpmbnJJNUNueHNvd3RwS05LQTZTSjNGUmpnLTYxN09SZ3gzcUZ1eVRkSE0wT0cyeWtCWDlDTUkwWGdGZ0Y3QktkZzV3b1pXT1E0c0E?oc=5",
      "source": "INFOR.PL",
      "sourceUrl": "https://www.infor.pl",
-     "summary": "13. emerytura trafi na konta emerytów w tym terminie. Prezydent podpisał ustawę zapewniającą finansowanie wypłat INFOR.PL Niższa waloryzacja dla seniorów. Rząd zaoszczędzi do 500 mln zł [TABELA] Fakt Renta wdowia z ważną zmianą. Udział drugiego świadczenia w górę Money.pl Takie będą emerytury w styczniu 2027 roku. Najnowsze wyliczenia netto i terminy wypłat Gazeta Pomorska Od 1 stycznia nawet 400 zł więcej miesięcznie. KRUS sam przeliczy świadczenia Farmer.pl",
+     "summary": "13. emerytura trafi na konta emerytów w tym terminie. Prezydent podpisał ustawę zapewniającą finansowanie wypłat INFOR.PL Niższa waloryzacja dla seniorów. Rząd zaoszczędzi do 500 mln zł [TABELA] Fakt Mundurowe uposażenia i emerytury w 2027 roku. Jakiej waloryzacji się spodziewać? infosecurity24.pl Renta wdowia z ważną zmianą. Udział drugiego świadczenia w górę Money.pl Od 1 stycznia nawet 400 zł więcej miesięcznie. KRUS sam przeliczy świadczenia Farmer.pl",
      "image": "",
      "publishedAt": "2027-01-01T09:48:48.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:BUSINESS",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
+      "fetchedAt": "2027-01-02T00:46:06.489Z"
      }
     },
     {
@@ -544,130 +656,50 @@
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2027-01-01T18:55:08.036Z"
      }
-    },
-    {
-     "id": "economy-181ab9c2689b4365517a",
-     "title": "Trump nakłada cło na miedź. Natychmiastowa reakcja rynków",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUHZkNE56c3AtQzV3WHp5Q0tRMlZHY0RtM0ZJMElLZGtwcC1VX3dCWGExQVdpaEFqQ2xxSzluM1lRVHM4VFFNS29hLUtOVzgzWllrY2JsU3RHVHFHUk83ZWFqRUpZV296ekJaVV9xT0ZLWHd5OGlUX0YyRmRHTGpJWU9qN2VoUDFldFRDWXF5aGN3ZDVrd3huc3BvcW5YVWdrSnhNLVM1cXVsTVlnTDNxeEtINA?oc=5",
-     "source": "Money.pl",
-     "sourceUrl": "https://www.money.pl",
-     "summary": "Trump nakłada cło na miedź. Natychmiastowa reakcja rynków Money.pl Ceny kluczowego metalu wystrzeliły po decyzji Donalda Trumpa. USA są od niego uzależnione Business Insider Polska Gwałtowna reakcja rynków. Miedź drożeje po zapowiedzi USA TVN24 Miedź nagle wystrzeliła w górę. Decyzja USA wywołała gwałtowną reakcję rynku Parkiet.com Trump znów podnosi cło. Stawki wzrosną nawet do 30 proc. Interia Biznes",
-     "image": "",
-     "publishedAt": "2027-01-01T08:51:24.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
-     }
-    },
-    {
-     "id": "economy-fc0d000320c409a93d56",
-     "title": "Koniec z płaceniem Moskwie. Europejskie firmy zrywają wieloletnie umowy na gaz",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcnpoRno3S2lSdUtaTUZNUHpSTjN2Q2dPdjdPa0VJREJXSzZtTFZxREZNdlZLRXhXMUVuSFJ4SDJBUmM5MmNYOXZ4UWQzQ1Bna0F5MEtNcUFGRDdGekhEZE5KamV6dEpyZDlUdGU4NVpWQ3Y4cWVpMl95blNPNWYwRkJjNmlvWDFna2NPRFJTZm40U1pBLVNJMTZTRnBrdDNkZEVZb00xZVg5YlA2OHNPY1h6aTZGWkMxRnBjOXQwLTk?oc=5",
-     "source": "Bankier.pl",
-     "sourceUrl": "https://www.bankier.pl",
-     "summary": "Koniec z płaceniem Moskwie. Europejskie firmy zrywają wieloletnie umowy na gaz Bankier.pl Kreml może świętować? Całkowity zakaz importu rosyjskiej ropy czeka Money.pl Dostawy gazu odcięte. Polska jest w wyjątkowej sytuacji wnp.pl Koniec z rosyjskim LNG w UE. Europa odcina kolejne źródło finansowania wojny Putina OKO.press Rosyjskie gazowce Yamal LNG krążą u wybrzeży Norwegii Biznes Alert",
-     "image": "",
-     "publishedAt": "2027-01-01T08:00:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
-     }
-    },
-    {
-     "id": "economy-2082365d33bdbe66030d",
-     "title": "TVN na sprzedaż, Orlen na zakupach, Solorzowie opuszczą giełdę. Prognozy Bartka Godusławskiego na 2027 r.",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNE1NcTUyU0I3QWoxMWJGVWhDWTUwZ1V4V01mMmtHTUtCV3hjVVI2M1B0eWd5SHdPN0xzWjZkdU9wdENuQmlDX1RwSlRfT2ZRd01LUFM4OG5tNUNoR2pCMDdiSkwySGI0VWhPX1FEeWxOTjFQb2JQdERXLVp1NVFNZEswZUpJV3MyTnlJdENkcGxCMXpSeDFfM2RQZXljSVRjNF9UelcyaXlWNWxwVnJV?oc=5",
-     "source": "Business Insider Polska",
-     "sourceUrl": "https://businessinsider.com.pl",
-     "summary": "TVN na sprzedaż, Orlen na zakupach, Solorzowie opuszczą giełdę. Prognozy Bartka Godusławskiego na 2027 r. Business Insider Polska Milion dolarów dziennie na tankowcu, 35 proc. straty funduszu. Rok wielkich zakładów Parkiet.com \"To może być największą bolączką\". Co gospodarczo przyniesie 2027 rok? TOK FM W co inwestować w 2027 roku? Akcje, obligacje i złoto – prognozy Analizy.pl czego nauczył nas o pieniądzach 2026 rok Subiektywnie o finansach",
-     "image": "",
-     "publishedAt": "2027-01-01T06:03:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
-     }
-    },
-    {
-     "id": "economy-6797e34969fcac1dcf03",
-     "title": "Nowe rachunki za prąd. Od stycznia 2027 roku tyle zapłacą gospodarstwa domowe",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVG1iRy1LV3F1ajVUNVFzeXVaUy1KY3NaVXVZeXQ1b0RtTzBrdnh5dlMtcEc2dVhiNzRrUEs1ZmlxWjJOTFdaNW8wUTF1UUVZS1MzeWlXWm1sY2wzZmhoWGhhbEljaEItY3ppWS1qRWtlMGxYV1EyZEFJRl85UkdvRTFPNDZRR3c3elVlbG9LeVE4emhPWm1zMjU1X3d3bVdxVkZSMkNqakFSdDZDUmRjQ1ZvdUhkQXdVeXhQT2xNOEQzT0VDdzBOdHN4cDFKQ1lz?oc=5",
-     "source": "Forsal.pl",
-     "sourceUrl": "https://forsal.pl",
-     "summary": "Nowe rachunki za prąd. Od stycznia 2027 roku tyle zapłacą gospodarstwa domowe Forsal.pl Zmiany w rozliczeniach za prąd. Jedna z opłat wyniesie nawet 335 zł wnp.pl Od 1 stycznia nowe zasady rozliczania prądu. Nawet 355 zł rocznie za jedną pozycję Farmer.pl Nowy rok przyniesie wyższe opłaty za mieszkanie. Jest jeden wyjątek Interia Biznes Rachunki za prąd i gaz na podobnym poziomie Radio Szczecin",
-     "image": "",
-     "publishedAt": "2027-01-01T05:55:07.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:08.036Z"
-     }
-    },
-    {
-     "id": "economy-1eeac33607cf2ff498b7",
-     "title": "\"Nie ma żadnej gwarancji państwowej\". O czym trzeba pamiętać przy OKI",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYk5mSjdTeXlDRXgxUlVkbk9KNURaWkpJaWw4cUF0UW1QRjliZkpwVlI0TGxLWFY2b1c1TkN1OEtHY1hTUkNvYkRLUlY2YlQwOUlWYy1tOFlFVElOU2N1S0p0YzUwc0VlT05VVVlIa1NCSFlNUXFXTUhsTjUyY0VhX2RZV2dSd0dzTzVER19LU2ZmUzBNTVB4ODVYMnNGeTlKbGwycEFXUDRHSzR3OV91d0gtUkNFM2dRWEE?oc=5",
-     "source": "Money.pl",
-     "sourceUrl": "https://www.money.pl",
-     "summary": "\"Nie ma żadnej gwarancji państwowej\". O czym trzeba pamiętać przy OKI Money.pl Nowe konta OKI lepsze niż IKE? Ekspertka wskazuje wielką pułapkę Money.pl Wchodzą nowe limity IKE, IKZE i OKI. Ile możesz odkładać miesięcznie w 2027? Business Insider Polska PKO BP ujawnił pierwsze szczegóły OKI. I oprocentowanie lokat Subiektywnie o finansach Pieniądze na przyszłość. Nowy sposób na oszczędzanie [WIDEO] TVP Szczecin",
-     "image": "",
-     "publishedAt": "2026-12-31T20:19:26.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T02:47:07.965Z"
-     }
-    },
-    {
-     "id": "economy-c13f9d6e1ec46c014b21",
-     "title": "Tak mają wzrosnąć emerytury po waloryzacji 2027 - wyliczenia brutto i netto",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMnVkd2tlMXVRaThxRmJqZWFtMXdweWVEWUZnc1p2bXk3OGwtaHpxRUpJNXBIT0loYnhIWV95RDZNeWtUbGJBdGQ0S3lockNvbEY1WC1KM0hKR0Nsc0phWElEMUc1b3lLWGdHVGpCRmdJZnBqeEozTUlvWlYybUJyVEpnZTBzbGR2cmtTUDlQWmhSZ29yM0NuUG5Qa19XbXpYNzJoeW5wcVk3VzVpeVBsQ2tsczA2RDk0bFE?oc=5",
-     "source": "Gazeta Pomorska",
-     "sourceUrl": "https://pomorska.pl",
-     "summary": "Tak mają wzrosnąć emerytury po waloryzacji 2027 - wyliczenia brutto i netto Gazeta Pomorska Taka będzie emerytura od marca 2027. Nowe wyliczenia waloryzacji emerytur i rent Gazeta Pomorska Renta wdowia w 2027 r. Będzie nowy próg dochodowy Biznes Wprost Waloryzacja emerytur 2027. Emerycie zobacz, ile możesz dostać na rękę. Mamy najnowsze wyliczenia Dziennik Zachodni ZUS zmienia terminy wypłat świadczeń w styczniu 2027. Ci seniorzy zostaną bez przelewu INFOR.PL",
-     "image": "",
-     "publishedAt": "2026-12-31T20:10:42.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-31T21:54:14.376Z"
-     }
-    },
-    {
-     "id": "economy-d8ffb03ad0b34924dee4",
-     "title": "Waloryzacja emerytur 2027 - Wyliczenia przy wskaźniku 3,96",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQek56ZFFfWVpDejUzZW1rdWM1dUJpa2FYb0VscXM3dnhFVFdkdW9LZ1NVa3hvS1BBZUZ6dzZGeFRrYlZpQWxYZ0lPcGJZWmpPQ21lQWdtc0dsam1EMWN3Wk9QeTdCckd3YmhpeExZZENUTG8zNFVtY2s0VlU5dlVvbHhmMk9KY2JaS1U0QjNDTkROX1ZBNmRIaGVjNmc0NVhId211UHFhcHI0MnhmQ2pqa3U5QnZhQ2s?oc=5",
-     "source": "Gazeta Pomorska",
-     "sourceUrl": "https://pomorska.pl",
-     "summary": "Waloryzacja emerytur 2027 - Wyliczenia przy wskaźniku 3,96 Gazeta Pomorska Polska z najwyższą inflacją w UE. Niepokojące prognozy na 2027 r. Money.pl Renta wdowia w 2027 r. Będzie nowy próg dochodowy Biznes Wprost Waloryzacja emerytur 2027. Emerycie zobacz, ile możesz dostać na rękę. Mamy najnowsze wyliczenia Dziennik Zachodni Mam 65 lat i 10, 15, 20, 35, 40, 45 lub 50 lat pracy – ile wyniesie emerytura z ZUS w 2027 roku? Gazeta Prawna",
-     "image": "",
-     "publishedAt": "2026-12-31T19:36:32.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:BUSINESS",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T02:47:07.965Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'İş dünyası / Ekonomi' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2027-01-01T18:55:08.036Z"
+    "lastFetchedAt": "2027-01-02T00:46:06.489Z"
    }
   },
   "politics": {
    "category": "politics",
    "label": "Politika",
    "articles": [
+    {
+     "id": "politics-b08f8ecefe347345813e",
+     "title": "Rząd chciał ujawnienia wejść i wyjść z Pałacu Prezydenckiego. Teraz KPRM nie chce ujawnić tego samego",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4Ny1qb21ERlpCcUppVWFrOS1ET2YzVElQWDhCUWxXcjhuVE55dWtXd0VNLVhkWlJuVWtJMmw3X1RYaGpLMEFiNkwtYmtscUVuSlpzLXRwNXZYc2E5UHZhMEloVEkxVlE?oc=5",
+     "source": "Prawy.pl",
+     "sourceUrl": "https://prawy.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T19:15:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "polityka Sejm rząd prezydent",
+      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
+     }
+    },
+    {
+     "id": "politics-6587e77a108a7b30376f",
+     "title": "„Pomożecie?” Z czasów PRL i spór o bilionowy dług. Tak zaczyna się rok wyborczy w",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pc2RzRXJlVWE5N2xmdDNSMjFuOUVseXZtdl8yem5LYVQwa3p4NXdpYzcwRGhKVFJaYTZBNy1WdUpyd3FrSjFkLTJ6QV9vejBqV2RPdXNmRnJOUmVZR251T3dHY1lmYjQ?oc=5",
+     "source": "Prawy.pl",
+     "sourceUrl": "https://prawy.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T17:50:42.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "polityka Sejm rząd prezydent",
+      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
+     }
+    },
     {
      "id": "politics-b497be1843070e03e968",
      "title": "Orędzie noworoczne Nawrockiego. „Musimy wspólnie dopilnować uczciwości wyborów”",
@@ -681,7 +713,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -697,7 +729,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -713,7 +745,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -729,7 +761,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -745,7 +777,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -761,7 +793,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -793,7 +825,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -825,7 +857,23 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
+     }
+    },
+    {
+     "id": "politics-fe3cf774254466414fd3",
+     "title": "Noworoczne orędzie Karola Nawrockiego. \"Nie mogę przemilczeć\"",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVy0yQ2tpR016WHV6V3B0eTNzZUFBbWZwWExoS3dpRHZ2TnRORlNSckxHeXg4d20zY3NhYzZDVTZVZjVQS19KSlFYUDBJMERQRzFWV2hYVUhPaFRYbERtcVV1aFN5Rk9Pd3NDcWxSSUUtVm13VVRPa1l4WlFvVjB1b0pLbkswWFlYaEhzNV9PNU15UEZxVVFBRzN5elNSQQ?oc=5",
+     "source": "Wiadomości Onet",
+     "sourceUrl": "https://wiadomosci.onet.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2026-12-31T19:05:34.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "polityka Sejm rząd prezydent",
+      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -841,7 +889,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -857,7 +905,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -873,7 +921,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -889,7 +937,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -905,7 +953,7 @@
       "provider": "google-news-rss",
       "query": "polityka Sejm rząd prezydent",
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:10.572Z"
+      "fetchedAt": "2027-01-02T00:46:08.586Z"
      }
     },
     {
@@ -939,66 +987,34 @@
       "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
       "fetchedAt": "2026-12-31T06:35:49.060Z"
      }
-    },
-    {
-     "id": "politics-5800285b5cf474b9475e",
-     "title": "Trzaskowski wymyślił \"białą księgę\" epidemii koronawirusa",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjd2bEpKUmpQdDNBa2JMY0t3UTJIMDVXQkRVWVhXSjVaOFdvblEwMTNZbzVJWW5lQ2F0a0NfTElNS3ZwN3o2cjlISWNpSnlNMnpmcThwNmF2OUoySmdfQXlCV2VOVERic3h2Q0xkWENjQWIwNHc1OXhvMVRiQlA3WS14SHotN0FhQ1lKeWhWY21lLUk3Y1Iw?oc=5",
-     "source": "wPolityce.pl",
-     "sourceUrl": "https://wpolityce.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-30T14:27:34.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "polityka Sejm rząd prezydent",
-      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:21.782Z"
-     }
-    },
-    {
-     "id": "politics-9c57338c0131eae2e0c0",
-     "title": "Polacy w końcu się doczekali. Ważne zmiany w 800 plus od 2027 roku. Sejm i Senat już zdecydowały, teraz czas na prezydenta",
-     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPTnNsU2R2cUtwMDRoeEZaTnFteUhrSW84T3JqSHFLU1ZWMUY3VlRwTGhTYVZ5dHVkY0tiTE83a3pjZ0RpcGthbEtLMVN6V2JoeHI5cWtEcUZJeXVJWUJwd1ZEUkhhYjA1dG44dnV5U0VrcWFNOW5tUkZPXzlBTXZRQ19wU01kajU2LUVXcUhrT1FwcEQ1Q3FHMnlXVmdYRGhnc1NwcnNnNmNJdUxEYjhZQXY2blJQM2hmWEtZczExbC1lbzRlN05MR2UtUElQXzdwaVdZZy1xUlJpS0RROHd1a3hSQ2UyWm16MFpXdW9ULXVnMUJWNF9VcVNaTTh2VjVGS0hmUXMxYXZyRl9xRHhFQ1p5RFN3TUN5NXU1eU1FdTJTQllZUC1nbTExS0ZGajI1ekZEUk1fWVRoSTlJeTYtOFJLT01uTTJuVURWOTNQd0tLaEdjUEVyYzBGVkUtZy1XTllDWUUwU1dYQ0trYjduYzBVc1NqZw?oc=5",
-     "source": "Gazeta Prawna",
-     "sourceUrl": "https://www.gazetaprawna.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-30T07:35:34.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "polityka Sejm rząd prezydent",
-      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T02:47:10.548Z"
-     }
-    },
-    {
-     "id": "politics-ad7d5456c3dc82c7438f",
-     "title": "Dwie ustawy zawetowane przez Prezydenta RP",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2ZrcGJVSnVRandybGRXRzBuTkhrY1FuOUYwUGxOSHlrU21JVHJQOXQxZi1QcngtY0VQMjZSYWlXOHBvQ2xZRUxDbHZ1bldaNi1tN0l5OW80MFhSSnp1c1pWdG40WVY0MmpfVnlOclBmLVo4UkJOSFhOcHNqSTZfWTRzVFo5bjY4Q051X1o1ZEl1MUNYODFQVHlCcmhpU1U?oc=5",
-     "source": "Oficjalna strona Prezydenta Rzeczypospolitej Polskiej",
-     "sourceUrl": "https://www.prezydent.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-30T06:39:23.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "polityka Sejm rząd prezydent",
-      "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2026-12-30T09:25:40.829Z"
-     }
     }
    ],
    "explain": {
     "why": "Google Haberler'de 'polityka Sejm rząd prezydent' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2027-01-01T18:55:10.572Z"
+    "lastFetchedAt": "2027-01-02T00:46:08.586Z"
    }
   },
   "weather": {
    "category": "weather",
    "label": "Hava durumu",
    "articles": [
+    {
+     "id": "weather-679ce4759c01e0324ea0",
+     "title": "Pogoda jutro – 2 stycznia 2027. Prognoza IMGW i ostrzeżenia",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUFpd3VoZzA1U2N5Y2ltQmdoUzZUM214cGtTMW80NzdQdEpmYV9wdmYyTEFNbV9CeTIyWHRxUVBNU0xYQzNvamJMRnNKSk5JYUJMMEJGUmhuSV9RLVlFeWFhdjlZU3kwbEdDeTBCLS1Ya3NoVVR1Y1I1MDZkOHNNNDV6QXR0T1FGdDZ4MjItV2g?oc=5",
+     "source": "MotoGuru.pl",
+     "sourceUrl": "https://motoguru.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T20:45:36.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
+     }
+    },
     {
      "id": "weather-f4b19420a207a0e7c0bf",
      "title": "Pogoda na jutro, sobota 02.01: Katowice, Gliwice, Sosnowiec. Ostrzeżenie IMGW 1. stopnia, silny wiatr",
@@ -1012,7 +1028,23 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
+     }
+    },
+    {
+     "id": "weather-26644ed9a7ed05f0f40c",
+     "title": "Będzie wiało. IMGW wydało ostrzeżenie dla Dolnego Śląska. Jaka sytuacja we Wrocławiu?",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW1Va0dhOE4tbk9LREZjZWJPRkdvX0JsTUlFckN2dFZQdnYzVFJaLXlwTVpaUVlJUS1VNGJfa21Ba2Nwd01VN0RBOGtvZloyd2gtQ3VTYjE1Z1NLRTlkSkpubURvc3k1UHZ1OHZGZ2ZhWlRkbjFKT0ZGMnl2elVFWkV4YUxTM3drTzg0b29FQURuTm9hVW1JQ09VUVlMV211S2MwMXotYUFyenZqNTZidVp6RnFheFI0aWxpWV9Haktma28za0E?oc=5",
+     "source": "Gazeta Wrocławska",
+     "sourceUrl": "https://gazetawroclawska.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T18:21:04.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1044,23 +1076,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
-     }
-    },
-    {
-     "id": "weather-896b45280848406ddc41",
-     "title": "Silny wiatr i śnieg na południu kraju. IMGW ostrzega",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM1Q5WEFPWjhHQ1dRazVVckFaLWdVYjdNekl1RHF6N2wxQlE5aFJ1OXk1bVpaYVFFWnZmUGZKSXJ2MExreGhVSi13YzBfemNNVWtnRHJPckpham1uYW9DUzJFVDh6WUYxWndnV0VmY3NzRHpzRUxodTM3b0JOZU02MmNQMExtQzNfZU5QdjRaUWFGYjdMdVc2NWE1MTJxUHJsSEE?oc=5",
-     "source": "Polska Agencja Prasowa SA",
-     "sourceUrl": "https://www.pap.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2027-01-01T10:36:43.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:24.062Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1076,7 +1092,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1092,7 +1108,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1108,7 +1124,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1124,7 +1140,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1140,7 +1156,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1156,7 +1172,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:24.062Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1188,7 +1204,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1208,6 +1224,22 @@
      }
     },
     {
+     "id": "weather-896b45280848406ddc41",
+     "title": "Silny wiatr i śnieg na południu kraju. Ostrzeżenia RCB i IMGW",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM1Q5WEFPWjhHQ1dRazVVckFaLWdVYjdNekl1RHF6N2wxQlE5aFJ1OXk1bVpaYVFFWnZmUGZKSXJ2MExreGhVSi13YzBfemNNVWtnRHJPckpham1uYW9DUzJFVDh6WUYxWndnV0VmY3NzRHpzRUxodTM3b0JOZU02MmNQMExtQzNfZU5QdjRaUWFGYjdMdVc2NWE1MTJxUHJsSEE?oc=5",
+     "source": "Polska Agencja Prasowa SA",
+     "sourceUrl": "https://www.pap.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T06:37:00.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "pogoda prognoza IMGW",
+      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
+     }
+    },
+    {
      "id": "weather-60e711291688960db292",
      "title": "Taka pogoda czeka nas na początku Nowego Roku. Nie napawa optymizmem",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjhxSWtHc08zQ3lDcGhjOGtxSm1JVDM5anQ4M2dmMW5wdlBjWG1weGdTSzBwYVMtbGhnR2llNldUVTdYMlFwNFJzRmMyUkdaNFBTQ0tkXzR1M28xOUNNSXJKR0tWUU1xMlp2ZEd1UkkwVnlSREVXZFhrNjJQNEltcDdRaHJURlNESGllRk82MXVpc3ZvekV0THhRakdXWVBEVUpKSTlRakRUaGs?oc=5",
@@ -1220,7 +1252,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1236,7 +1268,7 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     },
     {
@@ -1284,52 +1316,100 @@
       "provider": "google-news-rss",
       "query": "pogoda prognoza IMGW",
       "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:12.821Z"
-     }
-    },
-    {
-     "id": "weather-1f67c1c200a0fa3757d0",
-     "title": "Deszcz ze śniegiem, gołoledź i silny wiatr. Tym zaskoczy nas pogoda w pierwszej połowie stycznia",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2o1MFBKelJpalp3amdWNjVMUEdKazE0WlhOQ1dpOUtpS1oxcGhvdEszb09DeDVvc180QWV6enJDMXUxWERUMkhDTk00R1FJbWo1ei1UTEk3blU2YkZFa2s5TEk4NzMtaFExSG9fN0l2MU5jRlRLTVhSWmZhZm5Ga3V0NlM0aTVBZWxBNndKRjhyc3hSOUhWQzQ5NFJHcktSY3MzNy04bGMwX29MM2JVSmRYQ0JQQTc0U1c3VG9va05CUERHRU4taFZtaTRQSzJVVmU4bk9hUUJ6OTc2RG5DWg?oc=5",
-     "source": "Gostynska.pl",
-     "sourceUrl": "https://gostynska.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-31T17:10:59.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T02:47:12.770Z"
-     }
-    },
-    {
-     "id": "weather-0773b6b2daf8f13230a9",
-     "title": "Ostrzeżenia IMGW. Silnie pada, mocno wieje. W prognozie pomarańczowe alarmy przed śniegiem | TVN Meteo",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZllfQUI0Ry15bl8yU05uUG1wVDV0TFF5QUdBUVFLWFlwLVBuRmF0Q3dOLUpmUXZMbGNWemFNX0FrZUlGYVFTWGxMUk5CX0dDTU4zX2czclB6aURjbEJtc3I2bG9LRy1fX2JHQWxlZlZLMjBlYUFFY2dpRmhOX253eExqbzZ6UnhlMU9kZTBQX2FUWmhHakUzc3Y2REgyN2REVVRKbmFhWF9wa0l3cnh5OXRpekJ4czdzQkxhQlZnN2c0b2tzVnl1d0g2RE0?oc=5",
-     "source": "TVN24",
-     "sourceUrl": "https://tvn24.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2026-12-31T08:28:00.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "pogoda prognoza IMGW",
-      "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:24.062Z"
+      "fetchedAt": "2027-01-02T00:46:10.800Z"
      }
     }
    ],
    "explain": {
     "why": "Google Haberler'de 'pogoda prognoza IMGW' araması (son 2 gün).",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2027-01-01T18:55:12.821Z"
+    "lastFetchedAt": "2027-01-02T00:46:10.800Z"
    }
   },
   "culture": {
    "category": "culture",
    "label": "Kültür & yaşam",
    "articles": [
+    {
+     "id": "culture-48d30cdd61f4ba981a40",
+     "title": "Posągowa Paulina Krupińska pokazała zdjęcia z Zakopanego. Uwagę skradła jej suknia",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYl9EMjg5VzN4MVlpc0pNMW5ROVJRSEVSb3Fmd2tpS0s5WHRmVS0yeUFid0hxY01GR05fclBuSHNDZnRSd2JIaVNnQmxDWERpRUV4RXUweWtTaWdIWElyVExTQ2NybUNjb19JYkFYNHNOc1lqRGw4S2xnOTBrdUFNcUdnNnZnRnZxa1RzR2ZENjBnRm1PYkloOXpldw?oc=5",
+     "source": "Plejada",
+     "sourceUrl": "https://plejada.pl",
+     "summary": "Posągowa Paulina Krupińska pokazała zdjęcia z Zakopanego. Uwagę skradła jej suknia Plejada Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
+     "image": "",
+     "publishedAt": "2027-01-01T19:52:13.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
+     }
+    },
+    {
+     "id": "culture-28373d66e26f217421eb",
+     "title": "Bianka Chajzer już ruszyła z samodzielnym vlogiem, bez Filipa. W komentarzach LETNIA atmosfera",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGludFZSMWl1c2hxcVBoRnFaLUJZWnZfR1lxcGZ6S1YzbnV5UUJtZjVRY1BVT29TU1dRMF9CdEdxTkpvNFZsVGNtSnM1aV9NYXAwQjdMd29nT2ZGckkwT3EtTjhzSHg5QmdvRnQ4eGg0WGlxS2pqUDg5dDQ2cFd0VVNaekFXaUZTbkFtd256TE1kUE9hZmdFZVhhd09ZbFlnWlE?oc=5",
+     "source": "Jastrząb Post",
+     "sourceUrl": "https://jastrzabpost.pl",
+     "summary": "Bianka Chajzer już ruszyła z samodzielnym vlogiem, bez Filipa. W komentarzach LETNIA atmosfera Jastrząb Post Bianka Chajzer zdecydowała się na odważny krok! Już pierwszego dnia nowego roku przekazała zaskakujące wieści. Co na to Filip? Kozaczek To właśnie tam Filip i Bianka Chajzerowie powitają Nowy Rok. „Mojej żonie ciężko było odmówić” BlaskOnline Bianka Chajzer zaszalała na koniec roku! Mąż od razu pokazał jej odważne zdjęcie. Ależ ma figurę! Kozaczek Bianka Chajzer kusi na kolacji w Dubaju! Prześwitujący gorset i luksusowa torebka Jastrząb Post",
+     "image": "",
+     "publishedAt": "2027-01-01T19:48:47.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
+     }
+    },
+    {
+     "id": "culture-57f627b1d9d38b3a29f7",
+     "title": "Rosyjski dyrygent to dopiero początek kłopotów [OPINIA]",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX3hJeFB1bnUtMWFTQVZfOU40WW9KMVE5eHlva21IQ2dfdTd0NTZtclpkcWcxa1VQVTgxZEJBR0otRnBOVGtwVF96eV9aUTJkdng2aUdFUFpXRE9FNXN6dHFmVk5yOGlnQ2FNR3FtOFpHcW44SDdMS3RwMmVnSS0wWXlNb1hWRjJHTVQxR0dR?oc=5",
+     "source": "Kultura Onet",
+     "sourceUrl": "https://kultura.onet.pl",
+     "summary": "Rosyjski dyrygent to dopiero początek kłopotów [OPINIA] Kultura Onet Zobacz więcej nagłówków i punktów widzenia w aplikacji Google News",
+     "image": "",
+     "publishedAt": "2027-01-01T19:11:27.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
+     }
+    },
+    {
+     "id": "culture-78faddac6e6a9af535ea",
+     "title": "Była gwiazdą sylwestra Republiki. Odpowiedziała na zarzuty internautów: \"NIE UMIESZ ŚPIEWAĆ\"",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0pGT1JuUUE2ekpCbjdBWElOSkxSS2Vjam9MNktBQzdnekpJX3hJWVpuOGU0SHdGU1lKeXlGR3BHZU5LeENBMDNPcWw5LWRLdnRtSkVONmQ1NjlKcnpnS3dsMjVPZDN2X2JQZEh6QTVOZ2VZekMyR2d1Wndza1lYMzNMR2lJcHVQZHhtUFg4Vnk1UTJ5VEZvbTV2T2tZcDVWSHNvWWN3aDk?oc=5",
+     "source": "Jastrząb Post",
+     "sourceUrl": "https://telewizja.jastrzabpost.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T18:19:31.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
+     }
+    },
+    {
+     "id": "culture-f0e1c41282da7271eb58",
+     "title": "Horoskop na 2027 rok. Baran Byk Bliźnięta Rak Lew Panna Waga Skorpion Strzelec Koziorożec Wodnik Ryby",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQVJsb2tRdGpmRFVldDU3dXZTNzJHYlZRaWJNWnZYWE5iS2RTQnBsalRaY3draDhFSVVkenpDbWV5QUh2YXBGd21IbndlRFpXRkJNOENwb1ZvZnFtQ2ZIU2R4SlFHaDRLakhTSHpDLU5MZmRKWXBSbE1OZVI3UEFRaVUxNjg2TUdlRUpUVzRodFYyU1pfQjlHcm9FUnJWZlc5NTBubTFXbHJqQWNqaGc5SGxqT1pFMGw0Z0cyeUhMYmZMQXlhZEdMc09PRl9ZZkdkNEZn?oc=5",
+     "source": "Gazeta Pomorska",
+     "sourceUrl": "https://pomorska.pl",
+     "summary": "Horoskop na 2027 rok. Baran Byk Bliźnięta Rak Lew Panna Waga Skorpion Strzelec Koziorożec Wodnik Ryby Gazeta Pomorska Niektórym los rozda same asy. Wielki horoskop wróżki Mariwy na 2027 rok dla wszystkich znaków zodiaku Interia Kobieta Co mówią gwiazdy o 2027 roku? Anna Grzywaczewska-Ciuciura o astrologicznych prognozach dla znaków zodiaku Jedynka - Polskie Radio Horoskop miesięczny na styczeń. Co nam przyniosą gwiazdy w pierwszym miesiącu roku? Dzień Dobry TVN Wielki horoskop wróżki Bernadetty z Łodzi. Co czeka cię w roku 2027? Dziennik Łódzki",
+     "image": "",
+     "publishedAt": "2027-01-01T18:02:59.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
+     }
+    },
     {
      "id": "culture-8b60452fca013a56f350",
      "title": "Rozpływająca się nad wnukami Danusia Martyniuk została zapytana o relacje z SYNOWĄ. Miło nie było...",
@@ -1347,19 +1427,35 @@
      }
     },
     {
+     "id": "culture-16e3ca4200fe6556ec3f",
+     "title": "Po występie z Mandaryną Wiśniewski zabrał najmłodszych synów na wakacje. Pola komentuje",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGhKTGFvcmpLQVZ0d0RsV3I2UzJ6WTZabU1pQUpMejVKSzNwTHRWemNxajRSeEZDSDloMlFUUmxhN3JqWVBXYk9Eak82aHhka0F5SU15OVNXWmt2RWtmUmpsbWotR1dUbEZJX09iSEtkbUpPV1RLWnZKd29kcm1IOTNDMWdBcGZKTWtNS3NYdnhmSjlKMVktWVdBZXRTLU43STVjdUFLbw?oc=5",
+     "source": "Fakt",
+     "sourceUrl": "https://ludzie.fakt.pl",
+     "summary": "",
+     "image": "",
+     "publishedAt": "2027-01-01T17:08:52.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
+     }
+    },
+    {
      "id": "culture-b6651630500359f273b4",
      "title": "Koszmar Emilki w „Pierwszej miłości”. Będzie oszpecona do końca życia!?",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV1V5MjYySHp1VkRLTUJERWx0ZWNlVk5QRjdZSGlQRWNvc3JpLWRNMDdweFVUd1JwVk4tNVlyMkdGa09mbFF5bGloS0RpU1lfMjM1RHRsSnVyTXdPTm96UGs3VFF4b21ZNzVmNHNjeVlzb0k4dm9HQXJ5UEpOUEtzU1NhQWk3N21FRXZuOE9jaTdDS0tWNUl2eUx4SHcta0tzZ2RrckdiV0tzNXkyemVJUURKNUxNSUh2dlBaZ0dyUWR2dS1BZ3BsWUJ0TEhYeVFJR0xKS0hqblFpbkNOVVR5b1FaM2dPeEh5ZmJCTFNrMzNfU2JuTEp3OUdn?oc=5",
      "source": "Telemagazyn",
      "sourceUrl": "https://telemagazyn.pl",
-     "summary": "Koszmar Emilki w „Pierwszej miłości”. Będzie oszpecona do końca życia!? Telemagazyn „Pierwsza miłość” - odcinek 4318: Mętlik w głowie Polsat.pl Program tv dla Pierwsza miłość , odc. 4317 Pilot WP Pierwsza miłość: Marysia dowie się, co grozi Julce naEKRANIE.pl Paweł z \"Pierwszej miłości\" postrzelony na oczach Julki! Będzie krwawa jatka - ZDJĘCIA Radio ESKA",
+     "summary": "Koszmar Emilki w „Pierwszej miłości”. Będzie oszpecona do końca życia!? Telemagazyn Program tv dla Pierwsza miłość , odc. 4320 Pilot WP „Pierwsza miłość” - odcinek 4318: Mętlik w głowie Polsat.pl Pierwsza miłość: Marysia dowie się, co grozi Julce naEKRANIE.pl Paweł z \"Pierwszej miłości\" postrzelony na oczach Julki! Będzie krwawa jatka - ZDJĘCIA Radio ESKA",
      "image": "",
      "publishedAt": "2027-01-01T17:00:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
      }
     },
     {
@@ -1375,7 +1471,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
      }
     },
     {
@@ -1391,7 +1487,7 @@
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
      }
     },
     {
@@ -1427,19 +1523,35 @@
      }
     },
     {
+     "id": "culture-ec5d9495b74a267d8e46",
+     "title": "Sylwester nr 1 w Polsacie. Ponad 3,57 mln widzów witało Nowy Rok ze stacją",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelptcVZGcnhuSlRDbWFLVm9EVXp3OC12bEhDSHgyUjN5TjA2UjI1MHFtVEhlMk9HdUJwNlBmY2EyQXRGdGxmRVU3TVo1MF9RT2VWQ2htZjVaNWl3ODFzUDZDazRaejdZVk1iUFNYSzdzcTlKSkZYTzA3ZnhYNUtIWk93eHNla2lETnhlYlBRYndweHlOSUZhZ0IzdmhhV3B4aEZWeGU5OGVhaHcyT2c?oc=5",
+     "source": "Pomponik",
+     "sourceUrl": "https://www.pomponik.pl",
+     "summary": "Sylwester nr 1 w Polsacie. Ponad 3,57 mln widzów witało Nowy Rok ze stacją Pomponik Mamy wyniki oglądalności koncertów sylwestrowych. Polsat przekroczył 2,5 mln widzów wirtualnemedia.pl Sylwester 2026 w TVP i Polsacie. Stacje reagują na wyniki oglądalności Wprost Kto wygrał sylwestra 2026/2027? TVP i Polsat ogłaszają zwycięstwo Do Rzeczy \"Gramy z półplaybacku\". Steczkowska i Cleo o \"wspomaganiu\" na koncertach Plejada",
+     "image": "",
+     "publishedAt": "2027-01-01T15:44:52.000Z",
+     "why": {
+      "provider": "google-news-rss",
+      "query": "konu:ENTERTAINMENT",
+      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
+     }
+    },
+    {
      "id": "culture-f542c6088e890c51e368",
      "title": "Zaskoczyła fryzurą. Za nowym wizerunkiem Beaty Kozidrak stoi walka z ciężką chorobą",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3pyUVdxOVVjdUFtdC1tbEdpN0ExT2ZvT0NvejZBbUQ2UWR2bUROMlJGUUdDX3JsM25DQ29Rb0hadmd5eTVRREtpcFk3R0xXMmxEcEE0V2RtSUQ5cVFTY2swTzNlQS1QUHhHNE5KOXJINkQtWmRIWk9INGpFZ0I1Q2xIMDNvVlQ5M0hPWmhpQ2hBQmFzU01hN2Ftd0QyVlE4SXMxT1pBdDladjMyUFMxYmpKZXBmbVNFNFZoQmh4cFluM1NTOHIyLQ?oc=5",
      "source": "WP abcZdrowie",
      "sourceUrl": "https://portal.abczdrowie.pl",
-     "summary": "Zaskoczyła fryzurą. Za nowym wizerunkiem Beaty Kozidrak stoi walka z ciężką chorobą WP abcZdrowie Beata Kozidrak pokazała się w nowej odsłonie! \"To jest hit na 2027\" Interia Muzyka Beata Kozidrak przeszła spektakularną metamorfozę. Tak teraz wygląda Onet W sieci zawrzało po występie Beaty Kozidrak. Internauci byli bezlitośni Plotek.pl Beata Kozidrak zaśpiewała swój wielki przebój, a potem wypaliła TO! Super Express",
+     "summary": "Zaskoczyła fryzurą. Za nowym wizerunkiem Beaty Kozidrak stoi walka z ciężką chorobą WP abcZdrowie Beata Kozidrak pokazała się w nowej odsłonie! \"To jest hit na 2027\" Interia Muzyka Beata Kozidrak przeszła spektakularną metamorfozę. Tak teraz wygląda Onet W sieci zawrzało po występie Beaty Kozidrak. Internauci byli bezlitośni Plotek.pl Beata Kozidrak na imprezie sylwestrowej Polsatu była chora? Wystarczyło jedno wykonanie, żeby w sieci zawrzało! Super Express",
      "image": "",
      "publishedAt": "2027-01-01T15:30:34.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
      }
     },
     {
@@ -1448,14 +1560,14 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOVBzcFBFaGtYbm93MkZ6UVhzNTdxcHBQdnZ0dkFVS18yRm9QZlItanl1WEdESWpacU1UZ2pvaTdLSW1iODdiODgwOTBweE1Qc24zeDlwcTFHSnJhZzRjRkpHdHNVc1dJTXRxV1BOajg2cjBzbFJlTG85NlE4RG5Md1h2c3VjS2xwZVJ2TzJ2ZTRGYXlud0ZxeUJ4MWEzQTJKeGpJVzFJaTRFRGJ4YkRvM2dQT3JLdVZTSEU4ZUZUZTQ1ZXNsQzh1emZMM3dIc2ZTdVNJ?oc=5",
      "source": "Telemagazyn",
      "sourceUrl": "https://telemagazyn.pl",
-     "summary": "Beyza na skraju załamania! Hancer i Cihan przeżywają wyjątkowe chwile Telemagazyn 285. odcinek serialu Panna Młoda Gazeta Pomorska Ważna zmiana dla widzów „Panny młodej”. Chodzi o Nowy Rok! Telewizja Polska S.A. Program tv dla Panna młoda , odc. 91 Pilot WP Panna młoda: Metin pozna tajemnicę Sinem, a Engin odkryje powiązania Sili z kliniką naEKRANIE.pl",
+     "summary": "Beyza na skraju załamania! Hancer i Cihan przeżywają wyjątkowe chwile Telemagazyn Nusret ma dość! Wysyła Beyzę na leczenie w 285. odcinku „Panny młodej” Telewizja Polska S.A. Program tv dla Panna młoda , odc. 287 Pilot WP 285. odcinek serialu Panna Młoda Gazeta Pomorska Program tv dla Panna młoda , odc. 92 Pilot WP",
      "image": "",
      "publishedAt": "2027-01-01T15:25:00.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
      }
     },
     {
@@ -1464,14 +1576,14 @@
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalFGT3FoQldLdC1xd0plNkM2djdBVl9iRWFqWkVzY0VRUFdNTXBxazZKRjFSam5YOHpEWHRjOVNySHh1bHBzYXJtVF9MTzhYQi1wZTJiY0lVU2ZNVFJONG9LYllSWmJpNHZReWp3RmxaUTdDQzYxVXFtdVFHd1JoWjBCRm8tYlVGUGRwSjJhRmsyM0poQ1R3aWtwdmNtOW1fSW9XdFBxTGVUSVFYWmc?oc=5",
      "source": "Plejada",
      "sourceUrl": "https://plejada.pl",
-     "summary": "Roksana Węgiel chce podbić zagraniczny rynek. Mówi o wyjazdach z Polski Plejada Tak wyglądał sylwester Polsatu! Ogień na scenie i zakochani w objęciach. Zobacz relację z wydarzenia we Wrocławiu Polsat.pl Roxie Węgiel zaśpiewała hit Metalliki! Zdradziła, co ją do tego zainspirowało Interia Muzyka Mąż Roxie Węgiel wywinął jej niezły numer w hotelu we Wrocławiu. Niespodziewany zwrot przed sylwestrem Pomponik Polska gwiazda pop zaśpiewała klasyk Metalliki na telewizyjnym Sylwestrze! Tak powitano nowy rok Radio Eska ROCK",
+     "summary": "Roksana Węgiel chce podbić zagraniczny rynek. Mówi o wyjazdach z Polski Plejada Opowiadali o sporze Roksany Węgiel i Julii Wieniawy. Zapytaliśmy, jak jest naprawdę Pomponik Tak wyglądał sylwester Polsatu! Ogień na scenie i zakochani w objęciach. Zobacz relację z wydarzenia we Wrocławiu Polsat.pl Roxie Węgiel zaśpiewała hit Metalliki! Zdradziła, co ją do tego zainspirowało Interia Muzyka Roxie Węgiel zaśpiewała klasyk Metalliki na telewizyjnym sylwestrze! Tak powitano nowy rok Radio ESKA",
      "image": "",
      "publishedAt": "2027-01-01T15:21:49.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
      }
     },
     {
@@ -1528,133 +1640,21 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa2k1UTJXNjFSRzRlYlhScUZNN3YwWE9xY0k5c2w4RkJnSlNvUXdLdmxDTW0tSTNndm40d1J0ZGU4ZFU5TmNwS2NPY2pHZ19yaXRDc0JTWUNVR3YtOEFjai12MDg4LVd4MklKTTJaY29iR2I0WEFvZldpMk43ZTZ4Q3RuR1Y4NlZVcmcyeFpnUHFzQjhOVGh3TmJzbV9jTHRZWllEMw?oc=5",
      "source": "Fakt",
      "sourceUrl": "https://www.fakt.pl",
-     "summary": "Po sylwestrze Republiki został wstydliwy widok. Butelki nawet w krzakach Fakt Na sylwestrze Republiki sprzedają drogie zegarki. \"To symbol walki\" Fakt Sylwester w Janowie Lubelskim. Burmistrz liczył na pomoc dla szpitala, Republika sprzedawała zegarki Lublin.Wyborcza.pl Ikona lat 80. w Janowie. Widzowie zwrócili uwagę na tło WP Kultura Zegarki, tańczący goryl i polityczne toasty. Tak wyglądał sylwester Republiki wirtualnemedia.pl",
+     "summary": "Po sylwestrze Republiki został wstydliwy widok. Butelki nawet w krzakach Fakt Na sylwestrze Republiki sprzedają drogie zegarki. \"To symbol walki\" Fakt Sylwester w Janowie Lubelskim. Burmistrz liczył na pomoc dla szpitala, Republika sprzedawała zegarki Lublin.Wyborcza.pl Limahl zaśpiewał na sylwestrze Republiki. Widzowie podzieleni WP Kultura Zegarki, tańczący goryl i polityczne toasty. Tak wyglądał sylwester Republiki wirtualnemedia.pl",
      "image": "",
      "publishedAt": "2027-01-01T12:24:57.000Z",
      "why": {
       "provider": "google-news-rss",
       "query": "konu:ENTERTAINMENT",
       "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
-     }
-    },
-    {
-     "id": "culture-8997beb313d418c75361",
-     "title": "Nie anulujemy rosyjskiej kultury. Co robić?",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbXZ1NkkzUEg5WVA4ZG10RkZMTkxEeXRpZ1FnUGRrSDRzNXlHVW5qOFA0TVhPdkZRUHNkTGMtNWNwbzFVbTBReGMyZWEyRWlPRGNDZkplNWw5SHJvTUdNakx0RTRQQVlSUVJMWGNMSWxwM2JseHNuUy1HZWxYZVJkN2RydXkwcnZTT1d4SXpxenRrQVJ3T2JKckRCZmpVUDE5bXVhbzF0cUREQkEzMDJQT3FEM3k0VHhhV2xGNG9FMzc2cUNZTEZYZ19sd0Rsel90QUozS3h3N0ZhaFBXMVFYeVd6ZGQyay00aDZ2RmpHaGF3eF9VTE0tZWpiU3FzdkVOaHFMTg?oc=5",
-     "source": "Rzeczpospolita",
-     "sourceUrl": "https://www.rp.pl",
-     "summary": "Nie anulujemy rosyjskiej kultury. Co robić? Rzeczpospolita Chała z Wiednia. Dlaczego Austriacy zapraszają rosyjskiego konformistę? Wyborcza.pl TVP pokazała koncert z Wiednia, ale Tugan Sochijew nie sprawdził się jako dyrygent Rzeczpospolita Bojkot słynnego koncertu w Wiedniu. Dyrygentem \"ulubieniec Putina\" Gazeta Lubię wiedeńskie Koncerty Noworoczne. Tym razem nie obejrzę [KOMENTARZ] Kultura Onet",
-     "image": "",
-     "publishedAt": "2027-01-01T11:39:08.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
-     }
-    },
-    {
-     "id": "culture-374ecb94a56f25e91f1e",
-     "title": "Edyta Górniak zaśpiewała hit Zenona Martyniuka. Widzowie podzieleni po sylwestrze",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlJQjIyaXVVcXJ5SnpDUTczQ3JYcWptNVFCR29BNnRQWkRja1pka21lMUh1U2t1UmtEZHpQRkx6TUlmakowS1FuZFBDSXllekh5c05mY0xOdUN0WDlsNXFaQjVuSXZ0ZEFtQ2xNN2pVOElZVGZCNk43ekxCQzJkVzRzMnBqazR3SktRMm1jYkZyVmM0ZE0wa0p1RThBdmJzcVVvSDc4WV9xdmZM?oc=5",
-     "source": "Kobieta Onet",
-     "sourceUrl": "https://kobieta.onet.pl",
-     "summary": "Edyta Górniak zaśpiewała hit Zenona Martyniuka. Widzowie podzieleni po sylwestrze Kobieta Onet Diwa zaśpiewała na sylwestrze hit Zenka Martyniuka. Widzowie podzieleni Onet Pech Edyty Górniak po zejściu ze sceny. To był jej ostatni występ na sylwestrze Fakt To koniec wspólnych występów Edyty Górniak z synem. Padła deklaracja Interia Muzyka Syn Edyty Górniak zmierzył się z hitem Phila Collinsa. Lawina komentarzy Plejada",
-     "image": "",
-     "publishedAt": "2027-01-01T10:10:30.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T18:55:15.051Z"
-     }
-    },
-    {
-     "id": "culture-6828c4dbf7d0ef6339b1",
-     "title": "Narożna wystąpiła na sylwestrze Polsatu. Widzowie nie zostawili suchej nitki",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPek9pXzloMzYtSDc2NFF3Z2ZKM3JQeVNrWE1pUU03QU5vcG1vYWZvSVJSTGs3V05kVXppUDdkODJxcmYxb21yN0VZZktzM2RVSmhDdzQzcy1vM3E1cFh0Vnc4NWlYVHhhMWhBN2hqWU9UczlFaVktZDY2ZTZReWtXTVdSSGRBTlo2TDd6ZW00RlJvelMtQmVMMExxUUd4eUE4RTlKVVc3WEVTeUp3X1RaY2pJVk9yMjd5ZElYaERLMDk?oc=5",
-     "source": "Rozrywka o2",
-     "sourceUrl": "https://rozrywka.o2.pl",
-     "summary": "Narożna wystąpiła na sylwestrze Polsatu. Widzowie nie zostawili suchej nitki Rozrywka o2 Magdalena Narożna szykuje sylwestrową metamorfozę! Takiej jeszcze jej nie widzieliśmy Polsat.pl Magda Narożna rozkręciła zabawę na Sylwestrowej Mocy Przebojów. Tak rozgrzała wrocławską publiczność Pomponik Czekała 8 lat, żeby powiedzieć 'tak'. \"Miałam świetny ślub i cudownych gości\" Interia Muzyka „Niewiara” na żywo w Polsacie. Magda Narożna-Romaniuk na sylwestrowej scenie Disco-Polo.info",
-     "image": "",
-     "publishedAt": "2027-01-01T10:06:33.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:26.328Z"
-     }
-    },
-    {
-     "id": "culture-4c72e1bc4fab64332d47",
-     "title": "Loona na sylwestrze Republiki. W komentarzach dwa obozy",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYmstOEVrX3V5b3dQYzNyNDVmVmpZaE1zelZLeWRITS1BNEdGaGgtdXhjVTZOc19EX2treHhCNDRaS3B2aGlaOFJBR2hLT1VfSm5HLURIM2JXS2tHU0RiVUpLWXNiRjNqMVZveXRHYWF6RzlDMUdGeXd5U1RVVEJWc0hkWllPNE5vUHNsN044dk4xeldqV1dxeWJn?oc=5",
-     "source": "WP Kultura",
-     "sourceUrl": "https://kultura.wp.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2027-01-01T09:24:44.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:26.328Z"
-     }
-    },
-    {
-     "id": "culture-064839d97f4ca9a18aeb",
-     "title": "Don Vasyl śpiewał, Republika sprzedawała zegarki. Widzowie komentują",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXBuTllUYkJJeHRMOTQtMmU2YlFibjZZQUpHMl9qQUtWUF9OMlJWVF9BRXgtMGZLWm5WTjRmU3V5bkdIQTZuUGxpLXgxNGhVemlSalJJeHgxUmF3czdFdzZSRk5xRXlraEs1aUR5R04xTk5FQVVhWWdqempCdUFnLUhtWFJuUUJKU24yZUVWVTBzMU5zQjgtUWo4UmE4am9xNkpWOHN0ajJKUQ?oc=5",
-     "source": "WP Kultura",
-     "sourceUrl": "https://kultura.wp.pl",
-     "summary": "Don Vasyl śpiewał, Republika sprzedawała zegarki. Widzowie komentują WP Kultura Na sylwestrze Republiki sprzedają drogie zegarki. \"To symbol walki\" Fakt Wpadka na sylwestrze TV Republika. Nagranie obiegło sieć. \"Ich Troje z Temu\" Plotek.pl Sylwester w Janowie Lubelskim. Burmistrz liczył na pomoc dla szpitala, Republika sprzedawała zegarki Lublin.Wyborcza.pl Tul komentuje burzę wokół sylwestra Republiki. \"Nie staję się czyjąś własnością\" Plejada",
-     "image": "",
-     "publishedAt": "2027-01-01T08:49:08.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:26.328Z"
-     }
-    },
-    {
-     "id": "culture-878c08447aef536c59c7",
-     "title": "Występ Wiśniewskiego w sieci. Tak oceniają go widzowie Polsatu",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFA2RVo2RVhWZ3k3NzZ1RTJCMk1CQjJEaklfVGJwR1dCZWtRZEZtZjdUNmEydEJVYWdnbGMwV1ZMZDZYRlgtREtBT0RnNXNpS0M1S2JXaDZFeHFfRlF5NTFYMXAwODg1djM2c3dLYjVCcWRYeVpvamdaQTQ2QTdjUkY4Q25ERGxacllZcEp2TUlTa3N6cV8weTlnaUFmcGJZMWhJ?oc=5",
-     "source": "WP Kultura",
-     "sourceUrl": "https://kultura.wp.pl",
-     "summary": "Występ Wiśniewskiego w sieci. Tak oceniają go widzowie Polsatu WP Kultura Michał Wiśniewski stracił głos przed sylwestrem. Tak poradził sobie na scenie Onet Ogień na scenie! Michał Wiśniewski i Ich Troje na Sylwestrze we Wrocławiu | ZDJĘCIA Wroclaw.pl Kłopoty za kulisami sylwestra Polsatu. Występy gwiazd stanęły pod znakiem zapytania Fakt Rodzina Wiśniewskich ROBI SHOW podczas Sylwestra w Polsacie: rapujący Xavier i czułości Mandaryny i Michała (ZDJĘCIA) Pudelek.pl",
-     "image": "",
-     "publishedAt": "2027-01-01T08:48:45.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:26.328Z"
-     }
-    },
-    {
-     "id": "culture-e9119946ee1072755099",
-     "title": "Małgorzata Foremniak mieszka w wyremontowanej stodole. Oto jej nowoczesny dom na wsi",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaS0zeFJoUEUxTXNOUF9UN0ljTUVKLVlQcVpnYXlrZ1pZS2xVMDBLY0xJOWptWWxmODhISERydVpJUHVCaUtMS2ZiRmw2WHg3a2JaVGo0NDRYUnZEUHp6d1pKaU1yOHdRTlFuZ1h1bGY1MG8tT0NQbzMtN3c1bE1wMVJCVXNORDRUNTlJdGx6bF9zYjZKVzBNVU90SHNmdG4wWTJZT2x2enBmNmdTTmc3UWZWZWhPbjA?oc=5",
-     "source": "Gazeta Pomorska",
-     "sourceUrl": "https://pomorska.pl",
-     "summary": "",
-     "image": "",
-     "publishedAt": "2027-01-01T08:10:25.000Z",
-     "why": {
-      "provider": "google-news-rss",
-      "query": "konu:ENTERTAINMENT",
-      "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
-      "fetchedAt": "2027-01-01T11:15:26.328Z"
+      "fetchedAt": "2027-01-02T00:46:13.259Z"
      }
     }
    ],
    "explain": {
     "why": "Google Haberler'in Polonya 'Eğlence / Kültür' konu akışı.",
     "provider": "google-news-rss",
-    "lastFetchedAt": "2027-01-01T18:55:15.051Z"
+    "lastFetchedAt": "2027-01-02T00:46:13.259Z"
    }
   }
  },
@@ -1662,50 +1662,50 @@
   {
    "category": "culture",
    "provider": "google-news-rss",
-   "at": "2027-01-01T18:55:15.051Z",
+   "at": "2027-01-02T00:46:13.259Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 566,
+   "durationMs": 125,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:ENTERTAINMENT"
   },
   {
    "category": "weather",
    "provider": "google-news-rss",
-   "at": "2027-01-01T18:55:12.821Z",
+   "at": "2027-01-02T00:46:10.800Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 228,
+   "durationMs": 457,
    "feedUrl": "https://news.google.com/rss/search?q=pogoda%20prognoza%20IMGW%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "pogoda prognoza IMGW"
   },
   {
    "category": "politics",
    "provider": "google-news-rss",
-   "at": "2027-01-01T18:55:10.572Z",
+   "at": "2027-01-02T00:46:08.586Z",
    "status": "ok",
-   "count": 14,
-   "durationMs": 247,
+   "count": 16,
+   "durationMs": 212,
    "feedUrl": "https://news.google.com/rss/search?q=polityka%20Sejm%20rz%C4%85d%20prezydent%20when%3A2d&hl=pl&gl=PL&ceid=PL:pl",
    "query": "polityka Sejm rząd prezydent"
   },
   {
    "category": "economy",
    "provider": "google-news-rss",
-   "at": "2027-01-01T18:55:08.036Z",
+   "at": "2027-01-02T00:46:06.489Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 534,
+   "durationMs": 95,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:BUSINESS"
   },
   {
    "category": "technology",
    "provider": "google-news-rss",
-   "at": "2027-01-01T18:55:05.627Z",
+   "at": "2027-01-02T00:46:04.251Z",
    "status": "ok",
    "count": 20,
-   "durationMs": 406,
+   "durationMs": 236,
    "feedUrl": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl",
    "query": "konu:TECHNOLOGY"
   }
